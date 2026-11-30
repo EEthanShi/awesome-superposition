@@ -262,18 +262,21 @@ applications). Each entry has one sentence on what the work shows.
 ## New papers, updated daily
 
 <!-- DAILY:START -->
-**670 papers** since 1 July 2026 · updated 2026-11-29 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
+**673 papers** since 1 July 2026 · updated 2026-11-30 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
 
 | | Topics and papers |
 |:--|:--|
 | **Theory** | Superposition `23` · Polysemanticity `24` · Computation in superposition `4` · Feature geometry `21` |
-| **Recovery methods** | Sparse autoencoders `215` · Dictionary learning `18` · Transcoders and circuits `42` · Parameter decomposition `3` · Absorption and splitting `7` |
-| **Interpretability** | Steering `220` · Mechanistic interpretability `255` |
+| **Recovery methods** | Sparse autoencoders `218` · Dictionary learning `18` · Transcoders and circuits `42` · Parameter decomposition `3` · Absorption and splitting `7` |
+| **Interpretability** | Steering `221` · Mechanistic interpretability `255` |
 
 ### Latest papers
 
 | Date | Paper | Topics |
 |:--|:--|:--|
+| Nov&nbsp;27 | [Reducing Hallucinations in Multimodal LLMs with Modality-Aware Sparse Autoencoders](https://arxiv.org/abs/2611.36866) | <sub>Sparse autoencoders</sub> |
+| Nov&nbsp;27 | [Token Tells: Prompt Tokens That Copy a Steering Vector Need Its Direction](https://arxiv.org/abs/2611.36832) | <sub>Sparse autoencoders, Steering</sub> |
+| Nov&nbsp;27 | [GeoGroup: Scalable Geometry-Preserving Dictionary Sharing for LLM Compression](https://arxiv.org/abs/2611.37838) | <sub>Sparse autoencoders</sub> |
 | Nov&nbsp;25 | [A gene informed benchmark for BioScoring of pathology foundation models](https://arxiv.org/abs/2611.34930) | <sub>Sparse autoencoders</sub> |
 | Nov&nbsp;25 | [TASK Memory: Beyond Text-Only Memory with Activation Steering and Knowledge Editing against Memory Hallucination](https://arxiv.org/abs/2611.34762) | <sub>Steering</sub> |
 | Nov&nbsp;25 | [Sparse-to-Sparse Feature Learning for Cross-Layer Analysis and Steering](https://arxiv.org/abs/2611.33640) | <sub>Sparse autoencoders</sub> |
@@ -291,11 +294,8 @@ applications). Each entry has one sentence on what the work shows.
 | Nov&nbsp;22 | [SAE-Audit: Clinical-Trial Prediction via Inference-Time Optimization of Black-Box LLMs Audited by Sparse Autoencoder Evidence](https://arxiv.org/abs/2611.29368) | <sub>Sparse autoencoders</sub> |
 | Nov&nbsp;22 | [From States to Dynamics: Detecting Rule Violations in OthelloGPT](https://arxiv.org/abs/2611.29715) | <sub>Sparse autoencoders</sub> |
 | Nov&nbsp;22 | [Compared to What? Calibrating Machine-Unlearning Diagnostics with Present, Absent and Suppressed Anchors](https://arxiv.org/abs/2611.29285) | <sub>Mechanistic interpretability</sub> |
-| Nov&nbsp;20 | [ESSI: Computationally Efficient Semantic Search for Sparse Autoencoder Concepts](https://arxiv.org/abs/2611.27921) | <sub>Sparse autoencoders</sub> |
-| Nov&nbsp;20 | [Auditing Post-Training Unlearning in Diffusion Language Models using Sparse Autoencoders](https://arxiv.org/abs/2611.27652) | <sub>Sparse autoencoders</sub> |
-| Nov&nbsp;20 | [Weight-space programming and mechanistic interpretability for model editing in particle physics](https://arxiv.org/abs/2611.27079) | <sub>Sparse autoencoders, Mechanistic interpretability</sub> |
 
-<sub>The other 650 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
+<sub>The other 653 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
 <!-- DAILY:END -->
 
 ## How the daily feed works

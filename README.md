@@ -262,40 +262,40 @@ applications). Each entry has one sentence on what the work shows.
 ## New papers, updated daily
 
 <!-- DAILY:START -->
-**673 papers** since 1 July 2026 · updated 2026-11-30 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
+**690 papers** since 1 July 2026 · updated 2026-12-01 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
 
 | | Topics and papers |
 |:--|:--|
-| **Theory** | Superposition `23` · Polysemanticity `24` · Computation in superposition `4` · Feature geometry `21` |
-| **Recovery methods** | Sparse autoencoders `218` · Dictionary learning `18` · Transcoders and circuits `42` · Parameter decomposition `3` · Absorption and splitting `7` |
-| **Interpretability** | Steering `221` · Mechanistic interpretability `255` |
+| **Theory** | Superposition `23` · Polysemanticity `25` · Computation in superposition `4` · Feature geometry `22` |
+| **Recovery methods** | Sparse autoencoders `221` · Dictionary learning `18` · Transcoders and circuits `43` · Parameter decomposition `3` · Absorption and splitting `7` |
+| **Interpretability** | Steering `223` · Mechanistic interpretability `266` |
 
 ### Latest papers
 
 | Date | Paper | Topics |
 |:--|:--|:--|
+| Nov&nbsp;30 | [Sparse Autoencoders Reveal Interpretable Egocentric State-Change Features in Frozen V-JEPA Representations](https://arxiv.org/abs/2611.41299) | <sub>Sparse autoencoders</sub> |
+| Nov&nbsp;30 | [Interpreting Driving World Models with Spatial Block-Sparse Features](https://arxiv.org/abs/2611.41523) | <sub>Sparse autoencoders, Mechanistic interpretability</sub> |
+| Nov&nbsp;30 | [ConceptBasis](https://arxiv.org/abs/2611.41772) | <sub>Feature geometry</sub> |
+| Nov&nbsp;30 | [SteeringFrames: Innocuous Changes that Steer Multimodal Language Models](https://arxiv.org/abs/2611.40293) | <sub>Steering, Mechanistic interpretability</sub> |
+| Nov&nbsp;30 | [LensLapse: In-Browser Logit Lens for Interactive Exploration of Language Model Training Dynamics](https://arxiv.org/abs/2611.41539) | <sub>Mechanistic interpretability</sub> |
+| Nov&nbsp;30 | [Says Left, Reaches Right: Language and Action Diverge in a Hybrid VLA](https://arxiv.org/abs/2611.41640) | <sub>Mechanistic interpretability</sub> |
+| Nov&nbsp;30 | [Tracing LLM Bias across Training: an Empirical Study on Bias Emergence, Training Configurations, and Mechanisms](https://arxiv.org/abs/2611.41054) | <sub>Mechanistic interpretability</sub> |
+| Nov&nbsp;29 | [How Well Do Pre-Generation Answer Error Probes Transfer? Controlled Evidence in Gemma-3](https://arxiv.org/abs/2611.39575) | <sub>Sparse autoencoders</sub> |
+| Nov&nbsp;29 | [Say What You Know: Probe-Gated Steering for MLLMs](https://arxiv.org/abs/2611.39455) | <sub>Steering</sub> |
+| Nov&nbsp;29 | [Optimizing Local Explanations in Private Tree Ensembles](https://arxiv.org/abs/2611.40069) | <sub>Mechanistic interpretability</sub> |
+| Nov&nbsp;29 | [Specialist Mediators: Causal Localization of Dense Fine-Tuning](https://arxiv.org/abs/2611.39963) | <sub>Mechanistic interpretability</sub> |
+| Nov&nbsp;29 | [Changing the Script Is Not Recovering the Answer: Donor-Content Controls for Multilingual OCR-VQA](https://arxiv.org/abs/2611.39588) | <sub>Mechanistic interpretability</sub> |
+| Nov&nbsp;28 | [CBM-Bench: Hitchhiker's Guide to Evaluating Concept Bottleneck Models](https://arxiv.org/abs/2611.39151) | <sub>Polysemanticity</sub> |
+| Nov&nbsp;28 | [SIRCA: Root Cause Attribution in LLM Agent Trajectories via Static Interventions](https://arxiv.org/abs/2611.38588) | <sub>Transcoders and circuits</sub> |
+| Nov&nbsp;28 | [What Can Activation Patching Actually Establish? Reachable-State Geometry and the Limits of Mechanistic Evidence](https://arxiv.org/abs/2611.39166) | <sub>Mechanistic interpretability</sub> |
+| Nov&nbsp;28 | [Transformer Connectomics: Structural and Functional Connectivity as a Network-Level Lens on Attention Heads](https://arxiv.org/abs/2611.38535) | <sub>Mechanistic interpretability</sub> |
+| Nov&nbsp;28 | [Projective Steering of In Situ-Identified Attention Heads Improves Directional Relation Prediction in Vision-Language Models](https://arxiv.org/abs/2611.38708) | <sub>Mechanistic interpretability</sub> |
 | Nov&nbsp;27 | [Reducing Hallucinations in Multimodal LLMs with Modality-Aware Sparse Autoencoders](https://arxiv.org/abs/2611.36866) | <sub>Sparse autoencoders</sub> |
 | Nov&nbsp;27 | [Token Tells: Prompt Tokens That Copy a Steering Vector Need Its Direction](https://arxiv.org/abs/2611.36832) | <sub>Sparse autoencoders, Steering</sub> |
 | Nov&nbsp;27 | [GeoGroup: Scalable Geometry-Preserving Dictionary Sharing for LLM Compression](https://arxiv.org/abs/2611.37838) | <sub>Sparse autoencoders</sub> |
-| Nov&nbsp;25 | [A gene informed benchmark for BioScoring of pathology foundation models](https://arxiv.org/abs/2611.34930) | <sub>Sparse autoencoders</sub> |
-| Nov&nbsp;25 | [TASK Memory: Beyond Text-Only Memory with Activation Steering and Knowledge Editing against Memory Hallucination](https://arxiv.org/abs/2611.34762) | <sub>Steering</sub> |
-| Nov&nbsp;25 | [Sparse-to-Sparse Feature Learning for Cross-Layer Analysis and Steering](https://arxiv.org/abs/2611.33640) | <sub>Sparse autoencoders</sub> |
-| Nov&nbsp;25 | [Interpreting Speckle Effects Through Neuron Interventions](https://arxiv.org/abs/2611.33632) | <sub>Mechanistic interpretability</sub> |
-| Nov&nbsp;24 | [MonoQPM: Splitting Features into Concepts for Inherent Interpretability and Predictive Performance](https://arxiv.org/abs/2611.33252) | <sub>Superposition, Polysemanticity</sub> |
-| Nov&nbsp;24 | [Social Bias Neurons in Multilingual Language Models: A Mechanistic Interpretability Analysis](https://arxiv.org/abs/2611.32685) | <sub>Mechanistic interpretability</sub> |
-| Nov&nbsp;24 | [Tokenization and Architecture Jointly Allocate Component Roles in Time Series Transformers](https://arxiv.org/abs/2611.31730) | <sub>Mechanistic interpretability</sub> |
-| Nov&nbsp;23 | [Beyond Patching: Consistent Circuit Discovery via Gradient Spectral Analysis](https://arxiv.org/abs/2611.30939) | <sub>Transcoders and circuits, Mechanistic interpretability</sub> |
-| Nov&nbsp;23 | [What Remains After Concept Erasure? Sparse Autoencoder Probes for Auditing Diffusion Models](https://arxiv.org/abs/2611.30117) | <sub>Sparse autoencoders</sub> |
-| Nov&nbsp;23 | [Reward Basis Decomposition for Interpreting Preference Heterogeneity](https://arxiv.org/abs/2611.31640) | <sub>Sparse autoencoders</sub> |
-| Nov&nbsp;23 | [SAEPO: Sparse-Autoencoder-Guided Credit Assignment for Policy Optimization](https://arxiv.org/abs/2611.29936) | <sub>Sparse autoencoders</sub> |
-| Nov&nbsp;23 | [Can Latent Reasoning Drive LLM Outputs Without a Trace?](https://arxiv.org/abs/2611.31015) | <sub>Mechanistic interpretability</sub> |
-| Nov&nbsp;23 | [Optimistic Online Learning for Coding Agents with Aggregate Feedback](https://arxiv.org/abs/2611.30405) | <sub>Steering</sub> |
-| Nov&nbsp;23 | [Training-Free Interventions for Hallucination in Large Language Models](https://arxiv.org/abs/2611.29909) | <sub>Steering</sub> |
-| Nov&nbsp;22 | [SAE-Audit: Clinical-Trial Prediction via Inference-Time Optimization of Black-Box LLMs Audited by Sparse Autoencoder Evidence](https://arxiv.org/abs/2611.29368) | <sub>Sparse autoencoders</sub> |
-| Nov&nbsp;22 | [From States to Dynamics: Detecting Rule Violations in OthelloGPT](https://arxiv.org/abs/2611.29715) | <sub>Sparse autoencoders</sub> |
-| Nov&nbsp;22 | [Compared to What? Calibrating Machine-Unlearning Diagnostics with Present, Absent and Suppressed Anchors](https://arxiv.org/abs/2611.29285) | <sub>Mechanistic interpretability</sub> |
 
-<sub>The other 653 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
+<sub>The other 670 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
 <!-- DAILY:END -->
 
 ## How the daily feed works

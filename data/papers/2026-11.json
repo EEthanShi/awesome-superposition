@@ -1,5 +1,407 @@
 [
  {
+  "id": "2611.41299",
+  "title": "Sparse Autoencoders Reveal Interpretable Egocentric State-Change Features in Frozen V-JEPA Representations",
+  "abstract": "Self-supervised video encoders produce transferable spatiotemporal representations, but their internal features remain difficult to inspect. We train a Top-$K$ sparse autoencoder (SAE) on frozen V-JEPA 2 token representations from 5,000 balanced clips sampled from Ego4D's Object State Change Classification benchmark. We evaluate the resulting sparse codes using linear probes and PNR-grounded qualitative analyses. SAE t32 achieves 0.751 AUROC and 0.682 balanced accuracy on one video-disjoint validation split, compared with 0.702 and 0.654 for the corresponding dense representation. Each token activates 32 of 16,384 latents, while 7.1% of latents fire at least once per clip on average. Among the ten highest positive PNR-window-contrast latents, five receive tentative recurring visual descriptions from five reviewed clips each, including hand-held object repositioning and hand-applied force. Peak-activation timing is only weakly associated with PNR location ($\\max |ρ|=0.15$). These results suggest that sparse decomposition can preserve linearly decodable state-change information while surfacing candidate hand-object features for further auditing.",
+  "authors": [
+   "Eduardus Tjitrahardja"
+  ],
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "",
+  "topics": [
+   "sae"
+  ],
+  "score": 4.0
+ },
+ {
+  "id": "2611.41523",
+  "title": "Interpreting Driving World Models with Spatial Block-Sparse Features",
+  "abstract": "Driving world models (DWMs) unify scene prediction and action generation, but their internal representations remain opaque. Dictionary-based mechanistic interpretability (MI), including Sparse Autoencoders (SAEs), can disentangle language-model activations into interpretable concepts. However, visual driving scenes lack standardised object and relational descriptions that can be linked consistently to dictionary units. We introduce Ego-centric Attributed Road Scene Graph (EARS-Graph), a traceable scene graph representation that grounds dictionary units in spatial entities and quantifies relational fidelity. Extracting spatially coherent concepts remains challenging: Block-Sparse Featurisers (BSFs) group correlated directions into multi-dimensional blocks, but reconstruct tokens independently without coupling object representations across neighbouring tokens. We therefore propose Spatial Block-Sparse Featurisers (spatialBSF), which pairs spatial decoding across neighbouring tokens with residual refinement, updating block selection and coefficients from reconstruction error. We evaluate spatialBSF on NAVSIM across three frozen DWMs: DriveWAM, SimWAM, and DriveLaW. We also contribute multi-layer activation datasets and trained SAE and BSF checkpoints, paired with EARS-Graph semantic references and evaluation code, to support future research on mechanistic interpretability of DWMs. Our eleven-task EARS benchmark evaluates dictionary-unit localisation and the accessibility of relations and object states. spatialBSF achieves the highest mean activation reconstruction fidelity, while EARS rankings vary by dataset and readout. Finally, interventions on spatialBSF blocks shortlisted using EARS-Graph prevent simulated at-fault collisions in two selected SimWAM fitting scenes.",
+  "authors": [
+   "Yide Tao",
+   "Yichen Liu",
+   "Weize Cai",
+   "Maple Shao",
+   "Matthew Willaton",
+   "Mehrtash Harandi",
+   "Hai L. Vu",
+   "Yongqi Dong"
+  ],
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV",
+   "cs.AI",
+   "cs.LG",
+   "cs.RO",
+   "eess.SY"
+  ],
+  "comment": "",
+  "topics": [
+   "sae",
+   "mech-interp"
+  ],
+  "score": 3.0
+ },
+ {
+  "id": "2611.41772",
+  "title": "ConceptBasis",
+  "abstract": "The linear representation hypothesis proposes that semantic concepts are encoded as directions in a model's embedding space. Directions estimated with linear probes or differences between group means already support useful concept readout, steering, and debiasing. However, directions that work individually need not form a separable, additive coordinate system. Such a coordinate system would make output embeddings natively interpretable and enable more precise test-time interventions. Group-mean-derived directions can be confounded by co-occurring concepts, while directions estimated after controlling for those co-occurrences can still overlap geometrically. We introduce ConceptBasis, which constructs a fixed concept dictionary and dense label matrix, uses joint ridge regression to estimate partial concept effects, and trains lightweight image and text adapters to reduce the remaining overlap while retaining contrastive retrieval. We evaluate direction overlap and class-disjoint compositional retrieval on the THINGS object dataset. Compared with orthogonality training on group-mean-derived directions, ConceptBasis reduces root-mean-square (RMS) overlap from .124 to .057 and raises ten-attribute compositional Recall@5 from .620 to .728, while bidirectional image-text Recall@5 remains virtually unchanged.",
+  "authors": [
+   "Xinyun Zhou",
+   "Walter Gerych"
+  ],
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG",
+   "cs.CV"
+  ],
+  "comment": "Accepted to the NeurReps 2026 workshop at NeurIPS (Proceedings track); to appear in PMLR. 14 pages, 3 figures. Code: https://github.com/markjouh/conceptbasis",
+  "topics": [
+   "geometry"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2611.41539",
+  "title": "LensLapse: In-Browser Logit Lens for Interactive Exploration of Language Model Training Dynamics",
+  "abstract": "The logit lens is a standard mechanistic interpretability tool for inspecting a Transformer's predictions across layers. However, existing logit lens tools typically focus on individual checkpoints rather than interactive exploration of a model's training history. In this study, we introduce LensLapse, an open-source web application for interactive exploration of a model's training history through token-level interpretability. Users can scrub a slider across public checkpoints from five model families and three multilingual checkpoint suites and observe how per-layer, per-position logit lens predictions evolve from frequency bias to factual knowledge. For browser-compatible models, arbitrary user prompts are probed live in the browser via local inference over per-checkpoint model pairs. No server, no API key, no hosting cost, and prompts never leave the user's device. Moreover, LensLapse supports local models. A single pip install enables users to launch the application and explore their own models and training checkpoints without any additional web setup. LensLapse is MIT-licensed and permanently hosted at iamtatsuki05.github.io/lenslapse.",
+  "authors": [
+   "Tatsuki Okada",
+   "Yusuke Sakai",
+   "Taro Watanabe"
+  ],
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "primary_category": "cs.CL",
+  "categories": [
+   "cs.CL",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "comment": "AACL-IJCNLP2026 Demo",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2611.40293",
+  "title": "SteeringFrames: Innocuous Changes that Steer Multimodal Language Models",
+  "abstract": "Content Warning: this research paper includes hostile or harmful model outputs. Multimodal Large Language Models (MLLMs) extend LLMs to vision and audio, but these continuous input channels also expose them to adversarial attacks. We show that tools from mechanistic interpretability can be used to build targeted, innocuous perturbations that steer MLLM behavior. We introduce *SteeringFrames*, which encodes steering vectors into universal picture frames that change only an image's border and into short clips prepended to audio, pushing Vision and Audio LLMs toward compliant, evil, or sycophantic personas. Once trained, a frame or clip works zero-shot on unseen images and questions, with no access to model internals at inference. We evaluate on 9 Vision LLMs and 3 Audio LLMs from five model families. Compared with four prior attacks on vision-language models, ours achieves the highest average scores on jailbreaking benchmarks across three model families while altering the image the least. SteeringFrames can be trained to survive naive defenses such as blurring and compression, so removing it costs the defender accuracy on clean inputs. Beyond safety behaviors, magnifying the refusal direction with SteeringFrames cuts accuracy on visual question answering, audio question answering, and speech transcription by 95% on average. SteeringFrames also survives fine-tuning: a sandbagging frame trained on the base model makes its math and coding checkpoints quietly underperform, lowering accuracy by 21-39 points.",
+  "authors": [
+   "Sanzhar Bissenali",
+   "Raphi Kang",
+   "Georgia Gkioxari"
+  ],
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "",
+  "topics": [
+   "steering",
+   "mech-interp"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2611.41640",
+  "title": "Says Left, Reaches Right: Language and Action Diverge in a Hybrid VLA",
+  "abstract": "Interpretability methods can now read what a model will say before it says it. The Jacobian lens (J-lens) reads representations that its authors argue constitute a global workspace in LLMs. However, whether this workspace extends to physical action remains unclear. If a robot policy shares a workspace for words and actions, reading and editing its verbal representations should let us predict and steer its behavior. We test this in Galaxea G0.5, a vision-language-action model (VLA) that writes a plan, an arm token and discrete action tokens with shared weights in one decoding stream. Despite this architectural unification, editing what the lens reads changes the plan's stated side in 88% of plans naming one, yet redirects none of 35 reaches. By contrast, the recurrent memory of a prompt naming the other hand redirects 60% once the plan and arm tokens are forced to that side. Activation patching reveals that the plan's words depend primarily on attention, while action tokens depend on recurrent GatedDeltaNet (GDN) blocks. Notably, this verbal-motor dissociation is absent in G0.5's base model on a text task. Together, these findings challenge the assumption that reading what a robot policy would say reveals what it will do.",
+  "authors": [
+   "Aadi Palnitkar",
+   "Dmytro Kurdydyk"
+  ],
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "primary_category": "cs.CL",
+  "categories": [
+   "cs.CL",
+   "cs.AI",
+   "cs.LG",
+   "cs.RO"
+  ],
+  "comment": "11 pages, 3 figures, 2 tables",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2611.41054",
+  "title": "Tracing LLM Bias across Training: an Empirical Study on Bias Emergence, Training Configurations, and Mechanisms",
+  "abstract": "Large language models (LLMs) have been widely reported to exhibit social biases. While substantial work has studied how to evaluate or mitigate bias after training, how different biased behaviors arise, evolve, and are mechanistically shaped during LLM training remains underexplored. In this work, we present a systematic empirical study on LLM biases across pre-training, mid-training, and post-training, examining bias emergence, the effects of training configurations, and underlying mechanisms. Our experiments cover over 780 model checkpoints, including 10 random training seeds and 25 pre-training data recipes, across multiple model families and bias types. We also apply cross-model activation patching to explore how post-training reshapes the mechanistic representations of LLM biases established during pre-training. The extensive results and analysis show that LLM biases emerge very early during pre-training, while the overall bias remains stable through mid-training and post-training, with only some bias types shifting slightly. Post-training largely preserves the causal contribution patterns associated with LLM bias and slightly changes stereotypical preferences varying across bias types and models. These findings suggest that effective debiasing requires interventions during pre-training, rather than relying on post-training alignment. We hope our findings can inspire more effective training-time debiasing methods for LLMs.",
+  "authors": [
+   "Omar Yahia",
+   "Xuran Zhou",
+   "Aaryan Gupta",
+   "Julian McAuley",
+   "Xin Xu"
+  ],
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "primary_category": "cs.CL",
+  "categories": [
+   "cs.CL",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "comment": "Work in progress",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2611.39575",
+  "title": "How Well Do Pre-Generation Answer Error Probes Transfer? Controlled Evidence in Gemma-3",
+  "abstract": "Can a linear probe on a language model's prompt-time hidden state predict which upcoming answers will be wrong on an unseen corpus? We evaluate frozen Gemma-3-4B-IT representations immediately before decoding across nine medical QA corpora (5,848 binary items; 4,973 cross-corpus) and five MRQA extractive QA corpora (3,235 items; 2,750 cross-corpus). Single-source probes lose error-ranking discrimination under shift ($0.624 \\to 0.558$ AUROC medical; $0.759 \\to 0.709$ MRQA). With multi-source leave-one-corpus-out training, retaining 250 dense features raises AUROC over all 2,560 coordinates from 0.627 to 0.689 on medical QA (cross-source stability F) and from 0.763 to 0.807 on MRQA (pooled F), exceeding sparse autoencoder latents and lexical baselines. Dimension-matched random masks (0.677 medical, 0.788 MRQA), directional-sign checks, and zero-penalty optimizer controls reveal that capacity reduction and optimization regularization drive most gains, while risk extrapolation adds no AUROC benefit over matched $β= 0$. Disjoint covariance alignment helps medical pooled selection (+0.035 AUROC, -0.013 AP) but hurts MRQA, and cross-task transfer averages near chance (0.500, 0.489).",
+  "authors": [
+   "Ali Jafar",
+   "Abdul Ghani",
+   "Muhammad Tayyab",
+   "Maryam Bashir"
+  ],
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "primary_category": "cs.CL",
+  "categories": [
+   "cs.CL",
+   "cs.LG"
+  ],
+  "comment": "15 pages, 3 figures",
+  "topics": [
+   "sae"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2611.40069",
+  "title": "Optimizing Local Explanations in Private Tree Ensembles",
+  "abstract": "Explainability, privacy and accuracy are three essential principles for achieving trustworthiness in AI systems. However, there exists an inherent conflict in achieving these principles simultaneously. In this research, inspired by the mechanistic interpretability approach for neural networks, we propose an explainability method that leverages intrinsic model components to build local post-hoc explanations for points of interest. We demonstrate the approach on tree-based ensemble models by applying multi-objective optimization objectives on the constituent decision trees using a combination of decision tree and rule properties. We study the effect of applying differential privacy and its impact on all three principles: local explainability, mitigation of membership inference attacks and accuracy. When using strong privacy guarantees, membership inference success rates are held at random guess and the local explanations maintain consistency with their non-private versions when larger number of trees are contained in the ensemble. Our proposed explanation consistency metrics enable the quantification of the drift in explanations in the presence of privacy enhancing technologies and are applicable to local and global explanation methods that use explicitly scoped rules.",
+  "authors": [
+   "Sonal Allana",
+   "Sam Fletcher",
+   "Rozita Dara",
+   "Pulei Xiong"
+  ],
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "comment": "Article under peer review",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2611.39963",
+  "title": "Specialist Mediators: Causal Localization of Dense Fine-Tuning",
+  "abstract": "Dense fine-tuning can turn a base language model into a domain specialist, but task accuracy alone does not reveal which internal computations mediate the new behavior. We introduce specialist mediators, the internal components through which a dense specialist's lift over its base causally flows. We identify these mediators by patching specialist activations into the base model on the same input and asking which patches recover the specialist's in-domain score while minimally perturbing off-domain behavior. This separates where the specialist behavior is localized, how much of it can be recovered by activation patching, and whether a sparse trainable update can implement the same behavior, three questions that are often conflated. We formalize this with an exact recovery result, a first-order approximation for joint patching, and a conditional bound showing when patching recovery can transfer to localized training. In synthetic transformers and structural causal models with planted mediators, patching recovers most planted mediators even when activation-magnitude baselines are misled by low-output distractors. In Pythia-410M specialists for math (GSM8K), multitask knowledge (MMLU), and biomedical QA (PubMedQA), single-patch localization ranks first on every domain and seed by area under the recovery curve. Five components recover more than 90% of the dense specialist's lift in answer-sequence likelihood on MMLU and PubMedQA, and a Pythia-1.4B PubMedQA specialist shows the same concentration. A comparison of LoRA adapters at exactly matched parameter counts then separates localization from trainability, showing that a few components can carry the specialist's score while adapter performance depends on more than where the adapter is placed.",
+  "authors": [
+   "Amir Asiaee"
+  ],
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "comment": "Accepted at NeurIPS 2026 (poster). 26 pages, 6 figures, 11 tables. Code: https://github.com/AsiaeeLab/specialist-mediators",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2611.39588",
+  "title": "Changing the Script Is Not Recovering the Answer: Donor-Content Controls for Multilingual OCR-VQA",
+  "abstract": "Multilingual vision-language models (VLMs) show large performance gaps in OCR-based visual question answering, raising questions about why they fail on languages such as Thai and Hindi. One possible explanation is language commitment: models may hold useful answer information but fail to express it in the target language. If so, shifting the model's language state might recover some failed answers. Activation patching can alter output-language behavior by replacing hidden states, but the English donor may also introduce answer content, making apparent recovery difficult to interpret. We therefore ask whether hidden-state interventions recover previously failed answers and how donor content affects that recovery. Using three frozen VLMs, parallel rendered-XQuAD passages, and real Thai images, we examine output scripts, LogitLens signals, aligned and shuffled donor patching, and mean-difference steering with random-direction controls. Aligned patching produces English-gold matches on 15-43% of baseline Thai failures, but shuffled donors reduce these matches to 4.4-5.3% (none under exact matching) while preserving substantial script changes. Held-out steering yields modest recovery above random controls, ranging from 4.5 to 8.3 percentage points across Thai and Hindi (1.0-6.0 under exact matching). Script control also transfers to real Thai images without demonstrating improved answer accuracy. These findings show that changing output language and recovering recipient answer information are distinct effects, highlighting the need for donor-content controls when interpreting hidden-state interventions.",
+  "authors": [
+   "Surapon Nonesung",
+   "Pakin Siwathammarat",
+   "Natapong Nitarach",
+   "Warit Sirichotedumrong",
+   "Pittawat Taveekitworachai",
+   "Kunat Pipatanakul"
+  ],
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "primary_category": "cs.CL",
+  "categories": [
+   "cs.CL"
+  ],
+  "comment": "CV4DC 2026 Workshop at ACCV 2026 (non-archival track). 10 pages. Code: https://github.com/srn-source/donor-content-controls",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2611.39455",
+  "title": "Say What You Know: Probe-Gated Steering for MLLMs",
+  "abstract": "The hidden states of multimodal large language models (MLLMs) often encode correct judgments absent from their generated answers: across video anomaly detection (VAD) and image-text understanding tasks, linear probes on these states generally outperform zero-shot outputs. Although activation steering can narrow this gap, uniform intervention risks overturning originally correct judgments. We propose Probe-Gated Steering (PGS), which freezes the backbone and intervenes only when the probe disagrees with the zero-shot output, inserting a soft token generated by a lightweight MLP before the visual content while leaving agreeing samples untouched. To enable representation-based selective correction, PGS trains on both disagreement and agreement samples to correct erroneous outputs while preserving correct judgments, and exploits the near-orthogonality of the feature space to separately constrain output correction and probe fidelity, thereby adjusting the model's readout without impairing perception. Experiments on three VAD benchmarks and five image-text tasks demonstrate that PGS outperforms the zero-shot baseline and global steering, achieves the best interpretable VAD results on two benchmarks, and generates rationales consistent with probe judgments across diverse tasks.",
+  "authors": [
+   "Pengfei Wei",
+   "Kei Yiu Kong",
+   "Sirui Chen",
+   "Wei Wang",
+   "Li Shen",
+   "Chao Huang"
+  ],
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "",
+  "topics": [
+   "steering"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2611.39151",
+  "title": "CBM-Bench: Hitchhiker's Guide to Evaluating Concept Bottleneck Models",
+  "abstract": "Concept Bottleneck Models (CBMs) aim to make predictions explainable and interventional by routing decisions through human-understandable concepts without sacrificing performance. Recent studies have revealed failure modes that undermine these promises, including information leakage and weak spatial grounding. However, CBMs are still most often judged by concept and task accuracy alone, while complementary properties that probe these failure modes are evaluated only partially and without a unified protocol. Thus, we introduce CBM-Bench, a unified suite of metrics for evaluating CBMs beyond accuracy. For supervised CBMs, CBM-Bench evaluates five key properties: (i) spatial grounding and locality, (ii) information leakage, (iii) purity of learned concepts, (iv) output completeness, and (v) semantic coherence. For unsupervised CBMs, CBM-Bench evaluates four complementary properties: (i) output completeness, (ii) semantic coherence, (iii) polysemanticity, and (iv) dictionary disentanglement. Beyond unifying existing metrics, CBM-Bench introduces new metrics that better capture the purity and monosemanticity of concepts. Applying these metrics to representative supervised and unsupervised CBMs reveals failure modes and trade-offs that are not visible from concept and task accuracy alone. In supervised models, strong concept and task accuracy can coincide with weak spatial grounding, low semantic coherence, and information leakage. In unsupervised models, CBM-Bench highlights the advantages of SAE-based CBMs in discovering more monosemantic and semantically coherent concepts. Overall, our work offers a practical, extensible suite of metrics for analyzing CBM behavior beyond accuracy, enabling interpretability claims to be supported by a standardized suite of complementary metrics. Code is available at: https://github.com/eyad-al-shami/CBM-Bench",
+  "authors": [
+   "Eyad Alshami",
+   "Shashank Agnihotri",
+   "Wolfgang Stammer",
+   "Margret Keuper",
+   "Jonas Fischer",
+   "Bernt Schiele"
+  ],
+  "published": "2026-11-28",
+  "updated": "2026-11-28",
+  "primary_category": "cs.AI",
+  "categories": [
+   "cs.AI",
+   "cs.LG"
+  ],
+  "comment": "",
+  "topics": [
+   "polysemanticity"
+  ],
+  "score": 3.0
+ },
+ {
+  "id": "2611.39166",
+  "title": "What Can Activation Patching Actually Establish? Reachable-State Geometry and the Limits of Mechanistic Evidence",
+  "abstract": "Activation patching is a central tool of mechanistic interpretability, and circuit explanations are often built from single-site measurements. Suppose patching a head moves a logit difference by +0.5. Does the head still contribute +0.5 after an upstream head changes? Explanations that reuse such effects assume it does, yet patching one site at a time generally cannot test this assumption. We give a framework that determines, from the internal states an experiment reaches and before any output is read, which candidate mechanisms it can distinguish. For idealised connections, we prove which polynomial interactions single-site patching can miss on affine, normalisation, softmax and gated connections; on affine connections it misses 30.0% of the dimensions of the cubic hypothesis class with two sites and 71.4% with five. In 185 screened runs in GPT-2 small, Qwen3-8B and Qwen3.5-9B, the interaction predicted by the connection was over ten times more visible, in mean square, under joint patching (both sites at once) than under single-site patching in 171/185 runs, and this advantage beat that of 95% of random directions in 180/185. We then propose a direct test, the four-point transport contrast, which executes the two interventions single-site patching omits. On the indirect-object-identification circuit in GPT-2 small, with the downstream Name Mover head's output fixed, changing the upstream S-Inhibition head changed the Name Mover's effect by only 2.62% of its typical size in the median run (root mean square over tested states), and a preregistered replication on 24 new prompts met both size criteria in all 8 templates. We also identify two pitfalls in comparing patching designs and provide a reporting checklist. Together, these results show researchers, before any readout is scored, what a patching experiment can establish, and test directly whether a head's measured effect carries over.",
+  "authors": [
+   "Ankush Kadu",
+   "Ananth Kalyanasundaram",
+   "Aswanth Krishnan"
+  ],
+  "published": "2026-11-28",
+  "updated": "2026-11-28",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "comment": "30 pages, 5 figures, 7 tables. Accepted as a poster at the NeurIPS 2026 Workshop TAE (Trust-AI-Eval). Code and data: https://github.com/Ankush-kadu/activation-patching-reachable-state-geometry",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2611.38588",
+  "title": "SIRCA: Root Cause Attribution in LLM Agent Trajectories via Static Interventions",
+  "abstract": "Identifying the root causes of failures in large language model (LLM) agents is difficult because errors may propagate across multiple trajectory steps, thereby obscuring their true origins. User feedback can often point to specific problems in agent behavior, providing direct evidence for tracing error origins. To this end, we propose Static Intervention for Root Cause Attribution (SIRCA), a method that leverages user feedback to localize root causes in agent trajectories without replaying agent execution. SIRCA uses negative user feedback as an attribution anchor, constructing an attribution graph to model error origins and their propagation processes. For trajectories without negative user feedback, it instead constructs alternative anchors from task failure information. SIRCA then determines the final root causes through LLM-based evaluation of static intervention repair proposals. On the Algorithm Generated (AG) and Hand Crafted (HC) datasets of Who&When, SIRCA achieves relative improvements of 36.59% and 13.51%, respectively, in root cause localization accuracy over the strongest baseline on each dataset. On the multi root cause wireless agent dataset with user feedback, SIRCA improves trajectory averaged F1 and recall by 9.58% and 32.52%, respectively, relative to the strongest baseline. In addition, we release the wireless agent dataset and the SIRCA source code to support future research.",
+  "authors": [
+   "Kun Jiang",
+   "Han Lin",
+   "Xingyu Liao",
+   "Guang Yang",
+   "Mengjie Zhang",
+   "Sijie Wu",
+   "Kai Zhang",
+   "Xingyu Yan",
+   "Bowen Liu",
+   "Jiantao Ye",
+   "Qitao Song",
+   "Xubin Li",
+   "Xin Chen"
+  ],
+  "published": "2026-11-28",
+  "updated": "2026-11-28",
+  "primary_category": "cs.AI",
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "",
+  "topics": [
+   "circuits"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2611.38708",
+  "title": "Projective Steering of In Situ-Identified Attention Heads Improves Directional Relation Prediction in Vision-Language Models",
+  "abstract": "Despite their strong general capabilities, vision-language models (VLMs) struggle to accurately predict directional relations such as left of, right of, above, below, in front of, and behind. Steering offers a lightweight way to improve model behavior at inference time without expensive weight optimization by shifting internal activations of selected model components (e.g., attention heads). Its effectiveness depends on finding suitable components that influence the desired behavior. Therefore, probing is commonly used to identify steering targets. However, this probing-steering pipeline has two weaknesses. First, probing establishes correlation, not causation: a concept being decodable from a representation does not necessarily influence the final answer. Second, most steering methods add a fixed vector to the activations regardless of the input, which can degrade output quality through over- or under-steering. In this paper, we are the first to leverage activation patching to reliably identify causally important attention heads to steer, and we propose projective steering, which amplifies a head's mean-centered activation along a spatially discriminative direction. By combining activation patching with a faithfulness analysis, we find that 1% of the attention heads in the language model decoder drive directional relation prediction. Steering these heads improves accuracy on directional relation tasks by 1.4, 6.5, and 7.9 percentage points on average for InternVL3.5, Ministral3, and Gemma3, respectively, without degrading general visual question answering performance. Our projective steering outperforms all evaluated state-of-the-art inference-time methods designed for spatial tasks. Thus, it offers a minimally invasive, training-free, yet effective approach to mitigate directional relation failures in VLMs.",
+  "authors": [
+   "Patricia Stöhr",
+   "Hannah Kniesel",
+   "Timo Ropinski"
+  ],
+  "published": "2026-11-28",
+  "updated": "2026-11-28",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2611.38535",
+  "title": "Transformer Connectomics: Structural and Functional Connectivity as a Network-Level Lens on Attention Heads",
+  "abstract": "Mechanistic interpretability has made substantial progress in identifying circuits responsible for specific behaviors in transformer language models, but offers comparatively few tools for characterizing the global organization of a model before a task or circuit is known. In this work, we adapt techniques from network neuroscience and introduce transformer connectomics, a network-level framework that applies the statistical methodology of structural and functional connectomics to attention heads. We treat attention heads as the nodes of a directed graph, define structural connectivity (SC) from weight-composition pathways and functional connectivity (FC) from correlations of head activity during inference, and analyze the resulting connectomes using permutation-based hypothesis tests, community detection, and structure-function coupling. We validate the framework along three complementary dimensions: recovering architectural organization, recovering known mechanistic structure, and distinguishing learned organization across models. Across these settings, transformer connectomics identifies meaningful head communities, captures established model structure without supervision, and reveals model-specific organizational patterns beyond architecture alone. Transformer connectomics complements existing circuit-discovery and feature-based approaches by providing a task-agnostic statistical description of head organization that can generate hypotheses for downstream mechanistic analysis.",
+  "authors": [
+   "Daming Li",
+   "Sophia Simeng Han",
+   "Wanyu Lei",
+   "Can Meng",
+   "Jialu Zhang"
+  ],
+  "published": "2026-11-28",
+  "updated": "2026-11-28",
+  "primary_category": "cs.AI",
+  "categories": [
+   "cs.AI",
+   "q-bio.NC"
+  ],
+  "comment": "Paper accepted to the Findings of the 20th Conference of the European Chapter of the Association for Computational Linguistics (EACL 2027)",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
+ },
+ {
   "id": "2611.36866",
   "title": "Reducing Hallucinations in Multimodal LLMs with Modality-Aware Sparse Autoencoders",
   "abstract": "Multimodal large language models (MLLMs) often hallucinate visual content absent from input images. Preference optimization is a common post-training approach to mitigate hallucinations, but existing preference signals often rely on LLM judges that can favor linguistic style over visual grounding. We thus introduce Modality-Aware Sparse Autoencoders (MA-SAE), an SAE architecture that separates vision-specific, text-specific, and cross-modal features to provide a visual grounding signal for preference labeling. By isolating modality-specific patterns, such as hedging and stylistic scaffolding, MA-SAE learns interpretable cross-modal features from which we derive a grounding score measuring how well a response is supported by the image. Using its grounding score for preference labeling, MA-SAE substantially reduces hallucinations under Direct Preference Optimization (DPO), consistently outperforming LLM-as-Judge and other preference-labeling methods across three MLLM backbones and three benchmarks. The grounding signal further transfers to mDPO and on-policy preference tuning, where MA-SAE achieves strong overall performance. Further analysis shows that MA-SAE learns more coherent and better-aligned cross-modal features than existing SAE baselines, achieving the best performance across five feature-quality metrics. These results show that interpretable cross-modal features can provide a direct signal of visual grounding, offering an alternative to LLM-as-Judge supervision.",

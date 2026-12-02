@@ -1,5 +1,50 @@
 [
  {
+  "id": "2612.00222",
+  "title": "Superposition and Adversarial Robustness Under Controlled Scale",
+  "abstract": "Two published measures disagree on how adversarial training affects superposition, one finding that it falls and the other that it rises; each is used to judge the degree to which robust models are interpretable. Since adversarial training changes the size of weights and activations, and each measure responds to size, we investigate the role of scale, with a global rescale of activations to a common norm and a preregistered decision rule. In a toy model, a norm-matched weight penalty is at least as robust as adversarial training, so the fall of both weight measures is a scale artifact; on twenty CIFAR-10 ResNet-18s, the effective feature count still rises under the rescale, with its slope reduced by only 9.5%, and the normalized TopK error also rises, opposite to its published fall. Scale thus explains the fall of the toy's weight measures but not the rise in the effective count, which reads breadth of activity rather than stored features; as the TopK error falls on released ImageNet ResNet-18s (preliminary), the disagreement appears to depend on the model set more than the measure, and activation measures should be reported with and without the rescale.",
+  "authors": [
+   "Indranil Das",
+   "Ashlesha Chaudhari",
+   "Umamaheswar Edara",
+   "Monica Spisar"
+  ],
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "comment": "4 pages, 5 figures, plus appendix",
+  "topics": [
+   "superposition"
+  ],
+  "score": 8.0
+ },
+ {
+  "id": "2612.00458",
+  "title": "Sparse Importance Is Not a Sparse Decomposition: A Routing-Consistency Check for Parameter Decomposition",
+  "abstract": "Parameter decomposition methods aim to express a trained network as a sum of subcomponents, each corresponding to a distinct mechanism. Stochastic Parameter Decomposition (SPD) learns a causal importance function over rank-one subcomponents, and the sparsity of that assignment is read as evidence that a mechanism has been isolated. This evidence is never checked against the parameters it describes. We introduce an importance--routing consistency check, which tests an importance assignment against the learned weights by measuring what each subcomponent reads, writes, and routes into downstream subcomponents; the routing term needs only the weights and exposes cross-layer structure that SPD defers to post-hoc clustering. Alongside toy models, we evaluate it on the Toy Model of Geometry, a setting whose target function is determined by no one-dimensional projection of its inputs, so rank-one subcomponents are insufficient by construction. Across three importance functions, a relational Softmax--entropy variant produces near one-hot assignments over subcomponents remaining distributed across features: sparse importance does not entail a sparse decomposition, and only the check reveals it. Code: https://github.com/aisilab/spd-circuitry",
+  "authors": [
+   "Knud Rasmus Sønderbek",
+   "Danial Namazifard",
+   "Lukas Galke Poech"
+  ],
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "comment": "EACL 2027",
+  "topics": [
+   "parameter-decomposition"
+  ],
+  "score": 6.0
+ },
+ {
   "id": "2611.41299",
   "title": "Sparse Autoencoders Reveal Interpretable Egocentric State-Change Features in Frozen V-JEPA Representations",
   "abstract": "Self-supervised video encoders produce transferable spatiotemporal representations, but their internal features remain difficult to inspect. We train a Top-$K$ sparse autoencoder (SAE) on frozen V-JEPA 2 token representations from 5,000 balanced clips sampled from Ego4D's Object State Change Classification benchmark. We evaluate the resulting sparse codes using linear probes and PNR-grounded qualitative analyses. SAE t32 achieves 0.751 AUROC and 0.682 balanced accuracy on one video-disjoint validation split, compared with 0.702 and 0.654 for the corresponding dense representation. Each token activates 32 of 16,384 latents, while 7.1% of latents fire at least once per clip on average. Among the ten highest positive PNR-window-contrast latents, five receive tentative recurring visual descriptions from five reviewed clips each, including hand-held object repositioning and hand-applied force. Peak-activation timing is only weakly associated with PNR location ($\\max |ρ|=0.15$). These results suggest that sparse decomposition can preserve linearly decodable state-change information while surfacing candidate hand-object features for further auditing.",
@@ -17,6 +62,26 @@
    "sae"
   ],
   "score": 4.0
+ },
+ {
+  "id": "2612.00450",
+  "title": "Espalier: Sparse Causal Interfaces from Joint First-Order Geometry",
+  "abstract": "Circuit discovery is conventionally evaluated by whether an ablated subgraph reproduces a behaviour on its own. Yet the machinery used to find circuits, including activation patching and its gradient-based approximations, measures something else: whether a retained set transmits a specified counterfactual change. We formalise transmission as a finite direct-mediation defect. Espalier scores sparse interfaces with the first-order limit of this defect, using the joint geometry of promptwise contribution vectors. On GPT-2 Small IOI and Acronym Prediction, Espalier has lower held-out direct-mediation point estimates than EAP, EAP-IG and AtP* in all 14 matched task-budget cells and than AtP in 13/14, with one identical-selection tie. The primary assay measures the target underlying Espalier's selection objective. Results on aggregate model distance are more mixed. Holding the contribution matrix and search fixed, retaining cross-candidate terms lowers held-out defect at 8/8 IOI and 8/9 Acronym budgets. The surrogate ranks finite defect across broad fixed-cardinality swap clouds ($ρ\\geq 0.988$ with anchors excluded). Among eight single-swap interfaces per task, 27 of 28 pair orderings agree, but even these interfaces span 3.5-4.0 times in calibration defect, leaving resolution of near ties open. Under IOI standalone mean ablation, Espalier ranks fifth of five selectors. Which criterion a discovery method should optimise, and which reference distribution operationalises it, is an empirical commitment rather than a definitional one.",
+  "authors": [
+   "August Willoughby"
+  ],
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "32 pages, 6 figures. Accepted at the NeurIPS 2026 Workshop on Interpretability as a Science: Toward Rigorous Foundations for Understanding LLMs",
+  "topics": [
+   "circuits",
+   "mech-interp"
+  ],
+  "score": 3.0
  },
  {
   "id": "2611.41523",
@@ -48,6 +113,100 @@
    "mech-interp"
   ],
   "score": 3.0
+ },
+ {
+  "id": "2612.00548",
+  "title": "CityPedia: Mask-Grounded Concept Acquisition for Urban Visual Analysis",
+  "abstract": "Urban cameras (traffic surveillance or in-vehicle dashcams) generate vast amounts of footage, creating a need for reusable representations that support retrieval and localization of new concepts without repeatedly processing the archive. Current methods either run over the archive again for each new question, or use image-level embeddings for retrieval only. CityPedia encodes each frame once into a sparse, spatially resolved visual encyclopedia that supports later queries without rerunning the image encoder. A sparse autoencoder decomposes patch tokens from a frozen vision-language model (VLM) into recurring visual atoms learned without labels. Visual examples connect these atoms to the concepts analysts wish to name and study. Given a few masked exemplars, a sparse head learns a weighted combination of atoms for each concept, while an atom co-occurrence graph improves exemplar efficiency. On three public urban datasets, CityPedia supports concept grounding and outperforms zero-shot retrieval using the same VLM's pooled embeddings on single-class and composite queries. On large-scale real-world footage from New York City traffic cameras, CityPedia enables urban analyses corroborated by third-party records and expert assessment, demonstrating the utility of its reusable representation for exploring city-scale visual archives.",
+  "authors": [
+   "Ruixuan Zhang",
+   "Juexiao Zhang",
+   "Zerun Liu",
+   "Kaan Ozbay",
+   "Chen Feng"
+  ],
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV",
+   "cs.AI",
+   "cs.CY",
+   "cs.LG"
+  ],
+  "comment": "30 pages including references and appendices, 20 figures, 18 tables. Project page: https://ai4ce.github.io/CityPedia/",
+  "topics": [
+   "sae"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2612.00454",
+  "title": "ChemSteer: Controllable Molecular Generation via Locally Linear Steering in Chemical Language Models",
+  "abstract": "The Linear Representation Hypothesis (LRH) holds that concepts are encoded along linear directions in the activation space of pretrained models. It was formulated for semantic concepts in natural language, where a concept and its negation define a natural axis. Chemical properties are more complex because they are determined by valence, ring systems, scaffold symmetries and synthesizability constraints. As such, a single global direction cannot control these properties across the entire expanse of chemical space. We argue that property control in chemical language models is better described as locally linear because the representation manifold is curved, so a linear direction is valid only within a limited neighborhood, and different structural families require different directions. We test this directly and find that the angle between local steering directions increases systematically as the chemical similarity between their molecular neighborhoods decreases, across datasets and properties. This motivates ChemSteer, which uses spectral co-clustering to partition molecules into locally linear regions and latent dimensions into incoherent subspaces simultaneously, extracts a steering direction within each region, and superposes them into a single global vector with exactly zero interference. We validate on QM9, ZINC250K, MOSES and ChEMBL. ChemSteer increases QED to 0.92--0.95, reduces synthetic accessibility to $\\approx 1.5$, and steers effectively toward higher LogP, without retraining or fine-tuning.",
+  "authors": [
+   "Sathvika Anand",
+   "Callie Sardina",
+   "Ambuj Singh"
+  ],
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "",
+  "topics": [
+   "geometry"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2612.00242",
+  "title": "Natural Language Dictionaries: Learning Interpretable Decompositions of LLM Behavior",
+  "abstract": "Large language model (LLM) research often treats broad behaviors such as sycophancy as a single unit. Yet responses that share a broad behavior can reflect separate underlying behaviors. One sycophantic response may agree with the user, while another praises them. These are more than differences in wording, since the model itself represents these behaviors separately. But splitting a broad behavior by hand may miss this internal structure, and methods such as PCA and sparse autoencoders (SAEs) produce descriptions that often sound plausible but fail to track their directions. We propose Natural Language Dictionaries (NLD), which learns a small set of natural-language descriptions directly from examples of the behavior. Each description starts as a trainable soft prompt that the model uses to rate how strongly a response expresses it. NLD trains these prompts so that their ratings together explain how responses with the behavior differ from one another, and then finds directions in the model's activations that track and steer each one. Across social sycophancy, deception, and emotion, NLD's descriptions consistently match their directions more closely than those of PCA and SAEs. NLD dictionaries are also more selective, as steering along one entry changes its own behavior more than the others. Finally, both NLD's descriptions and its directions detect the behavior in new datasets, matching or exceeding PCA, SAEs, and expert taxonomies.",
+  "authors": [
+   "Daniel Vennemeyer",
+   "Saptarshi Ghosh",
+   "Yidan Jin",
+   "Tommaso Giovannini",
+   "Tianyu Jiang"
+  ],
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "primary_category": "cs.CL",
+  "categories": [
+   "cs.CL"
+  ],
+  "comment": "",
+  "topics": [
+   "sae"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2612.00112",
+  "title": "One RING to Unlearn Them All: Concept Erasure from the Consensus of Unlearned Models",
+  "abstract": "Concept erasure methods prevent generative models from producing undesired concepts, yet none of them leaves unrelated content untouched. We show that sparse autoencoders (SAEs) expose these side effects as interpretable features. Each unlearned model suppresses tens of thousands of SAE features, most of which encode generic content rather than the erased concept, and the sets of any two models overlap by at most 30% (Jaccard index). Among the features that rarely fire on generic prompts, however, those suppressed by every unlearned model are largely specific to the concept. Building on this observation, we introduce RING (Removal via INtersection-Guided suppression), a method that treats existing unlearned models as voters. RING trains an SAE on the base model, selects the rare features suppressed by every voter, and scales them by a single negative factor at inference. The same procedure applies to the UNet of SD v1.4, the flow-matching transformer FLUX.1-dev and the video model CogVideoX-5B. On FLUX.1-dev, RING leaves the fewest unsafe images on all six nudity benchmarks, including adversarial prompts. On SD v1.4 and FLUX.1-dev, its images for concept prompts stay closer to the base model than those of any voter. Beyond nudity, it achieves the best balance between erasure and specificity on SD v1.4 in object removal as well as artistic style removal. Our results show that agreement among unlearned models, when restricted to rare SAE features, can guide concept erasure with fewer side effects.",
+  "authors": [
+   "Lukasz Lenkiewicz",
+   "Wojciech Gromski",
+   "Kamil Deja",
+   "Bartłomiej Twardowski",
+   "Maciej Zieba"
+  ],
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV",
+   "cs.LG"
+  ],
+  "comment": "27 pages, 15 figures. Project page: https://genwro-ai.github.io/ring Code: https://github.com/genwro-ai/ring",
+  "topics": [
+   "sae"
+  ],
+  "score": 2.0
  },
  {
   "id": "2611.41772",

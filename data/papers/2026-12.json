@@ -1,0 +1,87 @@
+[
+ {
+  "id": "2612.01593",
+  "title": "A Time Series is Worth 24 Features: Reading Time Series Shapes with Sparse Autoencoders",
+  "abstract": "Plots let vision-language models answer questions about time series by reading patterns such as trends, cycles, and spikes. The model sees those patterns alongside the colors used to draw them, so a simple change of palette can alter its visual representation even when the underlying signal is identical. In fact, the very features that respond to a change in the signal often respond to recoloring as well. We use palette augmentations to train a sparse autoencoder to separate these two sources of variation into content and style banks. Zero-out interventions show that the content bank carries most of the information the reconstructed model uses to answer questions about the time series, with little contribution from the style bank.",
+  "authors": [
+   "Ilya Kuleshov",
+   "Artyom Sabitov",
+   "Alexey Zaytsev"
+  ],
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "",
+  "topics": [
+   "sae"
+  ],
+  "score": 4.0
+ },
+ {
+  "id": "2612.00787",
+  "title": "Extending Difference-in-Means Activation Steering with Reference Points and Covariance Structure",
+  "abstract": "Activation steering controls the behavior of large language models (LLMs) by intervening in their internal activations. We focus on Directional Ablation, which is a representative approach to suppress refusal behavior by removing the activation component along a Difference-in-Means (DIM) direction between harmful and safe prompts. In this work, we examine Directional Ablation from two perspectives. First, we revisit its conventional origin-based projection and consider the mean activation of safe prompts as an alternative reference point. Second, we examine whether intervention should rely only on a single DIM direction by considering additional directions derived from the covariance structure of activation differences. We introduce Reference-based Directional Ablation (RDA), which computes the projection relative to the mean activation of safe prompts rather than the origin. We further analyze the covariance structure of activation differences between harmful and safe prompts and extract principal directions using PCA as additional directions for intervention. Experiments show that RDA consistently outperforms conventional Directional Ablation in jailbreak performance. We also find substantial differences in covariance structure across harmful datasets, and additionally removing the dominant principal direction tends to improve jailbreak performance for datasets with larger variability relative to the DIM direction. These results demonstrate the importance of the reference point in Directional Ablation and suggest that covariance structure can provide additional directions that improve intervention effectiveness beyond the DIM direction alone.",
+  "authors": [
+   "Keiji Inoue",
+   "Chansu Han",
+   "Yoshinari Takeishi",
+   "Takeshi Takahashi",
+   "Jun'ichi Takeuchi"
+  ],
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "",
+  "topics": [
+   "steering"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2612.01248",
+  "title": "Does Fallacy Detection Prevent Judgment Change in LLMs under Fallacious Persuasion? Internal Representations and Vector Intervention",
+  "abstract": "Large language models (LLMs) can revise their judgments based on information provided during dialogue. However, persuasive prompts containing logical fallacies may induce incorrect judgment changes. This study examines the relationship between fallacy detection and persuasion-induced judgment change through behavior-level analysis, linear probing, causal mediation analysis, and steering-vector intervention. Our behavior-level results show that LLMs sometimes change their initially correct judgments despite subsequently reporting the presence of a logical fallacy. Linear probing shows that fallacy-detection information is decodable from hidden states, while causal mediation analysis suggests that this information may contribute to judgment change rather than judgment maintenance. We then constructed a steering vector from the difference between representations associated with judgment maintenance and judgment change among samples with reported fallacy detection. Although the intervention reduces judgment change in some settings, its effects vary across intervention conditions. Furthermore, the intervention also reduces judgment change among initially incorrect samples, suggesting a broader tendency to maintain initial judgments rather than selectively preserving correct ones. These findings indicate that fallacy detection does not necessarily prevent judgment change and that suppressing judgment change alone does not establish improved robustness against fallacious persuasion.",
+  "authors": [
+   "Keito Uehara",
+   "Taichi Murayama"
+  ],
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "primary_category": "cs.CL",
+  "categories": [
+   "cs.CL"
+  ],
+  "comment": "23 pages, 6 figures",
+  "topics": [
+   "steering"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.01038",
+  "title": "Right Fact, Wrong Person: Tracing Shared-Source Retrieval Across Model Scales and Architectures",
+  "abstract": "When a language model answers accurately about two people, standard evaluation assumes it read each person independently. We show this routinely fails when two people share a fact (e.g., \"Amanda is from Russia. Ivy is from Russia.\"). Across ten open-weight models (4B-32B; Qwen3, Gemma3, Qwen2.5, and hybrid Qwen3.5), updating only Amanda to France causes nine models to misreport \"Paris\" for the unchanged partner Ivy (spillover), with 99.1% occurring only when Amanda precedes Ivy. We trace this to <0.9% of attention heads implementing Shared-Source Pointer Retrieval: Ivy's local memory stays intact (97.8% retains Russia through the final layer), yet Early Pointer Heads (at or below the calibrated edit layer $L_{\\mathrm{write}}$) write a same/shared pointer before any edit, and sparse Late Readout Heads (8-20 softmax heads above $L_{\\mathrm{write}}$) steer the final question along a 3D positional subspace (encoding sentence slot) onto Amanda's value. Stage 1 Pointer Blocking rescues 96.4% of spillovers, Stage 2 3D Query Steering using four fixed 3D steering vectors repairs up to 100%, and reversing that push swaps distinct-country answers in up to 99.5% of pairs. Finally, this frozen circuit transfers zero-shot across six editing paradigms (ROME, MEMIT, AlphaEdit, CAA, 3-shot IKE, and 0-shot updates), exposing a clean double dissociation between Stage 1 Pointer Blocking and Stage 2 3D Query Steering.",
+  "authors": [
+   "YuJie Huang",
+   "WenWu He",
+   "Zhuo-Xu Cui"
+  ],
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "primary_category": "cs.AI",
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "23 pages, 10 figures (8 main + 2 appendix), 5 tables (1 main + 4 appendix)",
+  "topics": [
+   "steering"
+  ],
+  "score": 1.0
+ }
+]

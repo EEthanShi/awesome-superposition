@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-02T23:13:53+00:00",
+ "generated_at": "2026-12-04T02:26:44+00:00",
  "site": {
   "title": "Awesome Superposition",
   "tagline": "A curated reading list and a daily feed of new papers on feature superposition and mechanistic interpretability.",
   "repo": "EEthanShi/awesome-superposition",
   "site_url": "https://eethanshi.github.io/awesome-superposition/"
  },
- "total": 701,
+ "total": 706,
  "with_ai": 0,
- "latest_date": "2026-12-01",
+ "latest_date": "2026-12-03",
  "months": [
   {
    "month": "2026-12",
-   "count": 4,
+   "count": 9,
    "file": "papers/2026-12.json"
   },
   {
@@ -42,7 +42,9 @@
   }
  ],
  "days": {
-  "2026-12-01": 4,
+  "2026-12-03": 1,
+  "2026-12-02": 3,
+  "2026-12-01": 5,
   "2026-11-30": 14,
   "2026-11-29": 5,
   "2026-11-28": 5,
@@ -200,7 +202,7 @@
    "name": "Polysemanticity",
    "description": "Neurons and units that respond to several features.",
    "family": "theory",
-   "count": 25
+   "count": 26
   },
   {
    "slug": "computation",
@@ -228,7 +230,7 @@
    "name": "Transcoders and circuits",
    "description": "Transcoders, crosscoders, attribution graphs, and circuit discovery.",
    "family": "recovery",
-   "count": 44
+   "count": 46
   },
   {
    "slug": "parameter-decomposition",
@@ -263,7 +265,7 @@
    "name": "Mechanistic interpretability",
    "description": "Reverse-engineering the computations of trained networks.",
    "family": "broader",
-   "count": 267
+   "count": 269
   }
  ]
 }

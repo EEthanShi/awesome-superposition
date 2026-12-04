@@ -1,5 +1,123 @@
 [
  {
+  "id": "2612.04835",
+  "title": "TS-Edit: A Model Editing Framework for Adversarial Defense in Time-Series Foundation Models",
+  "abstract": "Time-series foundation models (TSFMs) report strong zero-shot forecasting performance, but where they store factual associations internally that drive a particular forecast, and whether the association can be corrected after a malicious attack are open questions. While these models are increasingly deployed in industrial settings such as power grids, traffic and finance, they remain vulnerable to careful backdoor injections inducing catastrophic operational hazards. To address this, we introduce TS-Edit, a novel model editing framework for adversarial defense in TSFMs. We extend model interpretability approaches built for language models such as causal tracing, ROME, sequential ROME and MEMIT on TimesFM 2.5, a decoder-only transformer model and evaluate the framework on popular time-series benchmarks. We use masked white-box attacks (FGSM, BIM and PGD) to corrupt a single segment of the context window; causal tracing then localizes the damage across various MLP layers and a closed-form rank-one update to the identified feed-forward weight then repairs the corrupted forecast. For instance, a single ROME edit after PGD on UCI Electricity reduces the corrupted-forecast NRMSE by 38.5x, with clean-input specificity drift on the order of 10^-4. Reusing the same PGD-localized layer for BIM and FGSM (cross-attack transfer) repairs those attacks by 12.2x and 1.2x respectively, and consistent results across datasets. Subsequent iterative editing exposes a restoration-versus-specificity trade-off. Sequential ROME gives the most consistent restoration across attacks, whereas MEMIT attains both the lowest error and the lowest specificity under the strongest attack, PGD. In every case the clean-input drift remains negligible. Together, these results demonstrate that both the key-value memory interpretation of feed-forward layers and their localized editability can extend beyond language models.",
+  "authors": [
+   "Vaibhav Achar",
+   "Jathin Shettigar Nagabhushan",
+   "Abhishek Bhardwaj",
+   "Saptarshi Sengupta"
+  ],
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "40th Conference on Neural Information Processing Systems (NeurIPS 2026). Workshop: TS-LIMITS",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.03340",
+  "title": "Same Component, Different Role: Automatic Role-Aware Circuit Discovery",
+  "abstract": "Circuit discovery seeks sparse subcircuits that preserve a language model's behavior on a target task. Standard node and edge pruning learn one mask per component and apply it uniformly across token positions. As a result, components needed at only a few positions must be retained throughout the prompt, limiting sparsity. Existing position/role-aware methods instead rely on predefined token roles that must be specified before circuit discovery. We introduce automated role-aware circuit discovery (ARACD), a circuit discovery method that jointly learns token roles and role-specific masks in a single optimization. A learned router assigns tokens to latent roles using only the circuit discovery objective, without role annotations or a predefined schema. Across two language models and three tasks, ARACD increases the token-weighted pruning rate over standard pruning by 9.6 percentage points for nodes and 2.8 points for edges on average, with lower KL divergence in 10 of 12 settings. It prunes more than a fixed equal-spacing baseline in 11 of 12 settings. On indirect object identification, ARACD achieves pruning rates close to those of human-defined roles without role supervision. Our results show that learned roles concentrate circuit computation at a small set of task-relevant positions and improve localization without predefined roles.",
+  "authors": [
+   "Yousaf Raza",
+   "Muhammad Umair Haider",
+   "Hammad Rizwan",
+   "Hassan Sajjad",
+   "A. B. Siddique"
+  ],
+  "published": "2026-12-02",
+  "updated": "2026-12-02",
+  "primary_category": "cs.AI",
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "",
+  "topics": [
+   "circuits"
+  ],
+  "score": 4.0
+ },
+ {
+  "id": "2612.03507",
+  "title": "MoBack: End-to-End Video Background Replacement with Versatile Guidance",
+  "abstract": "Video background replacement is an important part of video post-processing and editing, and plays a crucial role in the film and animation industries. Most existing methods are designed around one type of guidance, such as textual instructions, background images, or a reference first frame, and their results often fall short of practical requirements. In this paper, we propose MoBack, a unified video background replacement model that accepts versatile guidance, including textual instructions, background images as well as reference frames, and generates the edited video in an end-to-end manner while preserving the foreground performance. Inspired by general video editing methods, we adopt a Multi-modal Large Language Model (MLLM) to understand the source video as well as versatile conditions and guide the generation process of text-to-video Diffusion Transformer (DiT). To improve the controllability of reference image guidance, we further add two learnable embeddings to the reference image tokens: a reference type embedding that distinguishes background images from reference frames, and a subframe anchor embedding that encodes the exact frame index of each reference frame. To train and evaluate our MoBack, we construct MoBack-100K, a video background replacement dataset comprising 105,191 high-quality source-target pairs with versatile guidance, alongside MoBack-Bench, an evaluation benchmark of 150 held-out test pairs. Extensive experiments demonstrate that our MoBack replaces video backgrounds with higher quality and controllability than existing methods. We will release our code, trained models, and the copyright-cleared portions of our dataset and benchmark following an internal copyright and compliance review to facilitate future research.",
+  "authors": [
+   "Dingbao Shao",
+   "Bojun Xiong",
+   "Shuai Huang",
+   "Jiawei Lu",
+   "Jun Liang",
+   "Ying Tai",
+   "Yunlong Feng",
+   "Zili Yi",
+   "Jing Li"
+  ],
+  "published": "2026-12-02",
+  "updated": "2026-12-02",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "Project page: https://orange-3dv-team.github.io/MoBack/",
+  "topics": [
+   "circuits"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2612.03224",
+  "title": "Seen but Overruled: Why Multimodal LLM Judges Miss Visual Errors and What Repairs Them",
+  "abstract": "Multimodal LLM judges score model outputs and supply training rewards, yet they often reward fluent responses that contradict the image. Is such a judge blind to the contradiction, or does it see it and rule against it anyway? We answer in three steps. Measure: CrossExam, 5,713 quadruples, crosses two paired images with two responses, each true of exactly one image, so that a correct verdict must follow the image and a judge's scores split into visual evidence and a preference for one response; eleven open judges and four closed judges behind APIs each misjudge 37-84% of the quadruples, and in most of these the evidence has the right sign but a preference matches or outweighs it. Explain: in every open judge a linear read-out of the hidden state ranks the quadruples correctly more often than the judge's own verdict, by 6 to 41 points, and activation patching traces the image to the verdict: the claim tokens read it at mid-depth, ten attention heads carry it on, and late MLPs write it into the score together with the response preference that outweighs it. Repair: under one pointwise protocol, making the judge look harder, amplifying this route and reinforcement-learning debiasing do not repair it; re-reading its own state does. Fused with the score, a read-out fitted on the benchmark's counterfactual labels improves all six judges tested by 5.5 to 29.1 points (4.3 to 27.1 when ties are not counted as errors) and transfers to natural errors, and the same signal supports abstention with a risk guarantee in distribution.",
+  "authors": [
+   "Shuyang Hou",
+   "Xuan Qi",
+   "Ting Ye",
+   "Simon Shaolei Du"
+  ],
+  "published": "2026-12-02",
+  "updated": "2026-12-02",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV",
+   "cs.CL",
+   "cs.LG"
+  ],
+  "comment": "51 pages, 17 figures",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.02560",
+  "title": "Polysemanticity Persists Across Layers: Multi-Concept Feature Descriptions for Vision Models",
+  "abstract": "Automated interpretability methods use natural-language descriptions to characterize the concepts encoded by neural network features. However, methods for vision models typically assign a single description to each neuron, without accounting for neuron polysemanticity, which refers to neurons encoding multiple, potentially unrelated concepts. Existing single-description approaches therefore can provide an incomplete account of polysemantic neurons. We introduce PRISM-V, an unsupervised, architecture- and layer-agnostic framework that describes each neuron of a vision model by several scored concepts. PRISM-V groups a neuron's most strongly activating images into concept clusters in the embedding space of a self-supervised encoder, describes each concept cluster with a vision-language model, and scores each description by how strongly images synthesized from it activate the neuron relative to natural images; the dissimilarity of a neuron's descriptions and the number of distinct concepts whose descriptions pass this score measure its polysemanticity. Across ResNet18, a Places365 ResNet50, and ViT-B/16, the best description per neuron outperforms five single-label methods on all evaluated layers. We further characterize how description quality and polysemanticity evolve with depth and find that polysemanticity persists across layers, with approximately four distinct concepts per neuron on average after filtering unsupported and near-duplicate descriptions. Beyond reliable single neuron descriptions, PRISM-V enables the analysis of neuron interactions across layers, revealing how upstream neurons can contribute to the organization and disentanglement of concepts within vision models.",
+  "authors": [
+   "Koray Tekin",
+   "Oliver Eberle",
+   "Laura Kopf"
+  ],
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV",
+   "cs.LG"
+  ],
+  "comment": "26 pages, 15 figures, 17 tables. Code: https://github.com/Koraytkn/prism-v",
+  "topics": [
+   "polysemanticity"
+  ],
+  "score": 6.0
+ },
+ {
   "id": "2612.01593",
   "title": "A Time Series is Worth 24 Features: Reading Time Series Shapes with Sparse Autoencoders",
   "abstract": "Plots let vision-language models answer questions about time series by reading patterns such as trends, cycles, and spikes. The model sees those patterns alongside the colors used to draw them, so a simple change of palette can alter its visual representation even when the underlying signal is identical. In fact, the very features that respond to a change in the signal often respond to recoloring as well. We use palette augmentations to train a sparse autoencoder to separate these two sources of variation into content and style banks. Zero-out interventions show that the content bank carries most of the information the reconstructed model uses to answer questions about the time series, with little contribution from the style bank.",

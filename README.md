@@ -262,18 +262,23 @@ applications). Each entry has one sentence on what the work shows.
 ## New papers, updated daily
 
 <!-- DAILY:START -->
-**701 papers** since 1 July 2026 · updated 2026-12-02 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
+**706 papers** since 1 July 2026 · updated 2026-12-04 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
 
 | | Topics and papers |
 |:--|:--|
-| **Theory** | Superposition `24` · Polysemanticity `25` · Computation in superposition `4` · Feature geometry `23` |
-| **Recovery methods** | Sparse autoencoders `225` · Dictionary learning `18` · Transcoders and circuits `44` · Parameter decomposition `4` · Absorption and splitting `7` |
-| **Interpretability** | Steering `226` · Mechanistic interpretability `267` |
+| **Theory** | Superposition `24` · Polysemanticity `26` · Computation in superposition `4` · Feature geometry `23` |
+| **Recovery methods** | Sparse autoencoders `225` · Dictionary learning `18` · Transcoders and circuits `46` · Parameter decomposition `4` · Absorption and splitting `7` |
+| **Interpretability** | Steering `226` · Mechanistic interpretability `269` |
 
 ### Latest papers
 
 | Date | Paper | Topics |
 |:--|:--|:--|
+| Dec&nbsp;3 | [TS-Edit: A Model Editing Framework for Adversarial Defense in Time-Series Foundation Models](https://arxiv.org/abs/2612.04835) | <sub>Mechanistic interpretability</sub> |
+| Dec&nbsp;2 | [Same Component, Different Role: Automatic Role-Aware Circuit Discovery](https://arxiv.org/abs/2612.03340) | <sub>Transcoders and circuits</sub> |
+| Dec&nbsp;2 | [MoBack: End-to-End Video Background Replacement with Versatile Guidance](https://arxiv.org/abs/2612.03507) | <sub>Transcoders and circuits</sub> |
+| Dec&nbsp;2 | [Seen but Overruled: Why Multimodal LLM Judges Miss Visual Errors and What Repairs Them](https://arxiv.org/abs/2612.03224) | <sub>Mechanistic interpretability</sub> |
+| Dec&nbsp;1 | [Polysemanticity Persists Across Layers: Multi-Concept Feature Descriptions for Vision Models](https://arxiv.org/abs/2612.02560) | <sub>Polysemanticity</sub> |
 | Dec&nbsp;1 | [A Time Series is Worth 24 Features: Reading Time Series Shapes with Sparse Autoencoders](https://arxiv.org/abs/2612.01593) | <sub>Sparse autoencoders</sub> |
 | Dec&nbsp;1 | [Extending Difference-in-Means Activation Steering with Reference Points and Covariance Structure](https://arxiv.org/abs/2612.00787) | <sub>Steering</sub> |
 | Dec&nbsp;1 | [Does Fallacy Detection Prevent Judgment Change in LLMs under Fallacious Persuasion? Internal Representations and Vector Intervention](https://arxiv.org/abs/2612.01248) | <sub>Steering</sub> |
@@ -281,21 +286,16 @@ applications). Each entry has one sentence on what the work shows.
 | Nov&nbsp;30 | [Superposition and Adversarial Robustness Under Controlled Scale](https://arxiv.org/abs/2612.00222) | <sub>Superposition</sub> |
 | Nov&nbsp;30 | [Sparse Importance Is Not a Sparse Decomposition: A Routing-Consistency Check for Parameter Decomposition](https://arxiv.org/abs/2612.00458) | <sub>Parameter decomposition</sub> |
 | Nov&nbsp;30 | [Sparse Autoencoders Reveal Interpretable Egocentric State-Change Features in Frozen V-JEPA Representations](https://arxiv.org/abs/2611.41299) | <sub>Sparse autoencoders</sub> |
-| Nov&nbsp;30 | [Interpreting Driving World Models with Spatial Block-Sparse Features](https://arxiv.org/abs/2611.41523) | <sub>Sparse autoencoders, Mechanistic interpretability</sub> |
 | Nov&nbsp;30 | [Espalier: Sparse Causal Interfaces from Joint First-Order Geometry](https://arxiv.org/abs/2612.00450) | <sub>Transcoders and circuits, Mechanistic interpretability</sub> |
-| Nov&nbsp;30 | [ConceptBasis](https://arxiv.org/abs/2611.41772) | <sub>Feature geometry</sub> |
-| Nov&nbsp;30 | [LensLapse: In-Browser Logit Lens for Interactive Exploration of Language Model Training Dynamics](https://arxiv.org/abs/2611.41539) | <sub>Mechanistic interpretability</sub> |
-| Nov&nbsp;30 | [SteeringFrames: Innocuous Changes that Steer Multimodal Language Models](https://arxiv.org/abs/2611.40293) | <sub>Steering, Mechanistic interpretability</sub> |
+| Nov&nbsp;30 | [Interpreting Driving World Models with Spatial Block-Sparse Features](https://arxiv.org/abs/2611.41523) | <sub>Sparse autoencoders, Mechanistic interpretability</sub> |
 | Nov&nbsp;30 | [CityPedia: Mask-Grounded Concept Acquisition for Urban Visual Analysis](https://arxiv.org/abs/2612.00548) | <sub>Sparse autoencoders</sub> |
+| Nov&nbsp;30 | [ChemSteer: Controllable Molecular Generation via Locally Linear Steering in Chemical Language Models](https://arxiv.org/abs/2612.00454) | <sub>Feature geometry</sub> |
 | Nov&nbsp;30 | [Natural Language Dictionaries: Learning Interpretable Decompositions of LLM Behavior](https://arxiv.org/abs/2612.00242) | <sub>Sparse autoencoders</sub> |
 | Nov&nbsp;30 | [One RING to Unlearn Them All: Concept Erasure from the Consensus of Unlearned Models](https://arxiv.org/abs/2612.00112) | <sub>Sparse autoencoders</sub> |
-| Nov&nbsp;30 | [ChemSteer: Controllable Molecular Generation via Locally Linear Steering in Chemical Language Models](https://arxiv.org/abs/2612.00454) | <sub>Feature geometry</sub> |
-| Nov&nbsp;30 | [Says Left, Reaches Right: Language and Action Diverge in a Hybrid VLA](https://arxiv.org/abs/2611.41640) | <sub>Mechanistic interpretability</sub> |
-| Nov&nbsp;30 | [Tracing LLM Bias across Training: an Empirical Study on Bias Emergence, Training Configurations, and Mechanisms](https://arxiv.org/abs/2611.41054) | <sub>Mechanistic interpretability</sub> |
-| Nov&nbsp;29 | [How Well Do Pre-Generation Answer Error Probes Transfer? Controlled Evidence in Gemma-3](https://arxiv.org/abs/2611.39575) | <sub>Sparse autoencoders</sub> |
-| Nov&nbsp;29 | [Optimizing Local Explanations in Private Tree Ensembles](https://arxiv.org/abs/2611.40069) | <sub>Mechanistic interpretability</sub> |
+| Nov&nbsp;30 | [ConceptBasis](https://arxiv.org/abs/2611.41772) | <sub>Feature geometry</sub> |
+| Nov&nbsp;30 | [LensLapse: In-Browser Logit Lens for Interactive Exploration of Language Model Training Dynamics](https://arxiv.org/abs/2611.41539) | <sub>Mechanistic interpretability</sub> |
 
-<sub>The other 681 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
+<sub>The other 686 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
 <!-- DAILY:END -->
 
 ## How the daily feed works

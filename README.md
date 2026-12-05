@@ -262,19 +262,22 @@ applications). Each entry has one sentence on what the work shows.
 ## New papers, updated daily
 
 <!-- DAILY:START -->
-**706 papers** since 1 July 2026 · updated 2026-12-04 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
+**709 papers** since 1 July 2026 · updated 2026-12-05 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
 
 | | Topics and papers |
 |:--|:--|
-| **Theory** | Superposition `24` · Polysemanticity `26` · Computation in superposition `4` · Feature geometry `23` |
-| **Recovery methods** | Sparse autoencoders `225` · Dictionary learning `18` · Transcoders and circuits `46` · Parameter decomposition `4` · Absorption and splitting `7` |
-| **Interpretability** | Steering `226` · Mechanistic interpretability `269` |
+| **Theory** | Superposition `24` · Polysemanticity `26` · Computation in superposition `4` · Feature geometry `24` |
+| **Recovery methods** | Sparse autoencoders `225` · Dictionary learning `18` · Transcoders and circuits `47` · Parameter decomposition `4` · Absorption and splitting `7` |
+| **Interpretability** | Steering `226` · Mechanistic interpretability `270` |
 
 ### Latest papers
 
 | Date | Paper | Topics |
 |:--|:--|:--|
+| Dec&nbsp;3 | [What a Full Patch Can Tell Us About a Sparse Transcoder: Native readout responses from local slopes to donor replacement](https://arxiv.org/abs/2612.06206) | <sub>Transcoders and circuits</sub> |
+| Dec&nbsp;3 | [Linear? Representation? Hypothesis?](https://arxiv.org/abs/2612.06321) | <sub>Feature geometry</sub> |
 | Dec&nbsp;3 | [TS-Edit: A Model Editing Framework for Adversarial Defense in Time-Series Foundation Models](https://arxiv.org/abs/2612.04835) | <sub>Mechanistic interpretability</sub> |
+| Dec&nbsp;3 | [What Transfers to Action: Linking VLM Capabilities to VLA Performance](https://arxiv.org/abs/2612.05699) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;2 | [Same Component, Different Role: Automatic Role-Aware Circuit Discovery](https://arxiv.org/abs/2612.03340) | <sub>Transcoders and circuits</sub> |
 | Dec&nbsp;2 | [MoBack: End-to-End Video Background Replacement with Versatile Guidance](https://arxiv.org/abs/2612.03507) | <sub>Transcoders and circuits</sub> |
 | Dec&nbsp;2 | [Seen but Overruled: Why Multimodal LLM Judges Miss Visual Errors and What Repairs Them](https://arxiv.org/abs/2612.03224) | <sub>Mechanistic interpretability</sub> |
@@ -291,11 +294,8 @@ applications). Each entry has one sentence on what the work shows.
 | Nov&nbsp;30 | [CityPedia: Mask-Grounded Concept Acquisition for Urban Visual Analysis](https://arxiv.org/abs/2612.00548) | <sub>Sparse autoencoders</sub> |
 | Nov&nbsp;30 | [ChemSteer: Controllable Molecular Generation via Locally Linear Steering in Chemical Language Models](https://arxiv.org/abs/2612.00454) | <sub>Feature geometry</sub> |
 | Nov&nbsp;30 | [Natural Language Dictionaries: Learning Interpretable Decompositions of LLM Behavior](https://arxiv.org/abs/2612.00242) | <sub>Sparse autoencoders</sub> |
-| Nov&nbsp;30 | [One RING to Unlearn Them All: Concept Erasure from the Consensus of Unlearned Models](https://arxiv.org/abs/2612.00112) | <sub>Sparse autoencoders</sub> |
-| Nov&nbsp;30 | [ConceptBasis](https://arxiv.org/abs/2611.41772) | <sub>Feature geometry</sub> |
-| Nov&nbsp;30 | [LensLapse: In-Browser Logit Lens for Interactive Exploration of Language Model Training Dynamics](https://arxiv.org/abs/2611.41539) | <sub>Mechanistic interpretability</sub> |
 
-<sub>The other 686 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
+<sub>The other 689 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
 <!-- DAILY:END -->
 
 ## How the daily feed works

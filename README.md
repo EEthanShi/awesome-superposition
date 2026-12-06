@@ -262,7 +262,7 @@ applications). Each entry has one sentence on what the work shows.
 ## New papers, updated daily
 
 <!-- DAILY:START -->
-**709 papers** since 1 July 2026 · updated 2026-12-05 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
+**709 papers** since 1 July 2026 · updated 2026-12-06 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
 
 | | Topics and papers |
 |:--|:--|
@@ -276,8 +276,8 @@ applications). Each entry has one sentence on what the work shows.
 |:--|:--|:--|
 | Dec&nbsp;3 | [What a Full Patch Can Tell Us About a Sparse Transcoder: Native readout responses from local slopes to donor replacement](https://arxiv.org/abs/2612.06206) | <sub>Transcoders and circuits</sub> |
 | Dec&nbsp;3 | [Linear? Representation? Hypothesis?](https://arxiv.org/abs/2612.06321) | <sub>Feature geometry</sub> |
-| Dec&nbsp;3 | [TS-Edit: A Model Editing Framework for Adversarial Defense in Time-Series Foundation Models](https://arxiv.org/abs/2612.04835) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;3 | [What Transfers to Action: Linking VLM Capabilities to VLA Performance](https://arxiv.org/abs/2612.05699) | <sub>Mechanistic interpretability</sub> |
+| Dec&nbsp;3 | [TS-Edit: A Model Editing Framework for Adversarial Defense in Time-Series Foundation Models](https://arxiv.org/abs/2612.04835) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;2 | [Same Component, Different Role: Automatic Role-Aware Circuit Discovery](https://arxiv.org/abs/2612.03340) | <sub>Transcoders and circuits</sub> |
 | Dec&nbsp;2 | [MoBack: End-to-End Video Background Replacement with Versatile Guidance](https://arxiv.org/abs/2612.03507) | <sub>Transcoders and circuits</sub> |
 | Dec&nbsp;2 | [Seen but Overruled: Why Multimodal LLM Judges Miss Visual Errors and What Repairs Them](https://arxiv.org/abs/2612.03224) | <sub>Mechanistic interpretability</sub> |

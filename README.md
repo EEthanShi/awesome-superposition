@@ -262,18 +262,24 @@ applications). Each entry has one sentence on what the work shows.
 ## New papers, updated daily
 
 <!-- DAILY:START -->
-**709 papers** since 1 July 2026 · updated 2026-12-06 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
+**715 papers** since 1 July 2026 · updated 2026-12-07 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
 
 | | Topics and papers |
 |:--|:--|
 | **Theory** | Superposition `24` · Polysemanticity `26` · Computation in superposition `4` · Feature geometry `24` |
-| **Recovery methods** | Sparse autoencoders `225` · Dictionary learning `18` · Transcoders and circuits `47` · Parameter decomposition `4` · Absorption and splitting `7` |
-| **Interpretability** | Steering `226` · Mechanistic interpretability `270` |
+| **Recovery methods** | Sparse autoencoders `228` · Dictionary learning `18` · Transcoders and circuits `48` · Parameter decomposition `4` · Absorption and splitting `7` |
+| **Interpretability** | Steering `228` · Mechanistic interpretability `270` |
 
 ### Latest papers
 
 | Date | Paper | Topics |
 |:--|:--|:--|
+| Dec&nbsp;4 | [Sparse Autoencoder Features Causally Influence Active-Site Token Predictions](https://arxiv.org/abs/2612.07896) | <sub>Sparse autoencoders</sub> |
+| Dec&nbsp;4 | [Say What You See: Interpretable Sparse Autoencoder Gating for Vision-Language Hallucination Reduction](https://arxiv.org/abs/2612.07587) | <sub>Sparse autoencoders</sub> |
+| Dec&nbsp;4 | [Cross-Model Circuit Discovery](https://arxiv.org/abs/2612.06811) | <sub>Transcoders and circuits</sub> |
+| Dec&nbsp;4 | [Characterizing the Aesthetic Defaults of Generative Image Models](https://arxiv.org/abs/2612.07254) | <sub>Sparse autoencoders</sub> |
+| Dec&nbsp;4 | [CompactSkills: From Textual Skills to Latent Steering for LLM Agents](https://arxiv.org/abs/2612.07134) | <sub>Steering</sub> |
+| Dec&nbsp;4 | [Bridging the Gap Between Predictiveness and Steerability on Verifiable Tasks](https://arxiv.org/abs/2612.06690) | <sub>Steering</sub> |
 | Dec&nbsp;3 | [What a Full Patch Can Tell Us About a Sparse Transcoder: Native readout responses from local slopes to donor replacement](https://arxiv.org/abs/2612.06206) | <sub>Transcoders and circuits</sub> |
 | Dec&nbsp;3 | [Linear? Representation? Hypothesis?](https://arxiv.org/abs/2612.06321) | <sub>Feature geometry</sub> |
 | Dec&nbsp;3 | [What Transfers to Action: Linking VLM Capabilities to VLA Performance](https://arxiv.org/abs/2612.05699) | <sub>Mechanistic interpretability</sub> |
@@ -288,14 +294,8 @@ applications). Each entry has one sentence on what the work shows.
 | Dec&nbsp;1 | [Right Fact, Wrong Person: Tracing Shared-Source Retrieval Across Model Scales and Architectures](https://arxiv.org/abs/2612.01038) | <sub>Steering</sub> |
 | Nov&nbsp;30 | [Superposition and Adversarial Robustness Under Controlled Scale](https://arxiv.org/abs/2612.00222) | <sub>Superposition</sub> |
 | Nov&nbsp;30 | [Sparse Importance Is Not a Sparse Decomposition: A Routing-Consistency Check for Parameter Decomposition](https://arxiv.org/abs/2612.00458) | <sub>Parameter decomposition</sub> |
-| Nov&nbsp;30 | [Sparse Autoencoders Reveal Interpretable Egocentric State-Change Features in Frozen V-JEPA Representations](https://arxiv.org/abs/2611.41299) | <sub>Sparse autoencoders</sub> |
-| Nov&nbsp;30 | [Espalier: Sparse Causal Interfaces from Joint First-Order Geometry](https://arxiv.org/abs/2612.00450) | <sub>Transcoders and circuits, Mechanistic interpretability</sub> |
-| Nov&nbsp;30 | [Interpreting Driving World Models with Spatial Block-Sparse Features](https://arxiv.org/abs/2611.41523) | <sub>Sparse autoencoders, Mechanistic interpretability</sub> |
-| Nov&nbsp;30 | [CityPedia: Mask-Grounded Concept Acquisition for Urban Visual Analysis](https://arxiv.org/abs/2612.00548) | <sub>Sparse autoencoders</sub> |
-| Nov&nbsp;30 | [ChemSteer: Controllable Molecular Generation via Locally Linear Steering in Chemical Language Models](https://arxiv.org/abs/2612.00454) | <sub>Feature geometry</sub> |
-| Nov&nbsp;30 | [Natural Language Dictionaries: Learning Interpretable Decompositions of LLM Behavior](https://arxiv.org/abs/2612.00242) | <sub>Sparse autoencoders</sub> |
 
-<sub>The other 689 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
+<sub>The other 695 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
 <!-- DAILY:END -->
 
 ## How the daily feed works

@@ -262,18 +262,29 @@ applications). Each entry has one sentence on what the work shows.
 ## New papers, updated daily
 
 <!-- DAILY:START -->
-**715 papers** since 1 July 2026 · updated 2026-12-07 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
+**726 papers** since 1 July 2026 · updated 2026-12-08 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
 
 | | Topics and papers |
 |:--|:--|
-| **Theory** | Superposition `24` · Polysemanticity `26` · Computation in superposition `4` · Feature geometry `24` |
-| **Recovery methods** | Sparse autoencoders `228` · Dictionary learning `18` · Transcoders and circuits `48` · Parameter decomposition `4` · Absorption and splitting `7` |
-| **Interpretability** | Steering `228` · Mechanistic interpretability `270` |
+| **Theory** | Superposition `25` · Polysemanticity `26` · Computation in superposition `4` · Feature geometry `24` |
+| **Recovery methods** | Sparse autoencoders `232` · Dictionary learning `18` · Transcoders and circuits `48` · Parameter decomposition `4` · Absorption and splitting `7` |
+| **Interpretability** | Steering `232` · Mechanistic interpretability `273` |
 
 ### Latest papers
 
 | Date | Paper | Topics |
 |:--|:--|:--|
+| Dec&nbsp;7 | [Finite-Sample Feature Recovery and Gradient-Aligned Activation Steering of Personas](https://arxiv.org/abs/2612.10211) | <sub>Superposition, Steering</sub> |
+| Dec&nbsp;7 | [Where, When, and How to Steer Diffusion Language Models](https://arxiv.org/abs/2612.11158) | <sub>Steering</sub> |
+| Dec&nbsp;6 | [Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases](https://arxiv.org/abs/2612.09835) | <sub>Sparse autoencoders</sub> |
+| Dec&nbsp;6 | [Knowledge Circuits for Knowledge Manipulation in Large Language Models](https://arxiv.org/abs/2612.09775) | <sub>Mechanistic interpretability</sub> |
+| Dec&nbsp;6 | [Do LLM Agents Know When They Will Fail? Probing Trajectory-Level Outcome Signals in Interactive Decision-Making](https://arxiv.org/abs/2612.09388) | <sub>Mechanistic interpretability</sub> |
+| Dec&nbsp;6 | [Interpreting Learned Self-Organization in Neural Particle Automata: Analysis and Visualization of Internal Dynamics](https://arxiv.org/abs/2612.09387) | <sub>Mechanistic interpretability</sub> |
+| Dec&nbsp;5 | [Beyond Activation Snapshots: Interpreting Sparse Autoencoder Features through Natural Visual Trajectories](https://arxiv.org/abs/2612.09091) | <sub>Sparse autoencoders</sub> |
+| Dec&nbsp;5 | [PI-SAE: Aligning Sparse Autoencoders with Shape-Part Concepts for 3D Multimodal Foundation Models](https://arxiv.org/abs/2612.08557) | <sub>Sparse autoencoders</sub> |
+| Dec&nbsp;5 | [TransLatent: A Unified Coordinate Frame for the Shared Geometry of Residual Layer Activations in Language Models](https://arxiv.org/abs/2612.09098) | <sub>Sparse autoencoders</sub> |
+| Dec&nbsp;5 | [Revisiting Activation Steering Through an Optimization Lens](https://arxiv.org/abs/2612.08673) | <sub>Steering</sub> |
+| Dec&nbsp;5 | [Counterfactual Concept Edits for Grounded Analysis of Representations and Steering in Vision Models](https://arxiv.org/abs/2612.08545) | <sub>Steering</sub> |
 | Dec&nbsp;4 | [Sparse Autoencoder Features Causally Influence Active-Site Token Predictions](https://arxiv.org/abs/2612.07896) | <sub>Sparse autoencoders</sub> |
 | Dec&nbsp;4 | [Say What You See: Interpretable Sparse Autoencoder Gating for Vision-Language Hallucination Reduction](https://arxiv.org/abs/2612.07587) | <sub>Sparse autoencoders</sub> |
 | Dec&nbsp;4 | [Cross-Model Circuit Discovery](https://arxiv.org/abs/2612.06811) | <sub>Transcoders and circuits</sub> |
@@ -283,19 +294,8 @@ applications). Each entry has one sentence on what the work shows.
 | Dec&nbsp;3 | [What a Full Patch Can Tell Us About a Sparse Transcoder: Native readout responses from local slopes to donor replacement](https://arxiv.org/abs/2612.06206) | <sub>Transcoders and circuits</sub> |
 | Dec&nbsp;3 | [Linear? Representation? Hypothesis?](https://arxiv.org/abs/2612.06321) | <sub>Feature geometry</sub> |
 | Dec&nbsp;3 | [What Transfers to Action: Linking VLM Capabilities to VLA Performance](https://arxiv.org/abs/2612.05699) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;3 | [TS-Edit: A Model Editing Framework for Adversarial Defense in Time-Series Foundation Models](https://arxiv.org/abs/2612.04835) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;2 | [Same Component, Different Role: Automatic Role-Aware Circuit Discovery](https://arxiv.org/abs/2612.03340) | <sub>Transcoders and circuits</sub> |
-| Dec&nbsp;2 | [MoBack: End-to-End Video Background Replacement with Versatile Guidance](https://arxiv.org/abs/2612.03507) | <sub>Transcoders and circuits</sub> |
-| Dec&nbsp;2 | [Seen but Overruled: Why Multimodal LLM Judges Miss Visual Errors and What Repairs Them](https://arxiv.org/abs/2612.03224) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;1 | [Polysemanticity Persists Across Layers: Multi-Concept Feature Descriptions for Vision Models](https://arxiv.org/abs/2612.02560) | <sub>Polysemanticity</sub> |
-| Dec&nbsp;1 | [A Time Series is Worth 24 Features: Reading Time Series Shapes with Sparse Autoencoders](https://arxiv.org/abs/2612.01593) | <sub>Sparse autoencoders</sub> |
-| Dec&nbsp;1 | [Extending Difference-in-Means Activation Steering with Reference Points and Covariance Structure](https://arxiv.org/abs/2612.00787) | <sub>Steering</sub> |
-| Dec&nbsp;1 | [Does Fallacy Detection Prevent Judgment Change in LLMs under Fallacious Persuasion? Internal Representations and Vector Intervention](https://arxiv.org/abs/2612.01248) | <sub>Steering</sub> |
-| Dec&nbsp;1 | [Right Fact, Wrong Person: Tracing Shared-Source Retrieval Across Model Scales and Architectures](https://arxiv.org/abs/2612.01038) | <sub>Steering</sub> |
-| Nov&nbsp;30 | [Superposition and Adversarial Robustness Under Controlled Scale](https://arxiv.org/abs/2612.00222) | <sub>Superposition</sub> |
-| Nov&nbsp;30 | [Sparse Importance Is Not a Sparse Decomposition: A Routing-Consistency Check for Parameter Decomposition](https://arxiv.org/abs/2612.00458) | <sub>Parameter decomposition</sub> |
 
-<sub>The other 695 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
+<sub>The other 706 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
 <!-- DAILY:END -->
 
 ## How the daily feed works

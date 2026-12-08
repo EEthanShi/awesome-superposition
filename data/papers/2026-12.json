@@ -1,5 +1,260 @@
 [
  {
+  "id": "2612.10211",
+  "title": "Finite-Sample Feature Recovery and Gradient-Aligned Activation Steering of Personas",
+  "abstract": "Rank-1 activation interventions based on steering or persona vectors are an efficient but unreliable way to control the outputs of language models. Their efficacy exhibits substantial variance across concepts and intervention sites, which has been hypothesized to depend on how cleanly the empirically estimated vector is linearly extracted from the noisy activation space. We first make this claim more rigorous by theoretically characterizing the conditions under which a finite-sample difference of means steering vector can be \\textit{recovered} (has positive cosine similarity with a target feature direction) under a linear feature-superposition model. Using the multiple choice logit gradients as empirical proxies for target feature directions, we show that positive alignment between empirical steering vector and these gradients can positively predict steerability across 26 persona datasets. Finally, we show that projecting the mean logit gradient onto the top-principal subspaces of centered contrastive activation differences yields a steering vector that outperforms standard difference-in-means vector.",
+  "authors": [
+   "Prajjwal Bhattarai",
+   "Tuka Alhanai"
+  ],
+  "published": "2026-12-07",
+  "updated": "2026-12-07",
+  "primary_category": "cs.AI",
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "",
+  "topics": [
+   "superposition",
+   "steering"
+  ],
+  "score": 6.0
+ },
+ {
+  "id": "2612.11158",
+  "title": "Where, When, and How to Steer Diffusion Language Models",
+  "abstract": "Activation steering edits language model generations without additional training. Compared to autoregressive models, diffusion language models (DLMs) work by unmasking tokens over multiple denoising steps; thus, steering algorithms require simultaneously choosing where to intervene (prompt, committed, or masked tokens), when (at which denoising step), and how (in what direction and with what magnitude). Prior work either fixes these choices by design, tests them in isolation, or evaluates methods under different protocols, leaving it open which choice most affects performance. We study all three systematically. We adapt contextual linear activation steering (CLAS) to DLMs, learning steering strength from hidden states via masked denoising, with one recipe per task, model, and region, so regions and schedules compare without retuning. On two DLM families and four tasks, prompt tokens carry most of the effect. The strength is flat along denoising: reading after part of the response is committed suffices. The learned strength matches or beats a constant tuned by grid search. The resulting configuration matches or outperforms three published methods in most conditions.",
+  "authors": [
+   "Simone Petruzzi",
+   "Maximo Rulli",
+   "Asia Beatrice Uboldi",
+   "André F. T. Martins",
+   "Simone Scardapane",
+   "Giuseppe Attanasio"
+  ],
+  "published": "2026-12-07",
+  "updated": "2026-12-07",
+  "primary_category": "cs.CL",
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ],
+  "comment": "",
+  "topics": [
+   "steering"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.09835",
+  "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases",
+  "abstract": "Across GPT-2 Small, Gemma-2-2B, and Llama-3.1-8B, replacing individual words in natural text induces layerwise hidden-state directions that generalize to unseen contexts (even sentences where those words never appear) and causally steer predictions. Building on this finding, we introduce the Counterfactual Lexical Basis (CLB), a zero-training, natively named coordinate system replacing train-then-label Sparse Autoencoders (SAEs). Using a frozen Transformer strictly in forward mode, a CLB separates an explicit linear backbone from a selectable reference layer, averages same-position real-corpus word replacement shifts by canonical word name and source role (self vs. context) across all layers simultaneously, and encodes unseen states as sparse signed combinations of these named directions, requiring zero gradient updates and zero post-hoc LLM labeling. Across three evaluation protocols, CLBs win 581/600 reconstruction and language-modeling comparisons against 20 public Gemma Scope and Llama Scope checkpoints, sweep 120/120 across four Gemma depths from 8,192 articles (0.003% of Gemma Scope's tokens), and beat 3-seed 70-epoch residual SAEs on 71/72 GPT-2 disambiguation panels under identical corpus, backbone, width, and solver. Causally, full-code swaps (S=512) on Gemma L24 and Llama L30 reproduce 78.7% to 82.3% of true-residual flips at >99.6% precision, while matched-solver audits uncover a clean geometric division between word-anchored CLB coordinates and concentrated cross-word SAE features.",
+  "authors": [
+   "Kaixiang Shu"
+  ],
+  "published": "2026-12-06",
+  "updated": "2026-12-06",
+  "primary_category": "cs.CL",
+  "categories": [
+   "cs.CL"
+  ],
+  "comment": "",
+  "topics": [
+   "sae"
+  ],
+  "score": 4.0
+ },
+ {
+  "id": "2612.09775",
+  "title": "Knowledge Circuits for Knowledge Manipulation in Large Language Models",
+  "abstract": "Knowledge editing aims to update the factual knowledge of large language models (LLMs) without full retraining, while preserving unrelated knowledge and general capabilities. Recent methods inspired by the 'FFN-as-memory' view have achieved promising results on single-hop factual editing. However, their edited knowledge often fails to generalize to downstream reasoning scenarios, particularly multi-hop questions that require the updated fact to be composed with other pieces of knowledge. In this paper, we study knowledge editing from a circuit-level perspective. We argue that factual knowledge should not be understood solely as localized FFN memories, but rather as computations supported by distributed circuits involving information extraction, routing, and integration. Our analysis of knowledge circuits reveals that FFN-centered editing methods may update local associations without ensuring that the new knowledge is accessible to the reasoning pathways that depend on it. Motivated by this finding, we propose CaKE+, a continual editing method that incorporates circuit-level constraints into the editing process. CaKE+ first constructs circuit-aware data aligned with the model's multi-hop reasoning procedure, and then identifies batch-level critical circuit components to guide constrained parameter updates. Experiments on continual editing benchmarks demonstrate that CaKE+ substantially improves the use of edited knowledge in multi-hop question answering, while maintaining locality and general capability preservation. These results indicate that mechanistic interpretability can serve not only as an analysis tool, but also as a principled basis for designing more reliable knowledge editing methods.",
+  "authors": [
+   "Yunzhi Yao",
+   "Ningyu Zhang",
+   "Buqiang Xu",
+   "Hao Deng",
+   "Xu Wang",
+   "Shumin Deng",
+   "Mengru Wang",
+   "Xiang Wang",
+   "Huajun Chen"
+  ],
+  "published": "2026-12-06",
+  "updated": "2026-12-06",
+  "primary_category": "cs.CL",
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ],
+  "comment": "17 pages. This work builds on the paper arXiv:2503.16356 and introduces a continual knowledge editing setting, batch-level circuit-guided parameter selection, and constrained fine-tuning",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.09388",
+  "title": "Do LLM Agents Know When They Will Fail? Probing Trajectory-Level Outcome Signals in Interactive Decision-Making",
+  "abstract": "Large language models deployed as interactive agents make sequences of decisions in stateful environments. Whether they internally represent how a trajectory will end remains unknown. We show that they do. What is decodable depends on how success and failure are organized in activation space, not on model capability or scale. We probe the residual stream of five models from two families (7B to 72B) on WebShop and ALFWorld trajectories, selecting layers on held-out data and scoring outcomes per trajectory. A centroid-difference probe reaches AUROC 0.577 to 0.851 across all ten model-environment combinations. Layer-0 embeddings stay near chance, so the signal is computed by the model, not inherited from the prompt. A five-part confound protocol rules out prompt length, action identity, task memorization, and task difficulty; under an independent difficulty measure the signal survives stratification into easy, medium, and hard terciles. It emerges within the first three decision steps and follows a severity gradient that holds across models: exploration failures are easiest to detect, near-misses hardest. Activation patching then asks what this representation is for. Substituting a successful trajectory's hidden state into a failing episode and replaying it live in the environment never improves final reward, at either patching scale. The outcome representation behaves as a distributed summary of what the agent has done, not a control variable the agent can steer.",
+  "authors": [
+   "Kamal Sherawat",
+   "Sheng Liu",
+   "Morteza Ziyadi",
+   "Ming Jin"
+  ],
+  "published": "2026-12-06",
+  "updated": "2026-12-06",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "Includes supplementary material",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.09387",
+  "title": "Interpreting Learned Self-Organization in Neural Particle Automata: Analysis and Visualization of Internal Dynamics",
+  "abstract": "Neural Cellular Automata (NCA), Neural Particle Automata (NPA), and other learnable cellular automata architectures offer a new paradigm for designing self-organizing systems by optimizing local update rules directly from task objectives. Although these models can learn local interactions that produce complex global patterns nearly impossible to design by hand, how local interactions give rise to global behavior remains poorly understood. In this work, we investigate the internal state dynamics of NPA, whose continuous spatiotemporal updates operate directly on spatial points, to analyze and visualize how learned self-organization solves 2D and 3D point-cloud classification tasks. Alongside two real-world benchmarks (PointMNIST and SHREC11), we introduce LOOPS, a synthetic dataset of curves with varying topologies designed so that classification requires aggregating global structure rather than relying on local cues alone. Using a sliced Wasserstein distance framework (including a time-integrated metric), we quantitatively track internal state distributions over time and reveal interpretable dynamical behaviors, including progressive, class-dependent separation. Complementarily, we project latent trajectories using UMAP and build an interactive visualization tool linking latent state space to spatial coordinates, uncovering the unsupervised emergence of meso-scale geometric features. Across both synthetic and real-world datasets, our results demonstrate hierarchical feature development over continuous time and space---from local geometry to meso-scale structures and, ultimately, global class-specific representations---advancing mechanistic interpretability for NPA and other learnable self-organizing models.",
+  "authors": [
+   "Hyunsoo Kim",
+   "Woojoo Lee",
+   "Rafsan Habibullayev",
+   "Jinah Park"
+  ],
+  "published": "2026-12-06",
+  "updated": "2026-12-06",
+  "primary_category": "cs.NE",
+  "categories": [
+   "cs.NE",
+   "cs.LG"
+  ],
+  "comment": "19 pages, 21 figures",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.09091",
+  "title": "Beyond Activation Snapshots: Interpreting Sparse Autoencoder Features through Natural Visual Trajectories",
+  "abstract": "Sparse autoencoders (SAEs) help interpret visual representations, but highly activating images often contain multiple correlated attributes, obscuring the meaning of individual features. We propose natural visual trajectories that reveal how image content changes with SAE responses within a shared context. Our key insight is that feature-related changes tend to recur across generations, while unrelated changes vary. We exploit this consistency by searching a pretrained diffusion model for images with different SAE responses. We then use LoRA with SAE response conditioning and paired velocity-difference learning to capture shared visual changes across these images. Spatial guidance further suppresses unrelated changes. The resulting trajectories help identify which visual attributes consistently vary with a feature's response.",
+  "authors": [
+   "Jiayuan Zhang",
+   "Quanshi Zhang"
+  ],
+  "published": "2026-12-05",
+  "updated": "2026-12-05",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "",
+  "topics": [
+   "sae"
+  ],
+  "score": 4.0
+ },
+ {
+  "id": "2612.08557",
+  "title": "PI-SAE: Aligning Sparse Autoencoders with Shape-Part Concepts for 3D Multimodal Foundation Models",
+  "abstract": "Pretrained 3D multimodal foundation models learn rich point-cloud representations, yet their internal representations remain largely opaque. Sparse autoencoders (SAEs) offer a promising approach to concept-level interpretation by decomposing dense representations into sparse latent directions. Although SAEs have been studied in language and 2D vision foundation models, their application to 3D multimodal foundation models remains largely unexplored. For 3D multimodal models, shape-part concepts such as chair back and lamp shade provide a natural basis for interpretation. However, conventional SAEs are discovery-oriented and provide no mechanism for ensuring that predefined shape-part concepts are represented in the SAE latent. In this paper, we introduce the Part-Intervention Sparse Autoencoder (PI-SAE), an intervention-based training framework that encourages SAE to encode a predefined set of shape-part concepts. The core idea of PI-SAE is to remove a target part from a point cloud and encourage the resulting activation change to be captured by a small subset of latent directions, thereby encouraging those directions to encode the corresponding part concept. Experiments show that PI-SAE learns more class-specific latent directions than a conventional reconstruction-only SAE. Human audits further demonstrate that PI-SAE successfully captures the target part concepts, while part-removal experiments provide causal evidence for this alignment. Finally, we show that PI-SAE can be used as a concept bottleneck for interpretable point-cloud classification.",
+  "authors": [
+   "Jie Ma",
+   "Yi Zhu"
+  ],
+  "published": "2026-12-05",
+  "updated": "2026-12-05",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "",
+  "topics": [
+   "sae"
+  ],
+  "score": 4.0
+ },
+ {
+  "id": "2612.09098",
+  "title": "TransLatent: A Unified Coordinate Frame for the Shared Geometry of Residual Layer Activations in Language Models",
+  "abstract": "Do independently trained language models learn a common internal representation of language? Large language models are widely hypothesized to learn a shared geometry of text, and we discover that this property holds for their residual streams. We introduce TransLatent: the first unified coordinate frame for the residual streams of independently trained language models that supports next-token prediction, generalizing across 20 models from 10 families (135M-72B parameters and stream widths of 576-8,192). TransLatent builds a shared coordinate system by fitting $M$ orthogonal maps from normalized token and passage states, compared with $M(M-1)$ maps when each directed pair is fitted independently. We fit the frame on six core models and attach 14 held-out models with one map each. The frame supports next-token prediction from a single model's translated states or the pooled states of multiple models. On held-out documents, pooling five source models into the mid-depth residual state of another model recovers 93.5% of the next-token loss gap to the mean-state baseline against 92.4% for a linear model stitch optimized directly on the loss. Single-source recovery averages 89.9% across 30 core pairs and 89.7% for held-out models. In a 512-feature sparse autoencoder (SAE) trained on passage states, 478 of 507 active features are shared across all 15 core pairs ($r \\geq 0.7$), with 84.9% mean feature agreement across the 14 held-out models. The TransLatent frame enables cross-model steering at 97% of the within-model score for supervised vectors and 120% for unsupervised vectors learned from pooled passage states. We open-source our code at https://github.com/poloclub/TransLatent and release the TransLatent Python package at https://pypi.org/project/translatent/0.1.0/ for residual stream translation.",
+  "authors": [
+   "Alexander D. Greenhalgh",
+   "Mansi Phute",
+   "Aeree Cho",
+   "Matthew Hull",
+   "Alec Helbling",
+   "Duen Horng",
+   "Chau"
+  ],
+  "published": "2026-12-05",
+  "updated": "2026-12-05",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "comment": "",
+  "topics": [
+   "sae"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2612.08673",
+  "title": "Revisiting Activation Steering Through an Optimization Lens",
+  "abstract": "Activation steering has emerged as a powerful approach for controlling large language models (LLMs), with prominent methods such as ActAdd, Directional Ablation, and Angular Steering relying on difference-in-means activations from contrastive prompts across layers. These differences are typically treated as candidate feature directions, later refined into optimal steering vectors or planes. In this work, we reinterpret these candidate directions as gradients of an underlying optimization problem. Building on this perspective, we propose Momentum Steering, a momentum-based framework for activation steering in LLMs. Unlike traditional difference-in-means methods, our framework generates a richer family of candidate directions through momentum updates, enabling more expressive steering. We first introduce a non-causal variant that accumulates difference-in-means signals via momentum, producing enhanced candidate directions. We then develop a causal variant, where future layer statistics are recursively influenced by previously applied momentum directions, explicitly modeling the causal effects of interventions on downstream activations. Momentum Steering is lightweight and modular, making it easily compatible with state-of-the-art steering methods. We empirically demonstrate that Momentum Steering delivers stronger, more robust, and more reliable behavioral control across diverse LLM families and benchmarks.",
+  "authors": [
+   "Ryan T. Z. Lee",
+   "Hieu M. Vu",
+   "Dung Viet Nguyen",
+   "Noelle Y. L. Wong",
+   "Lei Zhang",
+   "Dipti Srinivasan",
+   "Linh Duy Tran",
+   "Tan Minh Nguyen"
+  ],
+  "published": "2026-12-05",
+  "updated": "2026-12-05",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "",
+  "topics": [
+   "steering"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2612.08545",
+  "title": "Counterfactual Concept Edits for Grounded Analysis of Representations and Steering in Vision Models",
+  "abstract": "Vision foundation models such as CLIP, DINOv2 and SigLIP can encode biases and rely on spurious features. Steering addresses this by editing internal representations at inference time to add or remove a concept. However, steering is often unreliable, as an intervention that works on some inputs has little effect on others or even degrades the model's output. These failures are hard to diagnose, as no ground truth exists for the correctly steered representation of a given image. To provide this ground truth, we introduce the Visual Minimal Concept Editing (VMCE) protocol, which edits real images with instruction-based editing models and, through sampling and verification, yields counterfactuals that differ only in a single defined concept. On a counterfactual dataset built from CelebA, we find that a concept is carried by the direction, not the magnitude, of the shift between an image and its counterfactual in activation space. This direction varies with the source image, so no single steering vector captures the concept. We therefore propose Local DiffMean, which weights per-sample directions by proximity to the input and, without learned parameters, matches a gradient-trained MLP while outperforming all other evaluated steering methods. At intermediate layers, concepts are already linearly decodable from the CLS (or pooled) token, yet even ground-truth directions barely change the output, as later layers largely undo the intervention.",
+  "authors": [
+   "Vladimir Zaigrajew",
+   "Maximilian Dreyer",
+   "Marcin Jachmann",
+   "Wojciech Samek",
+   "Przemysław Biecek"
+  ],
+  "published": "2026-12-05",
+  "updated": "2026-12-05",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "comment": "",
+  "topics": [
+   "steering"
+  ],
+  "score": 1.0
+ },
+ {
   "id": "2612.07896",
   "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
   "abstract": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse autoencoders (SAEs), and causal intervention. Functional information peaks at an intermediate layer rather than the final layer, suggesting that layer selection matters for downstream function prediction. A TopK SAE trained on this layer recovers EC-specific features that strongly localize to annotated active sites, with active-site residues ranking in the top 5\\% of feature activations in 97.1\\% of cases. Ablating these features selectively degrades active-site predictions, whereas matched random controls show no comparable effect. These results identify both where functional information is most accessible in ESM-2 and which sparse features are causally involved in its predictions.",

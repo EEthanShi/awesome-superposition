@@ -1,5 +1,111 @@
 [
  {
+  "id": "2612.12690",
+  "title": "The PFAD Not Taken: Characterizing Polysemanticity via Feature Affine Decomposition",
+  "abstract": "Polysemanticity refers to a neural feature responding to several apparently unrelated patterns. Inspecting only the inputs that activate it most strongly can miss patterns that elicit moderate responses. We introduce PFAD (Polysemanticity via Feature Affine Decomposition), which fits a hard-routed mixture of affine models to a feature's responses across a sampled dataset. Each component is described through representative images and, when available, aligned text labels. We summarize component prevalence and geometric distinctness using the Effective Decomposition Rank (EDR), interpreted relative to the dataset, reference embedding, routing rule, and model-selection settings. In controlled experiments with known mixtures, EDR increases with the number of source components at several model-selection thresholds. PFAD also partially recovers a common response pattern absent from the examples that elicit the strongest activations. For neurons in vision models, several gains in the coherence of the fitted patterns persist when measured in a separate embedding space. These results suggest that understanding polysemanticity requires examining how a feature responds across the data distribution, including to inputs that elicit moderate activations.",
+  "authors": [
+   "Kirill Bykov",
+   "María A. Bravo",
+   "Laura Kopf",
+   "Zeynep Akata"
+  ],
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "comment": "33 pages, 8 figures. NeurIPS 2026",
+  "topics": [
+   "polysemanticity"
+  ],
+  "score": 6.0
+ },
+ {
+  "id": "2612.13645",
+  "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+  "abstract": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time steering. We apply a Sparse Autoencoder (SAE) based steering method that operates directly on weight vectors rather than activations, disentangling polysemantic features to precisely amplify target concepts without additional training data. Using OpenVLA-Libero10 on long-horizon tasks, we first benchmark prompt based and prior weight space steering baselines. Our proposed SAE based steering reduces execution time by 0.5-1.42 seconds and improves task success at certain steering strengths on LIBERO-10 for the concept \"fast\". Our work establishes the effectiveness of SAE-based weight-space steering framework for VLA models and surfaces fundamental asymmetries in concept controllability, offering key insights for safe, interpretable robot deployment. Code: https://github.com/sweta-98/RSAI_VLA_interp",
+  "authors": [
+   "Sweta Jena",
+   "Shruthi Muthukumar",
+   "Adithya Casichetty Addepalli",
+   "Likhit Bhogadi",
+   "Ronit Jalihal",
+   "Hemang Jain",
+   "Ponnurangam Kumaraguru"
+  ],
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "primary_category": "cs.AI",
+  "categories": [
+   "cs.AI",
+   "cs.LG",
+   "cs.RO"
+  ],
+  "comment": "Accepted at the 1st IJCAI Workshop on Safe Physical AI (SPAI). 15 pages",
+  "topics": [
+   "polysemanticity",
+   "sae"
+  ],
+  "score": 5.0
+ },
+ {
+  "id": "2612.12852",
+  "title": "Bigger Is Not Better: Inverse Scaling and Arbitration Failure in Counterfactual Visual Grounding",
+  "abstract": "Images that violate everyday semantic expectations, such as a dog with five legs, expose a limitation of multimodal large language models (MLLMs): they may rely more on learned priors than on the visual evidence itself. We ask when such failures worsen, why they arise, and how to mitigate them. Across six MLLM families and three counterfactual visual grounding benchmarks, language-prior bias grows with model size on VAB and ViLP and does not shrink on VLind-OE (when). Linear probing reveals that visual information is faithfully encoded throughout the LLM backbone, yet the model fails to act on it, reflecting an arbitration failure rather than a perceptual one. Further analysis suggests that language priors are shaped in the early layers, before visual signals integrate in the middle of the network, so the imbalance is best addressed at the first LLM layers (why). We propose Visual Arbitration for MLLMs (VisArb), where a sparse autoencoder (SAE) is inserted between the vision backbone and the MLP connector, replacing dense feature maps with sparse, concept-aligned representations that are legible to the arbitration mechanism from the first LLM layer onward (how). VisArb substantially improves counterfactual conflict recognition and reduces language-prior dominance on LLaVA-1.5 13B (VLind-Bench S_CB 0.35 to 0.67, S_LP 0.24 to 0.46) while preserving performance on standard VQA benchmarks.",
+  "authors": [
+   "Fabian Grob",
+   "Sanghwan Kim",
+   "Cordelia Schmid",
+   "Zeynep Akata"
+  ],
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "",
+  "topics": [
+   "sae"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2612.12434",
+  "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
+  "abstract": "RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. However, how these different types of biological information emerge during computation remains unclear. Here, we introduce RiboLoop, a family of RNA foundation models that repeatedly apply shared Transformer layers, enabling greater computational depth without additional parameters while allowing representations traceable across successive loops. Across 31 non-coding RNA assays, RiboLoop models ranked first and second overall in zero-shot prediction of mutation effects on RNA activity. The top-ranked RiboLoop model outperformed Evo 2 (40B) using approximately 1/260 as many parameters while maintaining high inference throughput. With identical small predictors trained on each model's frozen representations, RiboLoop predicted secondary structure best on three of four standard test sets, and led in protein-binding prediction (22 data sets), non-coding RNA classification, and splicing-event prediction. Beyond performance, sparse autoencoder analyses identified features associated with RNA function, structure, and molecular interactions. Tracing representations across loops further revealed distinct computational trajectories: RNA function predictions approached final performance within the first few loops, whereas secondary structure predictions improved more gradually. Results establish that RiboLoop is parameter-efficient for RNA property prediction and for investigating how functional and structural information emerges through iterative computation, with potential in drug discovery and therapeutic design.",
+  "authors": [
+   "Jiahao Zhang",
+   "Shiyu Jiang",
+   "Xinyue Xu",
+   "Jiayuan Ding",
+   "Hao Wang",
+   "Mohsen Guizani",
+   "Fakhreddine",
+   "Karray",
+   "Le Song",
+   "Chenglong Li",
+   "Adrian Weller",
+   "Yanjun Li",
+   "Lijie Hu"
+  ],
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "primary_category": "q-bio.BM",
+  "categories": [
+   "q-bio.BM",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "comment": "",
+  "topics": [
+   "sae"
+  ],
+  "score": 2.0
+ },
+ {
   "id": "2612.10211",
   "title": "Finite-Sample Feature Recovery and Gradient-Aligned Activation Steering of Personas",
   "abstract": "Rank-1 activation interventions based on steering or persona vectors are an efficient but unreliable way to control the outputs of language models. Their efficacy exhibits substantial variance across concepts and intervention sites, which has been hypothesized to depend on how cleanly the empirically estimated vector is linearly extracted from the noisy activation space. We first make this claim more rigorous by theoretically characterizing the conditions under which a finite-sample difference of means steering vector can be \\textit{recovered} (has positive cosine similarity with a target feature direction) under a linear feature-superposition model. Using the multiple choice logit gradients as empirical proxies for target feature directions, we show that positive alignment between empirical steering vector and these gradients can positively predict steerability across 26 persona datasets. Finally, we show that projecting the mean logit gradient onto the top-principal subspaces of centered contrastive activation differences yields a steering vector that outperforms standard difference-in-means vector.",
@@ -19,6 +125,59 @@
    "steering"
   ],
   "score": 6.0
+ },
+ {
+  "id": "2612.12179",
+  "title": "This Person Does Not Exist: Synthetic-Subject Augmentation for Cross-Subject EEG Decoding",
+  "abstract": "Models trained for EEG-to-image decoding typically lose about half of their accuracy when they are evaluated on subjects they were not trained on. In this work, we look inside one such decoder, ATM, in order to understand how it relies on subject identity while processing signals from different subjects. To do so, we split each trial into the subject's mean event-related potential (ERP) over all images and an image-dependent residual, and show that ATM reads image content conditionally on this mean ERP. We use activation patching to trace this conditioning through electrode attention and feed-forward gates, which we find to be largely private to each training subject. Because of this, the mean ERP of a new subject finds no matching set of gates, which in turn generates a mean displacement of the embeddings that drives most of the accuracy loss on new subjects. Building on this diagnosis, we introduce SESAME (SynthEtic-Subject Augmentation with Mean ERPs), a new method of data augmentation that simulates training on synthetic subjects, making the model more resistant to test trials with unknown mean ERP. Without any data from the test subject, SESAME raises leave-one-subject-out top-1 accuracy on THINGS-EEG2 from 35.3% to 54.0%, 17 points above the best published inductive method.",
+  "authors": [
+   "Philippe Forest",
+   "Giulia Lioi",
+   "Mai Pham Quyen",
+   "Adrien Merlini",
+   "Javen Shi"
+  ],
+  "published": "2026-12-07",
+  "updated": "2026-12-07",
+  "primary_category": "cs.AI",
+  "categories": [
+   "cs.AI",
+   "cs.CV"
+  ],
+  "comment": "",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.11983",
+  "title": "Do Internal Representations Reveal Hallucinations? Predictive, Geometric, and Intervention Evidence Across LLMs",
+  "abstract": "Large language models (LLMs) can produce fluent answers that are factually unsupported, creating safety and reliability risks in scientific, educational, and decision-support settings. Existing hallucination detectors often depend on retrieval, repeated sampling, or external verification, increasing latency and deployment complexity. This paper tests whether factuality-relevant signals are already encoded in internal activations and can be read out with lightweight methods. We present a three-pillar multi-faceted empirical investigation --- predictive probing, exploratory neuron intervention analysis, and representational geometry --- using LLaMA-2-7B as a shared backbone across all three pillars. The predictive pillar trains compact MLP probes on final-layer summary features from LLaMA-2-7B (primary) and Qwen2.5-7B (secondary) on a combined 2,317-sample QA corpus. The LLaMA-2-7B detector reaches AUROC 0.8462 $\\pm$ 0.0082 (5-seed mean $\\pm$ std) under semantic-similarity pseudo-labels and retains AUROC 0.7731 on a held-out TruthfulQA native-label test split (full-subset pseudo-to-native gap 0.07), suggesting factuality-related signal beyond the single-reference pseudo-labeling oracle. The intervention pillar applies targeted LLaMA-2-7B neuron ablations, yielding exploratory evidence for depth-nonuniform ablation sensitivity concentrated at early and final layers. The geometric pillar finds a statistically above-chance but weak-to-moderate directional structure in LLaMA-2-7B final-layer embeddings (AUROC 0.624 $\\pm$ 0.032, permutation $p < 0.001$). Because all three pillars share LLaMA-2-7B, the observed cross-pillar alignment constitutes same-model convergent evidence under related but non-identical operationalizations, though dataset and label differences prevent a fully mechanistic interpretation.",
+  "authors": [
+   "Hansika Aredla",
+   "Shoaib Sadiq Salehmohamed",
+   "Jinal Prashant Thakkar",
+   "Shaik Mohammed Omar",
+   "Naveen Bera",
+   "Pulijala Sai Nikhila",
+   "Kondaguduru Abhiram",
+   "Shaik Gayaz Ali",
+   "Shalmali Ayachit"
+  ],
+  "published": "2026-12-07",
+  "updated": "2026-12-07",
+  "primary_category": "cs.AI",
+  "categories": [
+   "cs.AI",
+   "cs.CL",
+   "cs.LG"
+  ],
+  "comment": "11 pages, 5 figures, 17 tables",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
  },
  {
   "id": "2612.11158",

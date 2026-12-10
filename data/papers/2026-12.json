@@ -1,5 +1,25 @@
 [
  {
+  "id": "2612.15310",
+  "title": "Activation Steering and the Dynamics of Language Model Sampling",
+  "abstract": "Activation steering modifies a language model's residual stream at inference time to promote a target behavior. A common approach identifies a steering direction from the difference between the latent-space means of contrastive examples, then adds a scaled version of this direction to the residual stream during generation. In this paper, we propose the first theoretical analysis of how steering changes generated text. Representing a sampled document by its empirical token-frequency vector, we show that its evolution is well-approximated by a deterministic Ordinary Differential Equation (ODE). For a one-layer transformer without positional encoding, we derive the ODE explicitly and provide a non-asymptotic bound on the approximation error. We show that the ODE equilibria characterize the limiting token frequencies as the document length grows, and describe how these equilibria change with steering strength. Our analysis explains how large steering strength always degrades the quality of sampled text in the limit. Depending on the steering direction, we nevertheless show the existence of a critical threshold, the effective strength, above which the generated text exhibits the target behavior. We validate these predictions on a one-layer GPT-like model.",
+  "authors": [
+   "Magamed Taimeskhanov",
+   "Damien Garreau"
+  ],
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "56 pages",
+  "topics": [
+   "steering"
+  ],
+  "score": 2.0
+ },
+ {
   "id": "2612.12690",
   "title": "The PFAD Not Taken: Characterizing Polysemanticity via Feature Affine Decomposition",
   "abstract": "Polysemanticity refers to a neural feature responding to several apparently unrelated patterns. Inspecting only the inputs that activate it most strongly can miss patterns that elicit moderate responses. We introduce PFAD (Polysemanticity via Feature Affine Decomposition), which fits a hard-routed mixture of affine models to a feature's responses across a sampled dataset. Each component is described through representative images and, when available, aligned text labels. We summarize component prevalence and geometric distinctness using the Effective Decomposition Rank (EDR), interpreted relative to the dataset, reference embedding, routing rule, and model-selection settings. In controlled experiments with known mixtures, EDR increases with the number of source components at several model-selection thresholds. PFAD also partially recovers a common response pattern absent from the examples that elicit the strongest activations. For neurons in vision models, several gains in the coherence of the fitted patterns persist when measured in a separate embedding space. These results suggest that understanding polysemanticity requires examining how a feature responds across the data distribution, including to inputs that elicit moderate activations.",

@@ -1,5 +1,173 @@
 [
  {
+  "id": "2612.17119",
+  "title": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
+  "abstract": "Sparse Autoencoders (SAEs) have improved the interpretability of large language models (LLMs) by decomposing dense representations into sparse features, but explaining these features remains a significant challenge. Recent agentic explainers tackle this problem by iterative hypothesis refinement and activation-based tests. However, refinement can continue even when additional tests yield only marginal improvements, resulting in substantial token consumption. To address this inefficiency, we propose CAFE (Cost-efficient Agentic Feature Explanation), which introduces a stagnation-aware handoff rule to terminate unproductive refinement and uses TokenChange as complementary output-side evidence for terminal verification. CAFE, this automated SAE feature explanation framework, is evaluated on SAEs from different model families with multiple runs. The extensive experiments show that CAFE can substantially reduce token consumption for iterative explanation workflows while maintaining competitive explanation quality, compared to the existing iterative agentic baselines. Further ablations show that stagnation-aware handoff reduces token consumption relative to longer fixed iteration budgets, while additional TokenChange evidence mostly benefits explanation quality. Overall, CAFE achieves a favorable trade-off between explanation quality and token consumption.",
+  "authors": [
+   "Jiaojiao Han",
+   "Zhenjie Wan",
+   "Xiujin Liu",
+   "Jinman Zhao",
+   "Minghao Guo",
+   "Mengru Wang",
+   "Julian McAuley",
+   "Xin Xu"
+  ],
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "primary_category": "cs.CL",
+  "categories": [
+   "cs.CL",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "comment": "Work in progress",
+  "topics": [
+   "sae"
+  ],
+  "score": 4.0
+ },
+ {
+  "id": "2612.17128",
+  "title": "Natural Emergence of Cross-Modal Features in VLM Residual Streams",
+  "abstract": "Vision-language models process image and text tokens in a shared residual stream, raising the question of whether multimodal concepts are also encoded in the same internal direction across both modalities. We show that this is actually the case by demonstrating that standard Top-K reconstruction-only sparse autoencoders recover cross-modal features selective for the same object category in image patches and caption tokens. To identify and evaluate these features, we introduce an annotation-grounded method that measures visual and textual category selectivity separately using human-annotated bounding boxes and captions. We evaluate seven models from three families, including instruction-tuned and pretrained checkpoints, on three datasets. In every model, cross-modal features are found for over 90% of the object categories in each dataset. Independent of training modalities, even with single modalities only, SAE latents are able to recover them. Steering the model along a selected decoder direction biases it to mention its category in images that lack it. The sparse latents also support downstream tasks, allowing decision trees to predict labels defined by Boolean rules over object categories. Together, these findings present evidence that many object concepts share identifiable feature directions spanning vision and language, yielding interpretable units for analyzing and intervening in multimodal models.",
+  "authors": [
+   "Zelal Çiçek Taçyıldız Öztürk",
+   "Ruben Härle",
+   "Antonia Wüst",
+   "Kristian Kersting"
+  ],
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "comment": "",
+  "topics": [
+   "sae"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2612.16837",
+  "title": "Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design",
+  "abstract": "Large language models made it possible to design metaheuristics automatically. These automated algorithm design methods use these language models as a black-box variation operator. Unlike classical evolutionary operators, we do not know what information it uses or how to control it. In this work, we open this operator with mechanistic interpretability, reading and editing the model's activations while it generates optimization heuristics. We investigate what it knows, what it listens to and how to control it. We can read from the model's state of the code it writes, if a generated algorithm will crash or not (AUROC 0.85) and this transfers to an unseen problem. We also show that the models do not act on the score of a single parent, they mostly follow the parent code and the error trace in the prompt. Finally, we propose to steer the language model mechanistically to generate either more exploration or exploitation focused algorithms. Steering towards exploitation narrows the design space and lowers performance on MA-BBOB (-0.19 AOCC), while exploring after an unsteered start improves it. Which steering strength and direction help depends on the problem. Steering gives us a continuous parameter to control next to the prompt and the temperature.",
+  "authors": [
+   "Niki van Stein"
+  ],
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "primary_category": "cs.AI",
+  "categories": [
+   "cs.AI",
+   "cs.NE"
+  ],
+  "comment": "23 pages",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2612.16481",
+  "title": "ResWAM: Causal Tracing and Restoring of Action Errors in Adversarial World Action Models",
+  "abstract": "Efficient World Action Models (WAMs) generate robot actions from predictive representations without explicitly generating future video during inference, yet remain vulnerable to human imperceptible visual perturbations. Prior work reveals such vulnerability, but it remains unclear how attack-induced internal changes lead to action prediction errors. To bridge this gap, we propose ResWAM, a causal tracing method that tends to unveil the internal changes in efficient WAMs caused by adversarial attack. Specifically, we identify and locate key internal states through causal interventions, and restore the states via the proposed residual component analysis consisting of residual projection and residual removal. Extensive experiments show that restoring the key internal states identified by ResWAM significantly reduces action error, and removing only residual components is comparable to full restoration of these states in FastWAM and LightWAM. Closed-loop evaluation further indicates that key internal states restoration via residual components removal enable successful task execution under attacks, while a limitation is observed in the long-horizon setting, i.e., substantial action error reduction during execution do not always translate into task success. These findings provide causal insights into WAM robustness under visual adversarial perturbations.",
+  "authors": [
+   "Siyi Tang",
+   "Lei Zhang"
+  ],
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "Project page: https://reswam-causal.netlify.app/",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2612.16740",
+  "title": "MEDA: Medical-Oriented Activation Editing for Hallucination Mitigation in Medical Large Vision-Language Model",
+  "abstract": "Despite notable advances in automated medical image interpretation, Medical Large Vision-Language Models (Med-LVLMs) continue to suffer from severe hallucinations, posing critical safety risks in clinical deployment. Editing LVLM activations has shown promise for mitigating hallucination with minimal cost. However, due to the requirements of medical domain expertise, existing methods struggle to capture imaging manifestations and diagnostic principles that are critical for clinical interpretation, thereby limiting their effectiveness. To address these limitations, we propose the first MEDical-oriented Activation Editing (MEDA) method by integrating Query-decisive Manifestation Steering (QMS) and Principle-driven Diagnosis Induction (PDI) to promote Med-LVLM's expertise elicitation. Specifically, QMS retrieves positive query-decisive imaging manifestations as trusted guidance for activation steering, while PDI constructs positive principle-embedded diagnostic prompts to induce expert-like clinical reasoning. Extensive experiments across multiple modalities demonstrate that MEDA efficiently improves the response factuality for both VQA and report generation tasks, achieving up to 10.6\\% improvement on IU-Xray, while exhibiting generalization and few-shot robustness for practical application.",
+  "authors": [
+   "Tianbo Wang",
+   "Yuqing Ma",
+   "Lingyan Meng",
+   "Zhange Zhang",
+   "Kewei Liao",
+   "Jian Yang",
+   "Simin Li",
+   "Jinyang Guo",
+   "Xianglong Liu"
+  ],
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "comment": "",
+  "topics": [
+   "steering"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.16273",
+  "title": "Linguistic and Orientation Anchoring: Diagnosing VLM Failures in Fine-Grained Visual Matching",
+  "abstract": "Vision-language models (VLMs) excel across many multimodal tasks but still struggle with fine-grained visual comparison. Prior work attributes this weakness to linguistic anchoring: models map visual tokens to interpretable linguistic representations and reason in the linguistic space, potentially overlooking details that are difficult to verbalize. We first analyze frontier proprietary VLMs on paired matching. We select these latest and most capable models to determine whether the problem persists at the current capability frontier. Even without useful semantic labels, they continue to verbalize local structures, and random rotations and scaling cause substantial accuracy drops, revealing a failure mode we call orientation anchoring. Because proprietary models do not expose their weights or intermediate states, however, they cannot support mechanistic interpretability analysis. We therefore turn to the open-source Qwen and Gemma models for controlled fine-tuning and internal analysis. Fine-tuning on only 1,000 synthetic rotated pairs largely mitigates orientation anchoring and generalizes to unseen complexity levels and shape families, indicating that it is a learned shortcut. Visual-representation probing and logit-lens analysis further reveal two distinct adaptations: fine-tuned Qwen preserves fine-grained information from the original visual representation while remaining linguistically interpretable, whereas Gemma achieves comparable performance without preserving the original visual correspondence and with weaker linguistic separability.",
+  "authors": [
+   "Shuyue Feng",
+   "Cedric Caremel",
+   "Shintaro Shiba",
+   "Yoshihiro Kawahara"
+  ],
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "comment": "NeurIPS 2026. Workshop: VLM4RWD",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.16160",
+  "title": "Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives",
+  "abstract": "Deep learning weather prediction (DLWP) models achieve competitive global skill compared to numerical weather prediction, yet their opacity limits verification of underlying physical dynamics. Explainable AI techniques, such as Integrated Gradients, approximate input-output sensitivities or partial gradients without revealing internal concepts or enabling internal model adaptation. In contrast, mechanistic interpretability research on large language models uses linear probes to read out internal concepts and mechanistic interventions to steer predictions directly. In DLWP, such methods could validate whether the model learned physical dynamics and enable targeted forecast corrections without retraining or post-processing, but their application remains largely unexplored. Here, we apply linear probing to the DLWP model Aurora, followed by four mechanistic interventions: vanilla steering, multi-layer steering, and MERA steering, alongside probe-initialized low-rank adaptation (Probe-LoRA). We study two cases: (A) assessing the dynamical response to interventions in the El~Niño-Southern Oscillation (ENSO) activations, and (B) correcting forecast biases in tropical cyclone (TC) maximum sustained winds. For ENSO, vanilla additive steering both intensifies and reverses predicted El~Niño and La~Niña phases across all studied events, eliciting canonical teleconnection patterns that validate Aurora's learned dynamics. For TC maximum sustained winds, Probe-LoRA reduces mean wind speed error by $24\\%$ pooled and up to $35\\%$ in individual basins. Statistical post-processing yields lower scalar wind errors, but unlike mechanistic interventions, it does not maintain physical consistency across forecast variables. To support broader use and further research, we release all methods in the open-source Mechanistic Interpretability and Steering Toolkit for Intelligent Climate (MISTIC).",
+  "authors": [
+   "Philine L. Bommer",
+   "Marlene Kretschmer",
+   "Anna Hedström",
+   "Emma Kasteleyn",
+   "Ana Lucic",
+   "Fiona R. Spuler",
+   "Fanny Lehmann",
+   "Marina Marie-Claire Höhne"
+  ],
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
+ },
+ {
   "id": "2612.15310",
   "title": "Activation Steering and the Dynamics of Language Model Sampling",
   "abstract": "Activation steering modifies a language model's residual stream at inference time to promote a target behavior. A common approach identifies a steering direction from the difference between the latent-space means of contrastive examples, then adds a scaled version of this direction to the residual stream during generation. In this paper, we propose the first theoretical analysis of how steering changes generated text. Representing a sampled document by its empirical token-frequency vector, we show that its evolution is well-approximated by a deterministic Ordinary Differential Equation (ODE). For a one-layer transformer without positional encoding, we derive the ODE explicitly and provide a non-asymptotic bound on the approximation error. We show that the ODE equilibria characterize the limiting token frequencies as the document length grows, and describe how these equilibria change with steering strength. Our analysis explains how large steering strength always degrades the quality of sampled text in the limit. Depending on the steering direction, we nevertheless show the existence of a critical threshold, the effective strength, above which the generated text exhibits the target behavior. We validate these predictions on a one-layer GPT-like model.",

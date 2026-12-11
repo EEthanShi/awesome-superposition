@@ -262,18 +262,25 @@ applications). Each entry has one sentence on what the work shows.
 ## New papers, updated daily
 
 <!-- DAILY:START -->
-**733 papers** since 1 July 2026 · updated 2026-12-10 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
+**740 papers** since 1 July 2026 · updated 2026-12-11 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
 
 | | Topics and papers |
 |:--|:--|
 | **Theory** | Superposition `25` · Polysemanticity `28` · Computation in superposition `4` · Feature geometry `24` |
-| **Recovery methods** | Sparse autoencoders `235` · Dictionary learning `18` · Transcoders and circuits `48` · Parameter decomposition `4` · Absorption and splitting `7` |
-| **Interpretability** | Steering `233` · Mechanistic interpretability `275` |
+| **Recovery methods** | Sparse autoencoders `237` · Dictionary learning `18` · Transcoders and circuits `48` · Parameter decomposition `4` · Absorption and splitting `7` |
+| **Interpretability** | Steering `234` · Mechanistic interpretability `279` |
 
 ### Latest papers
 
 | Date | Paper | Topics |
 |:--|:--|:--|
+| Dec&nbsp;10 | [CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping](https://arxiv.org/abs/2612.17119) | <sub>Sparse autoencoders</sub> |
+| Dec&nbsp;10 | [Natural Emergence of Cross-Modal Features in VLM Residual Streams](https://arxiv.org/abs/2612.17128) | <sub>Sparse autoencoders</sub> |
+| Dec&nbsp;10 | [Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design](https://arxiv.org/abs/2612.16837) | <sub>Mechanistic interpretability</sub> |
+| Dec&nbsp;10 | [ResWAM: Causal Tracing and Restoring of Action Errors in Adversarial World Action Models](https://arxiv.org/abs/2612.16481) | <sub>Mechanistic interpretability</sub> |
+| Dec&nbsp;10 | [MEDA: Medical-Oriented Activation Editing for Hallucination Mitigation in Medical Large Vision-Language Model](https://arxiv.org/abs/2612.16740) | <sub>Steering</sub> |
+| Dec&nbsp;10 | [Linguistic and Orientation Anchoring: Diagnosing VLM Failures in Fine-Grained Visual Matching](https://arxiv.org/abs/2612.16273) | <sub>Mechanistic interpretability</sub> |
+| Dec&nbsp;10 | [Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives](https://arxiv.org/abs/2612.16160) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;9 | [Activation Steering and the Dynamics of Language Model Sampling](https://arxiv.org/abs/2612.15310) | <sub>Steering</sub> |
 | Dec&nbsp;8 | [The PFAD Not Taken: Characterizing Polysemanticity via Feature Affine Decomposition](https://arxiv.org/abs/2612.12690) | <sub>Polysemanticity</sub> |
 | Dec&nbsp;8 | [Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models](https://arxiv.org/abs/2612.13645) | <sub>Polysemanticity, Sparse autoencoders</sub> |
@@ -287,15 +294,8 @@ applications). Each entry has one sentence on what the work shows.
 | Dec&nbsp;6 | [Knowledge Circuits for Knowledge Manipulation in Large Language Models](https://arxiv.org/abs/2612.09775) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;6 | [Do LLM Agents Know When They Will Fail? Probing Trajectory-Level Outcome Signals in Interactive Decision-Making](https://arxiv.org/abs/2612.09388) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;6 | [Interpreting Learned Self-Organization in Neural Particle Automata: Analysis and Visualization of Internal Dynamics](https://arxiv.org/abs/2612.09387) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;5 | [Beyond Activation Snapshots: Interpreting Sparse Autoencoder Features through Natural Visual Trajectories](https://arxiv.org/abs/2612.09091) | <sub>Sparse autoencoders</sub> |
-| Dec&nbsp;5 | [PI-SAE: Aligning Sparse Autoencoders with Shape-Part Concepts for 3D Multimodal Foundation Models](https://arxiv.org/abs/2612.08557) | <sub>Sparse autoencoders</sub> |
-| Dec&nbsp;5 | [TransLatent: A Unified Coordinate Frame for the Shared Geometry of Residual Layer Activations in Language Models](https://arxiv.org/abs/2612.09098) | <sub>Sparse autoencoders</sub> |
-| Dec&nbsp;5 | [Revisiting Activation Steering Through an Optimization Lens](https://arxiv.org/abs/2612.08673) | <sub>Steering</sub> |
-| Dec&nbsp;5 | [Counterfactual Concept Edits for Grounded Analysis of Representations and Steering in Vision Models](https://arxiv.org/abs/2612.08545) | <sub>Steering</sub> |
-| Dec&nbsp;4 | [Sparse Autoencoder Features Causally Influence Active-Site Token Predictions](https://arxiv.org/abs/2612.07896) | <sub>Sparse autoencoders</sub> |
-| Dec&nbsp;4 | [Say What You See: Interpretable Sparse Autoencoder Gating for Vision-Language Hallucination Reduction](https://arxiv.org/abs/2612.07587) | <sub>Sparse autoencoders</sub> |
 
-<sub>The other 713 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
+<sub>The other 720 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
 <!-- DAILY:END -->
 
 ## How the daily feed works

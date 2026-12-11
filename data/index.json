@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-10T15:51:20+00:00",
+ "generated_at": "2026-12-11T16:59:17+00:00",
  "site": {
   "title": "Awesome Superposition",
   "tagline": "A curated reading list and a daily feed of new papers on feature superposition and mechanistic interpretability.",
   "repo": "EEthanShi/awesome-superposition",
   "site_url": "https://eethanshi.github.io/awesome-superposition/"
  },
- "total": 733,
+ "total": 740,
  "with_ai": 0,
- "latest_date": "2026-12-09",
+ "latest_date": "2026-12-10",
  "months": [
   {
    "month": "2026-12",
-   "count": 36,
+   "count": 43,
    "file": "papers/2026-12.json"
   },
   {
@@ -42,6 +42,7 @@
   }
  ],
  "days": {
+  "2026-12-10": 7,
   "2026-12-09": 1,
   "2026-12-08": 4,
   "2026-12-07": 4,
@@ -222,7 +223,7 @@
    "name": "Sparse autoencoders",
    "description": "Sparse autoencoders and their variants for recovering features.",
    "family": "recovery",
-   "count": 235
+   "count": 237
   },
   {
    "slug": "dictionary",
@@ -264,14 +265,14 @@
    "name": "Steering",
    "description": "Activation steering, steering vectors, and representation engineering.",
    "family": "broader",
-   "count": 233
+   "count": 234
   },
   {
    "slug": "mech-interp",
    "name": "Mechanistic interpretability",
    "description": "Reverse-engineering the computations of trained networks.",
    "family": "broader",
-   "count": 275
+   "count": 279
   }
  ]
 }

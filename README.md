@@ -262,18 +262,22 @@ applications). Each entry has one sentence on what the work shows.
 ## New papers, updated daily
 
 <!-- DAILY:START -->
-**740 papers** since 1 July 2026 · updated 2026-12-13 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
+**744 papers** since 1 July 2026 · updated 2026-12-14 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
 
 | | Topics and papers |
 |:--|:--|
 | **Theory** | Superposition `25` · Polysemanticity `28` · Computation in superposition `4` · Feature geometry `24` |
-| **Recovery methods** | Sparse autoencoders `237` · Dictionary learning `18` · Transcoders and circuits `48` · Parameter decomposition `4` · Absorption and splitting `7` |
-| **Interpretability** | Steering `234` · Mechanistic interpretability `279` |
+| **Recovery methods** | Sparse autoencoders `239` · Dictionary learning `18` · Transcoders and circuits `48` · Parameter decomposition `4` · Absorption and splitting `7` |
+| **Interpretability** | Steering `236` · Mechanistic interpretability `282` |
 
 ### Latest papers
 
 | Date | Paper | Topics |
 |:--|:--|:--|
+| Dec&nbsp;11 | [MechAudit: Mechanistic Auditing of Gender Bias in AI-assisted Asylum Adjudication using Sparse Autoencoders](https://arxiv.org/abs/2612.18756) | <sub>Sparse autoencoders, Steering, Mechanistic interpretability</sub> |
+| Dec&nbsp;11 | [A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability](https://arxiv.org/abs/2612.18644) | <sub>Sparse autoencoders, Mechanistic interpretability</sub> |
+| Dec&nbsp;11 | [Distinguishing Public and Private Routes in Latent Planning](https://arxiv.org/abs/2612.17960) | <sub>Steering</sub> |
+| Dec&nbsp;11 | [Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?](https://arxiv.org/abs/2612.17862) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;10 | [CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping](https://arxiv.org/abs/2612.17119) | <sub>Sparse autoencoders</sub> |
 | Dec&nbsp;10 | [Natural Emergence of Cross-Modal Features in VLM Residual Streams](https://arxiv.org/abs/2612.17128) | <sub>Sparse autoencoders</sub> |
 | Dec&nbsp;10 | [Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design](https://arxiv.org/abs/2612.16837) | <sub>Mechanistic interpretability</sub> |
@@ -290,12 +294,8 @@ applications). Each entry has one sentence on what the work shows.
 | Dec&nbsp;7 | [This Person Does Not Exist: Synthetic-Subject Augmentation for Cross-Subject EEG Decoding](https://arxiv.org/abs/2612.12179) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;7 | [Do Internal Representations Reveal Hallucinations? Predictive, Geometric, and Intervention Evidence Across LLMs](https://arxiv.org/abs/2612.11983) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;7 | [Where, When, and How to Steer Diffusion Language Models](https://arxiv.org/abs/2612.11158) | <sub>Steering</sub> |
-| Dec&nbsp;6 | [Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases](https://arxiv.org/abs/2612.09835) | <sub>Sparse autoencoders</sub> |
-| Dec&nbsp;6 | [Knowledge Circuits for Knowledge Manipulation in Large Language Models](https://arxiv.org/abs/2612.09775) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;6 | [Do LLM Agents Know When They Will Fail? Probing Trajectory-Level Outcome Signals in Interactive Decision-Making](https://arxiv.org/abs/2612.09388) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;6 | [Interpreting Learned Self-Organization in Neural Particle Automata: Analysis and Visualization of Internal Dynamics](https://arxiv.org/abs/2612.09387) | <sub>Mechanistic interpretability</sub> |
 
-<sub>The other 720 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
+<sub>The other 724 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
 <!-- DAILY:END -->
 
 ## How the daily feed works

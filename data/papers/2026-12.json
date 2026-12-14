@@ -1,5 +1,95 @@
 [
  {
+  "id": "2612.18756",
+  "title": "MechAudit: Mechanistic Auditing of Gender Bias in AI-assisted Asylum Adjudication using Sparse Autoencoders",
+  "abstract": "The integration of automated processing systems into asylum adjudication introduces severe risks of embedding historical prejudices within algorithmic \"black boxes\". Whilst existing mitigation strategies attempt to mask protected characteristics, they frequently fail to disentangle highly non-linear biases from predictive outcomes, leaving vulnerable applicants at risk of procedural harm. To overcome the auditing limitations of current methods, we introduce Mechanistic Interpretability to AI-assisted administrative adjudication. By applying Batch Top-K Sparse Autoencoders to a BERT model applied on the Asylex corpus of refugee status determinations, we extract highly interpretable representations of the model's internal reasoning. This deep decomposition allows us to construct a targeted vector, known as a steering vector, capable of isolating and inverting gender signals on-the-fly, known as steering. On borderline cases where gender disproportionately influences outcomes, our feature-steering intervention successfully alters gender predictions whilst preserving significantly higher task accuracy than counterfactual baselines. Building on these interventions, we define the Gender-Neutrality Window, the probability range between original and steered predictions. It functions as an automated, auditable metric that clearly flags boundary-crossing predictions requiring mandatory human review. Ultimately, this framework bridges the gap between theoretical AI regulation and practical application, offering a concrete mechanism for statutory compliance and continuous bias monitoring under frameworks such as the EU AI Act.",
+  "authors": [
+   "Strahinja Klem",
+   "Stergios Aidinlis",
+   "Noura Al Moubayed"
+  ],
+  "published": "2026-12-11",
+  "updated": "2026-12-11",
+  "primary_category": "cs.AI",
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "30 pages, 12 figures",
+  "topics": [
+   "sae",
+   "steering",
+   "mech-interp"
+  ],
+  "score": 6.0
+ },
+ {
+  "id": "2612.18644",
+  "title": "A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability",
+  "abstract": "Sparse autoencoders (SAEs) supply \\emph{reason-codes}: the justifications an agentic system attaches to an automated decision, which in regulated settings a model-risk analyst must validate. Current U.S.\\ model-risk guidance asks for \\emph{interpretability measures} in validation and concedes that a deployer may never receive the vendor's code, data, or methodology. We make two axes of reason-code trustworthiness operational and \\emph{source-free}, needing no ground-truth feature dictionary. Axis~1 asks whether an input is \\emph{in scope} for the SAE, read from label-free per-input reconstruction metrics. Axis~2 asks whether the surfaced explanation carries the concept that drove the decision: we introduce the \\emph{recovery-gap}, the drop in decodability from the full latent code to the surfaced top-$k$, measured on matched pairs differing only in the concept. Auditing a deployed financial tool-selection agent and a public SAE suite, we show the checks are non-redundant: reconstruction is computed on the full code and never inspects the surfaced subset, so encoding fidelity does not constrain selection fidelity. That the blindness bites is an existence result, shown on a single concept: its reconstruction is indistinguishable from the in-distribution reference ($Δ$ rel\\_err $0.0009$, $95\\%$ CI $[-0.004,+0.006]$, against a scale reaching $4.12$ off-manifold), yet its four-latent surfaced set decodes it no better than four random latents would. Of five concepts admitted by a pre-registered floor criterion, the check fires on one. Every effect we report carries a confidence interval and, where applicable, a permutation test, and every number regenerates from a tagged baseline. Our axes abut two of the three axes of prior work, which requires supervised feature dictionaries; the third is a distinct requirement we scope rather than claim.",
+  "authors": [
+   "Bill Kay",
+   "Bhaskarjit Sarmah",
+   "Stefano Pasquali"
+  ],
+  "published": "2026-12-11",
+  "updated": "2026-12-11",
+  "primary_category": "cs.AI",
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "",
+  "topics": [
+   "sae",
+   "mech-interp"
+  ],
+  "score": 6.0
+ },
+ {
+  "id": "2612.17960",
+  "title": "Distinguishing Public and Private Routes in Latent Planning",
+  "abstract": "Interventions on a language model's internal state can change later output by changing an intermediate token that the model then reads. A future-token effect therefore does not establish that influence persists internally after the intermediate token is fixed. We introduce a six-cell intervention assay and a four-stage causal-validity ladder to distinguish this public route from private influence that survives token control. In occupation completion, planning nodes selected using noun-related criteria without requiring an article effect in Qwen3 4B-14B act predominantly through the generated article: under a policy conditioned on a/an, article-policy changes reproduce 82-94% of their pooled effect on the planned noun's first-token log probability. An attribution-selected feature set in Gemma 3 270M provides an extreme case: article replay reproduces the intervention's top noun on 20/20 held-out prompts, and restoring the baseline article rescues the baseline noun on 20/20. Private influence remains available: targeted patches move nouns with the article fixed in Gemma 3 270M-27B and Qwen3 8B-32B. A size-normalized assay finds greater private capacity at larger sizes without a consistent decline in public share. In constructed steering vectors, removing a small article-sensitive component largely removes the public shift while preserving private efficacy. Public effects factor into article-policy movement and the difference between continuation branches, explaining amplification near tested article decision boundaries. These results distinguish private capacity from the route an intervention uses and motivate replay, rescue, and fixed-output controls for claims about latent plans.",
+  "authors": [
+   "Anthony J. DeCostanzo",
+   "Jeffrey Seely",
+   "Lorenzo Fontolan"
+  ],
+  "published": "2026-12-11",
+  "updated": "2026-12-11",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "comment": "NeurIPS 2026 Workshop: Interpretability as a Science (InterpScience). 30 pages, 12 figures",
+  "topics": [
+   "steering"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.17862",
+  "title": "Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?",
+  "abstract": "Vision-language models (VLMs) are widely deployed with 4-bit weights to satisfy memory constraints, but their safety is typically evaluated on unquantized 16-bit models. We investigate whether 4-bit quantization degrades visual representations or the language backbone's refusal mechanisms, and identify which multimodal inputs are most susceptible to failure. Across four VLMs and two safety benchmarks, post-training 4-bit methods (FP4, NF4, AWQ, and GPTQ) significantly increase unsafe response rates by up to 4.8 percentage points. Moreover, net safety changes obscure severe underlying verdict churn, flipping individual outcomes several times more often than stochastic baseline reruns. Component-level experiments show that safety loss is predominantly localized to the language backbone, while quantizing the vision encoder leaves safety largely unchanged in most models. Activation patching along the prompt agrees with this in Qwen and InternVL, where restoring 16-bit activations at text token positions repairs over 60\\% of safe-to-unsafe flips, more than twice the recovery achieved at image positions. Degradation is also strongly input-dependent: typographic attacks where harmful instructions are embedded as text within image flip to unsafe 1.7 to 3.2 times more frequently than purely depicted visual harm. A residual-stream rotation and a LoRA adapter, fitted to match the 16-bit model without safety labels, bring the unsafe rate of FP4 Qwen back to the 16-bit level or below. Keeping 0.8B parameters of attribution-selected modules in 16-bit brings the unsafe rate close to the 16-bit level. General multimodal capability is preserved after these interventions.",
+  "authors": [
+   "Oitijhya Hoque",
+   "Tasinul Islam Ahon",
+   "Sheikh Azizul Hakim"
+  ],
+  "published": "2026-12-11",
+  "updated": "2026-12-11",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV",
+   "cs.LG"
+  ],
+  "comment": "",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
+ },
+ {
   "id": "2612.17119",
   "title": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
   "abstract": "Sparse Autoencoders (SAEs) have improved the interpretability of large language models (LLMs) by decomposing dense representations into sparse features, but explaining these features remains a significant challenge. Recent agentic explainers tackle this problem by iterative hypothesis refinement and activation-based tests. However, refinement can continue even when additional tests yield only marginal improvements, resulting in substantial token consumption. To address this inefficiency, we propose CAFE (Cost-efficient Agentic Feature Explanation), which introduces a stagnation-aware handoff rule to terminate unproductive refinement and uses TokenChange as complementary output-side evidence for terminal verification. CAFE, this automated SAE feature explanation framework, is evaluated on SAEs from different model families with multiple runs. The extensive experiments show that CAFE can substantially reduce token consumption for iterative explanation workflows while maintaining competitive explanation quality, compared to the existing iterative agentic baselines. Further ablations show that stagnation-aware handoff reduces token consumption relative to longer fixed iteration budgets, while additional TokenChange evidence mostly benefits explanation quality. Overall, CAFE achieves a favorable trade-off between explanation quality and token consumption.",

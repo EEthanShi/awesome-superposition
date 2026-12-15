@@ -1,5 +1,386 @@
 [
  {
+  "id": "2612.21282",
+  "title": "Matryoshka Transcoders and Hierarchy Misalignment: When SAE Absorption Protection Does Not Transfer",
+  "abstract": "Sparse autoencoders (SAEs) decompose activations into sparse, interpretable features and have become a central tool for mechanistic interpretability. Transcoders extend this approach to computation by mapping MLP inputs to MLP outputs, making them attractive for circuit-level analysis. We ask whether a prominent SAE reliability fix, Matryoshka nested-prefix training, transfers to transcoders. In SAEs, Matryoshka training reduces feature absorption by encouraging broad features to appear in early dictionary prefixes. Training Gemma-2-2B MLP transcoders at width 16k under a matched recipe, we find that Matryoshka models form genuine prefix hierarchies but do not inherit this advantage. Flat BatchTopK reconstructs the MLP output better, learns cleaner first-letter features, and has slightly lower full absorption. Our bridge controls recover the expected Matryoshka advantage once the cross-space map is removed, which shows that the failure is specific to predicting MLP outputs from MLP inputs. We identify the mechanism as hierarchy misalignment. Prefix losses reward covariance with the reconstruction target, so early transcoder groups prioritize directions that predict the MLP output rather than broad source-space semantic parents. When we add a source-space term to the loss, full absorption falls by a factor of 5 to 17 in both Matryoshka and BatchTopK transcoders at the tested layers where source and target letter geometry diverge, but Matryoshka does not regain a consistent advantage. Our results show that hierarchical sparse-dictionary objectives do not preserve interpretability properties by default. For dictionaries that map between activation spaces, the key question is not whether a hierarchy forms, but what geometry that hierarchy is trained to organize. Code is available at https://github.com/qdng0/matryoshka-transcoders.",
+  "authors": [
+   "Quoc Dat Ngo",
+   "Hung Nguyen"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "primary_category": "cs.AI",
+  "categories": [
+   "cs.AI",
+   "cs.CL",
+   "cs.LG"
+  ],
+  "comment": "Accepted at NeurIPS 2026. 36 pages, 2 figures. Code: https://github.com/qdng0/matryoshka-transcoders",
+  "topics": [
+   "sae",
+   "circuits",
+   "sae-failures",
+   "mech-interp"
+  ],
+  "score": 10.0
+ },
+ {
+  "id": "2612.21710",
+  "title": "Sparse-Probe Activation Steering for Capability-Preserving Sycophancy Mitigation in LLMs",
+  "abstract": "Sycophancy is a tendency of Large Language Models (LLMs) to cater to users at the expense of truthfulness. LLM activation steering is emerging as a prominent sycophancy-mitigation approach that modifies internal activations at inference time. Yet due to superposition and polysemanticity of neurons in LLMs, sycophancy and capabilities-relevant signals can overlap in the same activation components, so suppressing sycophancy by activation steering inevitably disrupts other task-relevant representations. In this paper, we propose the Sparse-Probe Activation Steering (SPAS) LLMs inference framework for token-grained sycophancy intervention. First, SPAS constructs behavior-controlled pairs of sycophantic and non-sycophantic trajectories and extracts their internal activations. Second, internal activations are used to train a $K$-sparse probe to precisely localize sycophancy-related features to a sparse subset of activation dimensions. Then, selecting the most predictive $K$ dimensions constitutes an NP-hard combinatorial optimization problem. SPAS iteratively retains dimensions with the largest probe coefficients and identifies a sparse support. By employing sparsity as an inductive bias, the probe preferentially localizes dimensions most relevant to sycophancy, reducing intervention on general capabilities-relevant representations during steering. Experiments across five LLMs and three interaction formats show that SPAS achieves the highest truthfulness and Sycophancy-Capability Balance (SCB) scores on every backbone.",
+  "authors": [
+   "Yangfu Zhu",
+   "Hang Feng",
+   "Pengpeng Zhou",
+   "Yuan Xie",
+   "Jiachen Tan",
+   "Linyue Wei",
+   "Yuandong Wang",
+   "Zhenzhou Shao"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "primary_category": "cs.CL",
+  "categories": [
+   "cs.CL"
+  ],
+  "comment": "Accepted at AAAI 2027. 13 pages including the appendix, 5 figures, 10 tables",
+  "topics": [
+   "superposition",
+   "polysemanticity",
+   "steering"
+  ],
+  "score": 9.0
+ },
+ {
+  "id": "2612.22145",
+  "title": "LoCUS: Causally Localizing Concepts in the Weights of Vision Encoders",
+  "abstract": "Concept localization aims to identify where a vision encoder implements a target concept, enabling mechanistic understanding and targeted interventions. Existing methods attribute the concept to predefined units, such as neurons or attention heads, but under superposition these units contribute to multiple concepts, so editing them entirely risks interfering with unrelated computations. To overcome this, we propose LoCUS (Locating Concepts Under Superposition), which lets the concept itself guide localization within the weights of a frozen encoder. From unpaired images with and without the concept, LoCUS learns a concept component: a sparse set of low-rank slices of existing weight matrices whose removal suppresses the target concept while preserving unrelated representations. Crucially, the component captures existing computation rather than introducing a new signal to suppress the concept. On toy models, LoCUS recovers ground-truth concept components with median cosine similarity above 0.96, while on a ViT with a LoRA-injected concept, it selects only injected matrices among more than 500 candidates. In CLIP, SigLIP, and DINOv2, removing the localized components improves worst-group accuracy on Waterbirds by up to 34.9 points and more than doubles unsafe-to-safe retrieval on ViSU, outperforming prior localization methods.",
+  "authors": [
+   "Francesco Gentile",
+   "Francesco Tonini",
+   "Massimiliano Mancini",
+   "Lorenzo Vaquero",
+   "Elisa Ricci"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "Project page: https://frangente.github.io/LoCUS",
+  "topics": [
+   "superposition"
+  ],
+  "score": 4.0
+ },
+ {
+  "id": "2612.21562",
+  "title": "SAEVoting: Auditable Feature-Level Cross-Lingual Safety Alignment via Sparse Autoencoders",
+  "abstract": "Safety alignment of large language models remains inconsistent across languages: while attack success rates in English stay near zero, the same models can exceed 50% ASR in low-resource languages such as Swahili. Prior approaches mitigate this gap through output-level objectives or multilingual collinearity of hidden states, while recent work studies sparse weight editing and shared safety neurons. We introduce SAEVoting, which makes multilingual safety alignment auditable at the feature level. Built on Sparse Autoencoders (SAEs), SAEVoting decomposes hidden states into interpretable features and uses cross-lingual voting to select language-invariant safety-related ones, finally aligning target languages on these features to improve safety performance. Evaluated on Qwen2.5-7B and LLaMA-3.1-8B across 11 languages, SAEVoting reduces average ASR on MultiJail-Plus to 1.50% on Qwen2.5 and 3.00% on LLaMA-3.1, outperforming existing baselines while preserving general capabilities. Beyond aggregate gains, SAEVoting provides a concrete audit trail. We identify the SAE features most strongly associated with the observed improvements, verify their safety semantics through concept--contrast analysis, and causally validate through ablation. These analyses yield a causally grounded understanding of cross-lingual safety alignment.",
+  "authors": [
+   "Han Zheng",
+   "Jiaqi Weng",
+   "Xuekun Zhang",
+   "Jialing Tao",
+   "Yitong Yang",
+   "Hui Xue",
+   "Zhixuan Chu"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "primary_category": "cs.AI",
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "",
+  "topics": [
+   "sae"
+  ],
+  "score": 4.0
+ },
+ {
+  "id": "2612.21602",
+  "title": "Scalable Binary Attribution via Dual-Shell Optimization and Trajectory Readout",
+  "abstract": "Circuit discovery and targeted model editing both rely on attribution to identify which components to retain, replace, or remove. These interventions are binary, yet many attribution methods optimize continuous masks whose performance can degrade after thresholding. Searching directly over binary masks avoids this mismatch, but a single scalar reward provides little guidance on how to assign credit across millions of components. We introduce \\textbf{Antipode}, a scalable attribution framework that evaluates strictly binary interventions while using dense, per-component gradients to learn a ranking. At each step, our dual-shell approach perturbs the ranking scores in opposite directions to construct a sparse mask and a dense mask. The dense mask can reveal interactions that the sparse mask misses when cooperating components are inactive. Antipode uses gradients evaluated at both masks to update the shared ranking scores. A streaming trajectory readout tracks scores and gradients in linear space and uses validation data to select a single ranking for all test sparsities. From circuits of $156$ components to attribution problems involving $2.75$ million units, Antipode ranks first on ten of twelve benchmarks, achieving $98.5\\%$ of the best score on average. These results show that large-scale attribution can exploit dense gradient information while remaining strictly binary throughout evaluation.",
+  "authors": [
+   "Zihan Gu",
+   "Jiangcan Jia",
+   "Junchi Zhang",
+   "Lulu Zhao",
+   "Wenbo Su",
+   "Hua Zhang"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "",
+  "topics": [
+   "circuits"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2612.21288",
+  "title": "Looped Transformers Share One Feature Space and Repair Removed Features",
+  "abstract": "Looped transformers run the same block of layers several times, and pretrained looped models now exist for text (Ouro) and proteins (recAMPLIFY). Sparse autoencoders (SAEs), which split activations into interpretable features, are usually trained separately for each layer and tested by removing a feature at one layer. In a looped model the same layers run at every iteration, which raises two questions: do the iterations need separate SAEs, and does a removed feature stay removed? Comparing Ouro-1.4B and recAMPLIFY-1m with comparable non-looped transformers, we find that the answer to both is no. First, all iterations share one feature space, so a single SAE covers them all, unlike the layers of a non-looped transformer. Second, the next iteration largely writes a removed feature back. Only 23% of what a concept removal takes away is still missing after it in Ouro and 14% in recAMPLIFY, against 83% and 98% in the non-looped models. This loop repair is done by the MLPs of the looped block, since most of a removal stays missing when their outputs are held at unperturbed values. Because of this repair, removing a feature at all four iterations hurts predictions 3.4 times (Ouro) and 4.2 times (recAMPLIFY) as much as the four single removals add up to. Practically, detectors built from a few features of the protein model anticipate 1,138 Swiss-Prot annotations added since 2020, and copying annotations from related proteins misses 80% of them. A looped model is thus best read with one SAE for all iterations and feature removals at every iteration.",
+  "authors": [
+   "Anqi Li",
+   "Zhixuan Ge",
+   "Jiarong Qian",
+   "Wei Qiu"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "comment": "22 pages, 6 figures",
+  "topics": [
+   "sae"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2612.22864",
+  "title": "Interpretability (Propositional and Mechanistic) Needs Behavior",
+  "abstract": "As LLMs become more capable, researchers have turned to ``under-the-hood'' methods, using mechanistic interpretability techniques to test whether LLMs learn and maintain internal representations that function as beliefs, desires, or intentions. We argue that, as currently practiced, attitude attributions drawn from these methods rest on insevere tests. By probing LLM representations in isolation, they remain insensitive to the ecological contexts in which such states are actually deployed, and so pass candidate representations through tests which rival hypotheses (e.g., acceptance rather than belief, trained disposition rather than desire, Plan B reasoning rather than commitment-failure) would pass equally well. What restores severity is systematic manipulation of the context in which the system is deployed and its behavior observed. Drawing inspiration from an influential critique in neuroscience, we propose what we call ``ecologically sensitive behavioral analysis'' (ESBA). Rather than defend an eliminativism about mechanistic tools, our proposal is that behavior is prior and constraining in a way that generates and disciplines the hypotheses that under-the-hood investigation then tests.",
+  "authors": [
+   "Daniel C. Friedman",
+   "Eamon Duede"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "primary_category": "cs.AI",
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "Accepted at the Forty-First AAAI Conference on Artificial Intelligence, main track",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.21589",
+  "title": "White-Box Model Serving at Scale",
+  "abstract": "Language models are powerful yet opaque. White-box methods for interpretability, safety monitoring, and activation steering open this black box by inspecting and modifying internal activations during inference. These methods need to scale to frontier models with hundreds of billions of parameters. However, production serving engines such as vLLM and SGLang struggle to support such white-box methods because they assume that no client observes or alters the forward pass. White-box interventions instead break this assumption by requiring per-request control flow and accessible internal tensors, forcing existing tools either to freeze predefined operations at startup or to fall back to global eager execution. We present NNceptor, a white-box model serving system that runs dynamic, per-request Python interventions while preserving the scalability and performance of production serving. To achieve this, NNceptor combines two core techniques: execution virtualization runs each request's program as a coroutine over its own batch rows, coalescing calls across requests and hiding GPU sharding; and on-demand state materialization reconstructs only queried internal slices from compact boundary states that kernels already write while splitting CUDA graphs only at declared hook taps, keeping fused kernels and compiled graph spans intact. Plugged into unmodified vLLM across models up to 405B parameters, NNceptor retains 87-98% of native throughput for live Python interventions at compiled tap sites and 34-78% in eager mode at undeclared sites, delivering up to 9.2x higher offline throughput and >9x higher sustainable online load over existing dynamic serving systems.",
+  "authors": [
+   "Zikai Wang",
+   "Jaden Fiotto-Kaufman",
+   "Adam Belfki",
+   "Emma Bortz",
+   "Cheng Tan",
+   "David Bau"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "",
+  "topics": [
+   "steering"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.20485",
+  "title": "One Concept, Three Vectors: How the Contrast Format Shapes Activation Steering",
+  "abstract": "A steering vector is as good as the contrastive prompts it is constructed from, but how those prompts are designed is rarely treated as a choice in its own right. We compare three contrast formats on the same source-target concept pairs: multiple-choice questions (MCQ), which varies a committed answer label; the Hangman format, which varies a list of related words; and Winograd-style contrasts, which we introduce, where the two prompts differ only in one event-structural variable such as the agent or the order of two compared entities. Across three lexical steering tasks (causal attribution, comparative magnitude and negation), we find that Winograd vectors generally perform the best in both steering success and minimal damage to unrelated contexts. To understand their nature, we experiment with sparse-autoencoders and a counterfactual completion metric, and find that all three vectors encode the core concept but each adds a component of its own: relational for Winograd, lexical for Hangman and an answer-label format for MCQ. Given these results, we suggest treating the contrast formats as a deliberate design choice, as they encode different signals that will be passed on to the steering vectors. The dataset and code can be found at https://github.com/ShuheWang1998/oneconcept_threevectors",
+  "authors": [
+   "Shuhe Wang",
+   "Yulia Otmakhova",
+   "Jey Han Lau",
+   "Eduard Hovy"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "primary_category": "cs.CL",
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ],
+  "comment": "",
+  "topics": [
+   "steering"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2612.21216",
+  "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
+  "abstract": "A large language model (LLM) can comply with a behavioral instruction in form while substantially altering its substance. We identify covert behavioral attenuation, a phenomenon in which models systematically soften requested social behaviors without explicitly refusing, rendering this deviation invisible to refusal-based evaluations. We introduce RAGE, a framework grounded in social psychology for specifying, eliciting, and evaluating antagonistic behavior across six behavioral categories, three intensity levels, and six interactional tactics. Across 18 LLMs, four models from two providers exhibited covert attenuation of antagonistic behavior despite a 0% refusal rate, a pattern independently confirmed by human raters. Attenuation was selective, with models softening overt aggression while faithfully reproducing manipulative behaviors such as gaslighting and condescension. Across 40,320 conversational responses, 10 of 12 models reverted toward cooperative behavior once persona instructions were withdrawn. While activation steering failed to sustain antagonism across turns, fine-tuning on conversations from models that maintained their personas established persistence across four model families, at the cost of increased over-refusal on benign requests in both models tested for this effect. Our findings establish behavioral fidelity and conversational persistence as distinct, measurable dimensions of LLM controllability that conventional refusal metrics overlook.",
+  "authors": [
+   "Tomer Karmazin",
+   "Rebecca Ramnauth",
+   "Guy Laban"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "primary_category": "cs.AI",
+  "categories": [
+   "cs.AI",
+   "cs.CL"
+  ],
+  "comment": "Accepted at the 41st Annual AAAI Conference on Artificial Intelligence (AAAI-27), Main Technical Track. Code and data available at https://github.com/Guylaban/RAGE",
+  "topics": [
+   "steering"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.21065",
+  "title": "Diagnosing and Mitigating Context-Induced Failures in Personal Object Recognition with Vision-Language Models",
+  "abstract": "A user shows a visual assistant a photo of their object, says where they left it, and asks whether it is in a new photo. The remark is true but out of date, and it does not show which object in the new photo is theirs. People ignore it: in our study they still said \"yes\" to the moved object. Many vision-language models (VLMs) do not. We keep the photos fixed. The remark then makes the model worse at telling the user's moved object from a lookalike in the old spot in 59 of 64 pairs of 16 open VLMs and four datasets, including photos from real homes. Four of six closed models also say \"yes\" to the moved object less often. The cost remains when the remark comes from an earlier turn or a simulated memory, and unrelated remarks can hurt too, though usually less. Yet when asked whether the new photo shows the same object as the user's photo, seven models lose almost nothing. The failure depends on how the question is asked. We build two fixes on this. LoCo (Locate-then-Compare) has a localizer find the candidate and then a verifier, which we train on object pairs from videos, compare crops of the two objects. This removes nearly all of the cost on four datasets. PaST (Place-free STeering) is a lightweight fix inside the model, whose weights stay frozen. Activation patching traces much of the effect to a few attention heads, and PaST adds learned vectors to the middle layers. It is trained without any message that mentions a place and needs no second model call. Both fixes cut the cost to under half a point.",
+  "authors": [
+   "Parsa Razmara",
+   "Seyedarmin Azizi",
+   "Sajjad Ghiasvand",
+   "Ardalan Aryashad",
+   "Tina Khezresmaeilzadeh"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "comment": "",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.20402",
+  "title": "CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set",
+  "abstract": "Mechanistic interpretability explains LLM behavior through circuit claims, such as ``attention head 9.9 matters more than head 10.0''. Existing techniques give each component one importance score, measured on one prompt set. Yet on an LLM's real traffic, a different component can matter more. CircuitPERTURB checks a claim on every traffic mix the request logs allow. It certifies the claim, or abstains and names what to log next. With perturbation theory from quantum physics, it predicts how the pairing of clean and corrupted prompts changes a component's importance. At 7 billion parameters, its median error is 0.2--3%. We run 19 studies on dense and mixture-of-experts LLMs and vision transformers, with random, adversarial and real ChatGPT task mixes. On random and single-task mixes, activation and attribution patching name the wrong component in 16--75% of cases. Overall, CircuitPERTURB answers 87% of checkable cases, and only 0.3% are wrong.",
+  "authors": [
+   "Lang Liu",
+   "Minghui Lu",
+   "Xin Heng"
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "primary_category": "cs.AI",
+  "categories": [
+   "cs.AI",
+   "cs.LG"
+  ],
+  "comment": "27-page article with Methods and Extended Data, followed by 50 pages of Supplementary Information",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.19921",
+  "title": "Predictive Sparse Autoencoders: A JEPA Objective for Mechanistic Interpretability of Time-Series Foundation Models",
+  "abstract": "Time-series foundation models (TSFMs) are powerful zero-shot forecasters, yet their internal mechanisms remain poorly understood. Sparse autoencoders (SAEs) are a promising method to decompose the internal activations of a large model into human-interpretable features. Existing SAEs, however, fail to uncover all TSFMs' representations as they reconstruct activations one position at a time, ignoring the temporal structure that a forecaster's internal state is designed to carry. We introduce JEPA-SAE (Joint-Embedding Predictive Sparse Autoencoder), which trains a sparse encoder jointly with a latent predictor so that learned features capture a structure that is temporally predictive. The resulting dictionary reveals time-series semantics a TSFM carries internally, from the local slopes, extrema, and spikes to the trend and seasonal regime of a whole series. We further adapt the sparse-autoencoder interpretability toolkit to time-series foundation models and evaluate JEPA-SAE across a range of forecasting datasets. Results show that joint-embedding prediction improves interpretability without compromising reconstruction fidelity. JEPA-SAE reveals temporal concepts that are more linearly decodable and more cleanly isolated in sparse latents than in reconstruction-only dictionaries.",
+  "authors": [
+   "Mohamed Zaouidi",
+   "Amel Bouzeghoub",
+   "Sophie Chabridon"
+  ],
+  "published": "2026-12-12",
+  "updated": "2026-12-12",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "comment": "",
+  "topics": [
+   "sae",
+   "mech-interp"
+  ],
+  "score": 6.0
+ },
+ {
+  "id": "2612.19760",
+  "title": "Towards Traceable Reasoning for MLLM-based Segmentation via Sparse Circuit Attribution",
+  "abstract": "While Multimodal Large Language Models (MLLMs) demonstrate strong reasoning through explicit chains of thought, their textual rationales remain weakly connected to dense perception, making it difficult to determine how reasoning contributes to spatial localization. Existing reasoning segmentation methods either rely on opaque latent alignment or generate CoT rationales without an explicit link to mask prediction. We propose Spark-Seg, a traceable reasoning framework that discovers task-aware sparse circuits across selected MLLM layers. Sparse autoencoders decompose hidden states into high-dimensional sparse features, while activation-gradient attribution and gradient-weighted attention identify pathways associated with reasoning and reference-token grounding. Spark-Seg further uses circuit-tracing reinforcement learning to encourage task-relevant internal pathways beyond CoT-format supervision, jointly with segmentation losses for mask prediction. Across five benchmarks, Spark-Seg consistently matches or surpasses established methods with comparable inference cost. Controlled ablations, circuit interventions, and feature-activation and sparsification analyses, together with qualitative and efficiency analyses, support its robust performance and the functional relevance of the discovered circuits. Code is at https://github.com/ZhenyuLU-Heliodore/Spark-Seg",
+  "authors": [
+   "Zhenyu Lu",
+   "Liupeng Li",
+   "Haoqian Kang",
+   "Ying Luo",
+   "Ke Chen",
+   "Jinpeng Wang",
+   "Yaowei Wang"
+  ],
+  "published": "2026-12-12",
+  "updated": "2026-12-12",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV",
+   "cs.MM"
+  ],
+  "comment": "Accepted to AAAI'27. 12pages, 8 tables, 6 figures",
+  "topics": [
+   "sae"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2612.20239",
+  "title": "More Than Meets the Eye: When Text Overrides Correct Visual Answers in Multimodal LLMs",
+  "abstract": "A multimodal large language model (MLLM) can answer a question correctly from an image and then change its answer to the one given in a misleading note. We identify this phenomenon as Visual Overwrite. We then introduce EyeWitness to measure overwrites by pairing image-only and conflict responses for each of 12 models on 1,000 open-ended questions. A misleading note overwrites 15-77% of correct image-only answers across eight open models. When we compare questions that each model answers correctly with both the clear and blurred images, mild blur raises the mean overwrite rate from 41% to 55%. Verified edits that change the answer supported by the image reveal overwrites in both directions. Even on questions with an overwrite, adding the image generally shifts candidate scores toward the correct answer in seven of eight open models. In three models, activation patching most often restores a higher first-token logit for the correct answer than for the decoy when applied in late decoder layers. When the image-only answer is available as a candidate, contrast with a degraded image ranks the correct answer first on 64-99% of overwrite cases. Without that candidate, contrastive decoding still recovers 20-48% on three models. EyeWitness makes robustness to misleading text a measurable target for multimodal model development. Its paired tests can show whether training or decoding changes reduce overwrites and preserve gains from accurate notes.",
+  "authors": [
+   "Pinqiao Wang",
+   "Daiqing Qi",
+   "Wenhao Zhang",
+   "Lehan Yang",
+   "Tianlong Wang",
+   "Yiqing Yang",
+   "Hanzhang Yuan",
+   "Sheng Li"
+  ],
+  "published": "2026-12-12",
+  "updated": "2026-12-12",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "comment": "",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.19611",
+  "title": "Turning AI success on human benchmarks into cognitive discovery",
+  "abstract": "AI systems are increasingly succeeding on tests of mathematics, reasoning and creativity, while the urgent need to understand their behaviour is driving advances in mechanistic interpretability. This convergence creates an opportunity for behavioural science and cognitive neuroscience. A high score records an outcome, but does not by itself reveal the process that generated it, as identical solutions may arise through different routes. We argue that by combining tools for probing model computations with established experimental methods, we can investigate those routes in humans and AI, using both their similarities and differences to generate new hypotheses about cognition.",
+  "authors": [
+   "Vanessa Hadid",
+   "Antoine Bellemare-Pépin",
+   "Thomas L. Griffiths",
+   "Karim Jerbi"
+  ],
+  "published": "2026-12-12",
+  "updated": "2026-12-12",
+  "primary_category": "q-bio.NC",
+  "categories": [
+   "q-bio.NC"
+  ],
+  "comment": "4 pages, 0 figure",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
+ },
+ {
   "id": "2612.18756",
   "title": "MechAudit: Mechanistic Auditing of Gender Bias in AI-assisted Asylum Adjudication using Sparse Autoencoders",
   "abstract": "The integration of automated processing systems into asylum adjudication introduces severe risks of embedding historical prejudices within algorithmic \"black boxes\". Whilst existing mitigation strategies attempt to mask protected characteristics, they frequently fail to disentangle highly non-linear biases from predictive outcomes, leaving vulnerable applicants at risk of procedural harm. To overcome the auditing limitations of current methods, we introduce Mechanistic Interpretability to AI-assisted administrative adjudication. By applying Batch Top-K Sparse Autoencoders to a BERT model applied on the Asylex corpus of refugee status determinations, we extract highly interpretable representations of the model's internal reasoning. This deep decomposition allows us to construct a targeted vector, known as a steering vector, capable of isolating and inverting gender signals on-the-fly, known as steering. On borderline cases where gender disproportionately influences outcomes, our feature-steering intervention successfully alters gender predictions whilst preserving significantly higher task accuracy than counterfactual baselines. Building on these interventions, we define the Gender-Neutrality Window, the probability range between original and steered predictions. It functions as an automated, auditable metric that clearly flags boundary-crossing predictions requiring mandatory human review. Ultimately, this framework bridges the gap between theoretical AI regulation and practical application, offering a concrete mechanism for statutory compliance and continuous bias monitoring under frameworks such as the EU AI Act.",

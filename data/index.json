@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-14T16:13:30+00:00",
+ "generated_at": "2026-12-15T20:47:20+00:00",
  "site": {
   "title": "Awesome Superposition",
   "tagline": "A curated reading list and a daily feed of new papers on feature superposition and mechanistic interpretability.",
   "repo": "EEthanShi/awesome-superposition",
   "site_url": "https://eethanshi.github.io/awesome-superposition/"
  },
- "total": 744,
+ "total": 760,
  "with_ai": 0,
- "latest_date": "2026-12-11",
+ "latest_date": "2026-12-14",
  "months": [
   {
    "month": "2026-12",
-   "count": 47,
+   "count": 63,
    "file": "papers/2026-12.json"
   },
   {
@@ -42,6 +42,9 @@
   }
  ],
  "days": {
+  "2026-12-14": 8,
+  "2026-12-13": 4,
+  "2026-12-12": 4,
   "2026-12-11": 4,
   "2026-12-10": 7,
   "2026-12-09": 1,
@@ -203,14 +206,14 @@
    "name": "Superposition",
    "description": "More features than dimensions: geometry, capacity, interference, toy models.",
    "family": "theory",
-   "count": 25
+   "count": 27
   },
   {
    "slug": "polysemanticity",
    "name": "Polysemanticity",
    "description": "Neurons and units that respond to several features.",
    "family": "theory",
-   "count": 28
+   "count": 29
   },
   {
    "slug": "computation",
@@ -224,7 +227,7 @@
    "name": "Sparse autoencoders",
    "description": "Sparse autoencoders and their variants for recovering features.",
    "family": "recovery",
-   "count": 239
+   "count": 244
   },
   {
    "slug": "dictionary",
@@ -238,7 +241,7 @@
    "name": "Transcoders and circuits",
    "description": "Transcoders, crosscoders, attribution graphs, and circuit discovery.",
    "family": "recovery",
-   "count": 48
+   "count": 50
   },
   {
    "slug": "parameter-decomposition",
@@ -259,21 +262,21 @@
    "name": "Absorption and splitting",
    "description": "Feature absorption, feature splitting, and dark matter in dictionaries.",
    "family": "recovery",
-   "count": 7
+   "count": 8
   },
   {
    "slug": "steering",
    "name": "Steering",
    "description": "Activation steering, steering vectors, and representation engineering.",
    "family": "broader",
-   "count": 236
+   "count": 240
   },
   {
    "slug": "mech-interp",
    "name": "Mechanistic interpretability",
    "description": "Reverse-engineering the computations of trained networks.",
    "family": "broader",
-   "count": 282
+   "count": 289
   }
  ]
 }

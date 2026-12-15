@@ -262,40 +262,40 @@ applications). Each entry has one sentence on what the work shows.
 ## New papers, updated daily
 
 <!-- DAILY:START -->
-**744 papers** since 1 July 2026 · updated 2026-12-14 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
+**760 papers** since 1 July 2026 · updated 2026-12-15 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
 
 | | Topics and papers |
 |:--|:--|
-| **Theory** | Superposition `25` · Polysemanticity `28` · Computation in superposition `4` · Feature geometry `24` |
-| **Recovery methods** | Sparse autoencoders `239` · Dictionary learning `18` · Transcoders and circuits `48` · Parameter decomposition `4` · Absorption and splitting `7` |
-| **Interpretability** | Steering `236` · Mechanistic interpretability `282` |
+| **Theory** | Superposition `27` · Polysemanticity `29` · Computation in superposition `4` · Feature geometry `24` |
+| **Recovery methods** | Sparse autoencoders `244` · Dictionary learning `18` · Transcoders and circuits `50` · Parameter decomposition `4` · Absorption and splitting `8` |
+| **Interpretability** | Steering `240` · Mechanistic interpretability `289` |
 
 ### Latest papers
 
 | Date | Paper | Topics |
 |:--|:--|:--|
+| Dec&nbsp;14 | [Matryoshka Transcoders and Hierarchy Misalignment: When SAE Absorption Protection Does Not Transfer](https://arxiv.org/abs/2612.21282) | <sub>Sparse autoencoders, Transcoders and circuits, Absorption and splitting, Mechanistic interpretability</sub> |
+| Dec&nbsp;14 | [Sparse-Probe Activation Steering for Capability-Preserving Sycophancy Mitigation in LLMs](https://arxiv.org/abs/2612.21710) | <sub>Superposition, Polysemanticity, Steering</sub> |
+| Dec&nbsp;14 | [LoCUS: Causally Localizing Concepts in the Weights of Vision Encoders](https://arxiv.org/abs/2612.22145) | <sub>Superposition</sub> |
+| Dec&nbsp;14 | [SAEVoting: Auditable Feature-Level Cross-Lingual Safety Alignment via Sparse Autoencoders](https://arxiv.org/abs/2612.21562) | <sub>Sparse autoencoders</sub> |
+| Dec&nbsp;14 | [Looped Transformers Share One Feature Space and Repair Removed Features](https://arxiv.org/abs/2612.21288) | <sub>Sparse autoencoders</sub> |
+| Dec&nbsp;14 | [Scalable Binary Attribution via Dual-Shell Optimization and Trajectory Readout](https://arxiv.org/abs/2612.21602) | <sub>Transcoders and circuits</sub> |
+| Dec&nbsp;14 | [White-Box Model Serving at Scale](https://arxiv.org/abs/2612.21589) | <sub>Steering</sub> |
+| Dec&nbsp;14 | [Interpretability (Propositional and Mechanistic) Needs Behavior](https://arxiv.org/abs/2612.22864) | <sub>Mechanistic interpretability</sub> |
+| Dec&nbsp;13 | [One Concept, Three Vectors: How the Contrast Format Shapes Activation Steering](https://arxiv.org/abs/2612.20485) | <sub>Steering</sub> |
+| Dec&nbsp;13 | [Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs](https://arxiv.org/abs/2612.21216) | <sub>Steering</sub> |
+| Dec&nbsp;13 | [Diagnosing and Mitigating Context-Induced Failures in Personal Object Recognition with Vision-Language Models](https://arxiv.org/abs/2612.21065) | <sub>Mechanistic interpretability</sub> |
+| Dec&nbsp;13 | [CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set](https://arxiv.org/abs/2612.20402) | <sub>Mechanistic interpretability</sub> |
+| Dec&nbsp;12 | [Predictive Sparse Autoencoders: A JEPA Objective for Mechanistic Interpretability of Time-Series Foundation Models](https://arxiv.org/abs/2612.19921) | <sub>Sparse autoencoders, Mechanistic interpretability</sub> |
+| Dec&nbsp;12 | [Towards Traceable Reasoning for MLLM-based Segmentation via Sparse Circuit Attribution](https://arxiv.org/abs/2612.19760) | <sub>Sparse autoencoders</sub> |
+| Dec&nbsp;12 | [More Than Meets the Eye: When Text Overrides Correct Visual Answers in Multimodal LLMs](https://arxiv.org/abs/2612.20239) | <sub>Mechanistic interpretability</sub> |
+| Dec&nbsp;12 | [Turning AI success on human benchmarks into cognitive discovery](https://arxiv.org/abs/2612.19611) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;11 | [MechAudit: Mechanistic Auditing of Gender Bias in AI-assisted Asylum Adjudication using Sparse Autoencoders](https://arxiv.org/abs/2612.18756) | <sub>Sparse autoencoders, Steering, Mechanistic interpretability</sub> |
 | Dec&nbsp;11 | [A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability](https://arxiv.org/abs/2612.18644) | <sub>Sparse autoencoders, Mechanistic interpretability</sub> |
 | Dec&nbsp;11 | [Distinguishing Public and Private Routes in Latent Planning](https://arxiv.org/abs/2612.17960) | <sub>Steering</sub> |
 | Dec&nbsp;11 | [Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?](https://arxiv.org/abs/2612.17862) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;10 | [CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping](https://arxiv.org/abs/2612.17119) | <sub>Sparse autoencoders</sub> |
-| Dec&nbsp;10 | [Natural Emergence of Cross-Modal Features in VLM Residual Streams](https://arxiv.org/abs/2612.17128) | <sub>Sparse autoencoders</sub> |
-| Dec&nbsp;10 | [Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design](https://arxiv.org/abs/2612.16837) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;10 | [ResWAM: Causal Tracing and Restoring of Action Errors in Adversarial World Action Models](https://arxiv.org/abs/2612.16481) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;10 | [MEDA: Medical-Oriented Activation Editing for Hallucination Mitigation in Medical Large Vision-Language Model](https://arxiv.org/abs/2612.16740) | <sub>Steering</sub> |
-| Dec&nbsp;10 | [Linguistic and Orientation Anchoring: Diagnosing VLM Failures in Fine-Grained Visual Matching](https://arxiv.org/abs/2612.16273) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;10 | [Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives](https://arxiv.org/abs/2612.16160) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;9 | [Activation Steering and the Dynamics of Language Model Sampling](https://arxiv.org/abs/2612.15310) | <sub>Steering</sub> |
-| Dec&nbsp;8 | [The PFAD Not Taken: Characterizing Polysemanticity via Feature Affine Decomposition](https://arxiv.org/abs/2612.12690) | <sub>Polysemanticity</sub> |
-| Dec&nbsp;8 | [Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models](https://arxiv.org/abs/2612.13645) | <sub>Polysemanticity, Sparse autoencoders</sub> |
-| Dec&nbsp;8 | [Bigger Is Not Better: Inverse Scaling and Arbitration Failure in Counterfactual Visual Grounding](https://arxiv.org/abs/2612.12852) | <sub>Sparse autoencoders</sub> |
-| Dec&nbsp;8 | [RiboLoop: A parameter-efficient and interpretable RNA foundation Model](https://arxiv.org/abs/2612.12434) | <sub>Sparse autoencoders</sub> |
-| Dec&nbsp;7 | [Finite-Sample Feature Recovery and Gradient-Aligned Activation Steering of Personas](https://arxiv.org/abs/2612.10211) | <sub>Superposition, Steering</sub> |
-| Dec&nbsp;7 | [This Person Does Not Exist: Synthetic-Subject Augmentation for Cross-Subject EEG Decoding](https://arxiv.org/abs/2612.12179) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;7 | [Do Internal Representations Reveal Hallucinations? Predictive, Geometric, and Intervention Evidence Across LLMs](https://arxiv.org/abs/2612.11983) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;7 | [Where, When, and How to Steer Diffusion Language Models](https://arxiv.org/abs/2612.11158) | <sub>Steering</sub> |
 
-<sub>The other 724 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
+<sub>The other 740 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
 <!-- DAILY:END -->
 
 ## How the daily feed works

@@ -262,7 +262,7 @@ applications). Each entry has one sentence on what the work shows.
 ## New papers, updated daily
 
 <!-- DAILY:START -->
-**760 papers** since 1 July 2026 · updated 2026-12-15 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
+**760 papers** since 1 July 2026 · updated 2026-12-16 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
 
 | | Topics and papers |
 |:--|:--|
@@ -278,10 +278,10 @@ applications). Each entry has one sentence on what the work shows.
 | Dec&nbsp;14 | [Sparse-Probe Activation Steering for Capability-Preserving Sycophancy Mitigation in LLMs](https://arxiv.org/abs/2612.21710) | <sub>Superposition, Polysemanticity, Steering</sub> |
 | Dec&nbsp;14 | [LoCUS: Causally Localizing Concepts in the Weights of Vision Encoders](https://arxiv.org/abs/2612.22145) | <sub>Superposition</sub> |
 | Dec&nbsp;14 | [SAEVoting: Auditable Feature-Level Cross-Lingual Safety Alignment via Sparse Autoencoders](https://arxiv.org/abs/2612.21562) | <sub>Sparse autoencoders</sub> |
-| Dec&nbsp;14 | [Looped Transformers Share One Feature Space and Repair Removed Features](https://arxiv.org/abs/2612.21288) | <sub>Sparse autoencoders</sub> |
 | Dec&nbsp;14 | [Scalable Binary Attribution via Dual-Shell Optimization and Trajectory Readout](https://arxiv.org/abs/2612.21602) | <sub>Transcoders and circuits</sub> |
-| Dec&nbsp;14 | [White-Box Model Serving at Scale](https://arxiv.org/abs/2612.21589) | <sub>Steering</sub> |
+| Dec&nbsp;14 | [Looped Transformers Share One Feature Space and Repair Removed Features](https://arxiv.org/abs/2612.21288) | <sub>Sparse autoencoders</sub> |
 | Dec&nbsp;14 | [Interpretability (Propositional and Mechanistic) Needs Behavior](https://arxiv.org/abs/2612.22864) | <sub>Mechanistic interpretability</sub> |
+| Dec&nbsp;14 | [White-Box Model Serving at Scale](https://arxiv.org/abs/2612.21589) | <sub>Steering</sub> |
 | Dec&nbsp;13 | [One Concept, Three Vectors: How the Contrast Format Shapes Activation Steering](https://arxiv.org/abs/2612.20485) | <sub>Steering</sub> |
 | Dec&nbsp;13 | [Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs](https://arxiv.org/abs/2612.21216) | <sub>Steering</sub> |
 | Dec&nbsp;13 | [Diagnosing and Mitigating Context-Induced Failures in Personal Object Recognition with Vision-Language Models](https://arxiv.org/abs/2612.21065) | <sub>Mechanistic interpretability</sub> |

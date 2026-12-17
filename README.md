@@ -262,18 +262,21 @@ applications). Each entry has one sentence on what the work shows.
 ## New papers, updated daily
 
 <!-- DAILY:START -->
-**760 papers** since 1 July 2026 · updated 2026-12-16 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
+**763 papers** since 1 July 2026 · updated 2026-12-17 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
 
 | | Topics and papers |
 |:--|:--|
 | **Theory** | Superposition `27` · Polysemanticity `29` · Computation in superposition `4` · Feature geometry `24` |
 | **Recovery methods** | Sparse autoencoders `244` · Dictionary learning `18` · Transcoders and circuits `50` · Parameter decomposition `4` · Absorption and splitting `8` |
-| **Interpretability** | Steering `240` · Mechanistic interpretability `289` |
+| **Interpretability** | Steering `241` · Mechanistic interpretability `291` |
 
 ### Latest papers
 
 | Date | Paper | Topics |
 |:--|:--|:--|
+| Dec&nbsp;16 | [Object-side Representation Engineering: Social Representations and their Function in Large Language Models](https://arxiv.org/abs/2612.27167) | <sub>Steering</sub> |
+| Dec&nbsp;16 | [Generative Artificial Intelligence](https://arxiv.org/abs/2612.26960) | <sub>Mechanistic interpretability</sub> |
+| Dec&nbsp;16 | [Grounding One Object at a Time: History Heads Read Generated Boxes to Avoid Repeating Objects in Vision-Language Models](https://arxiv.org/abs/2612.25911) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;14 | [Matryoshka Transcoders and Hierarchy Misalignment: When SAE Absorption Protection Does Not Transfer](https://arxiv.org/abs/2612.21282) | <sub>Sparse autoencoders, Transcoders and circuits, Absorption and splitting, Mechanistic interpretability</sub> |
 | Dec&nbsp;14 | [Sparse-Probe Activation Steering for Capability-Preserving Sycophancy Mitigation in LLMs](https://arxiv.org/abs/2612.21710) | <sub>Superposition, Polysemanticity, Steering</sub> |
 | Dec&nbsp;14 | [LoCUS: Causally Localizing Concepts in the Weights of Vision Encoders](https://arxiv.org/abs/2612.22145) | <sub>Superposition</sub> |
@@ -291,11 +294,8 @@ applications). Each entry has one sentence on what the work shows.
 | Dec&nbsp;12 | [More Than Meets the Eye: When Text Overrides Correct Visual Answers in Multimodal LLMs](https://arxiv.org/abs/2612.20239) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;12 | [Turning AI success on human benchmarks into cognitive discovery](https://arxiv.org/abs/2612.19611) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;11 | [MechAudit: Mechanistic Auditing of Gender Bias in AI-assisted Asylum Adjudication using Sparse Autoencoders](https://arxiv.org/abs/2612.18756) | <sub>Sparse autoencoders, Steering, Mechanistic interpretability</sub> |
-| Dec&nbsp;11 | [A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability](https://arxiv.org/abs/2612.18644) | <sub>Sparse autoencoders, Mechanistic interpretability</sub> |
-| Dec&nbsp;11 | [Distinguishing Public and Private Routes in Latent Planning](https://arxiv.org/abs/2612.17960) | <sub>Steering</sub> |
-| Dec&nbsp;11 | [Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?](https://arxiv.org/abs/2612.17862) | <sub>Mechanistic interpretability</sub> |
 
-<sub>The other 740 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
+<sub>The other 743 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
 <!-- DAILY:END -->
 
 ## How the daily feed works

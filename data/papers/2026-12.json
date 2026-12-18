@@ -1,5 +1,193 @@
 [
  {
+  "id": "2612.29416",
+  "title": "Executable annotations of SAE features",
+  "abstract": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the feature. In this work, we show that annotating a feature is equivalent to learning a Boolean function over the one-hot encoding of a token and its context. We annotate every feature of three GemmaScope dictionaries by learning this function using a monotone linear threshold function (LTF) over (offset, token) literals, and evaluate it directly as a per-token detector on held-out text. These annotations outscore LLM descriptions on the field's own benchmarks, and score $\\sim$5-24$\\times$ higher at natural prevalence. Scored at this scale, the dictionary resolves into strata that balanced evaluation cannot distinguish, and the LTF weights expose multilingual concepts, boilerplate templates, and superposition directly. Applied without modification to a protein language model, the same method recovers established structural motifs such as zinc-finger spacing, Kelch repeats, and P-loop motifs from sequence-only representations. 147k features across the three Gemma dictionaries are annotated and evaluated in 7 hours on one quad-GH200 node, with no LLM in the pipeline. Code and annotations available at: https://github.com/ansingh1214/feature-dissection.",
+  "authors": [
+   "Aditya N. Singh"
+  ],
+  "published": "2026-12-17",
+  "updated": "2026-12-17",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "comment": "Accepted at ICLR 2027. Code: https://github.com/ansingh1214/feature-dissection",
+  "topics": [
+   "superposition",
+   "sae"
+  ],
+  "score": 8.0
+ },
+ {
+  "id": "2612.28526",
+  "title": "Interpretable backdoor detection using sparse concept representations",
+  "abstract": "Inference-time backdoor detection methods aim to identify model inputs that contain a hidden trigger. However, few explain why an input is flagged as poisoned. Without such explanations, the detector's decisions are difficult to audit, contest, and learn from. To address this, we propose VARDE (Verdict Attribution via Representation DEcomposition), a backdoor detection method that uses human-interpretable concepts. VARDE transforms the activations into such concepts using a sparse autoencoder at every layer. The verdict is based on the Mahalanobis distance between present concepts and the estimated class-conditional distribution of concepts. The distance decomposes additively over concepts, providing an exact value of how much a particular concept at a specific layer contributed to the verdict. For CNNs, this decomposition maps onto the model's input space; each concept's contribution splits exactly across spatial locations, yielding a concept map that localises it in the input. VARDE is computationally efficient, as the single forward pass producing the model prediction also yields the verdict and its explanation. We show for a variety of image classification datasets how VARDE explains its verdict while being competitive with state-of-the-art inference-time detectors. We also compare VARDE against Grad-CAM, commonly used in backdoor detection. VARDE's concept maps are more faithful than Grad-CAM's saliency maps, concentrating more strongly on regions the backdoor depends on.",
+  "authors": [
+   "Eirik Reiestad",
+   "Jacob Lysnæs-Larsen",
+   "Inga Strümke"
+  ],
+  "published": "2026-12-17",
+  "updated": "2026-12-17",
+  "primary_category": "cs.AI",
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "24 pages, 13 figures, 7 tables",
+  "topics": [
+   "sae"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2612.28320",
+  "title": "Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share",
+  "abstract": "Language models can predict neural activity recorded during reading, and this is frequently interpreted as evidence that models and human brains process language in similar ways. However, prediction alone does not explain what is being shared. We therefore ask which model features are responsible for this predictive alignment, testing the question at the word level where semantic effects can be distinguished from sentence-level topic. We evaluate Pythia and Gemma-3 against word-level EEG recorded during natural reading (ZuCo 2.0), and use sparse autoencoders (SAEs) to decompose the observed alignment while applying confound controls, permutation tests, held-out validation, and a language-free baseline. Three main findings emerge. First, a position-and-word-rate baseline (PWR), containing no linguistic information, predicts EEG at least as well as every model we evaluate. Second, the band with the strongest raw score, beta2 (r = 0.19), loses 76% of its score after confound control, indicating that the apparent effect primarily reflects word position rather than linguistic processing. Third, the features that remain after all controls are structural: they correspond to sentence boundaries and grammatical function words, which are not explained by tokenization, and carry part of the score, since ablating them lowers it while ablating random features does not. Within Gemma-3, this structural component increases with model scale before reaching a plateau, but it never becomes semantic and never outperforms PWR. Thus, word-level EEG-LLM alignment is genuine and interpretable, but its content is structural rather than semantic, and it does not surpass a language-free baseline even for modern models.",
+  "authors": [
+   "Maria K. Tzevelekou",
+   "Alexandros Barmperis",
+   "George K. Matsopoulos"
+  ],
+  "published": "2026-12-17",
+  "updated": "2026-12-17",
+  "primary_category": "cs.CL",
+  "categories": [
+   "cs.CL",
+   "cs.LG",
+   "q-bio.NC"
+  ],
+  "comment": "Accepted at the NewInML Workshop at NeurIPS 2026",
+  "topics": [
+   "sae"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2612.29082",
+  "title": "Specific or Generic? Localising Order Effects in LLM Judgements Across Two Cognitive Paradigms",
+  "abstract": "Large Language Models are reported to reproduce human cognitive biases, but far less is known about how. We study this question through order effects: cases where a judgement changes when the same information is presented in a different order. A model whose behaviour matches a human order effect may be computing something like the human mechanism, or may simply be exhibiting a generic order effect unrelated to it. We examine two independent paradigms: Tversky and Gati's similarity judgements, where human ratings shift when the two items being compared are swapped, and a jury decision-making task, where the same defence evidence raises or lowers confidence in guilt depending on the prosecution case that precedes it. Across four open-weight models we measure both effects directly from the models' own rating distributions, then use the logit lens and activation patching to ask where in the network they arise. Each paradigm is paired with a control condition for which theory predicts no effect. The controls change every conclusion: interventions that would, reported alone, look like clean localisations of the bias respond just as strongly where no effect should exist, and most of the models' apparently human-like jury reversals turn out to be artefacts of measurement. We conclude that no intervention can be said to locate a bias until it has been shown to do nothing where the bias should be absent.",
+  "authors": [
+   "Sagar Uprety",
+   "Amit Kumar Jaiswal",
+   "Prayag Tiwari",
+   "Haiming Liu",
+   "Dawei Song"
+  ],
+  "published": "2026-12-17",
+  "updated": "2026-12-17",
+  "primary_category": "cs.AI",
+  "categories": [
+   "cs.AI",
+   "cs.CL"
+  ],
+  "comment": "Accepted at Findings of EACL",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.27891",
+  "title": "Learning symbolic Koopman representations to discover governing equations from sparse observations",
+  "abstract": "Sparse measurements record states at separated times, whereas governing equations specify instantaneous rates of change. Recovering these rates can introduce spurious terms or biased coefficients, compromising mechanistic interpretation and prediction. Here we introduce SEEK (Symbolic Equation Extraction via Koopman operators), which constructs rich symbolic representations of sampled evolution and extracts sparse equations from their estimated Koopman generators. Auxiliary functions may represent evolution without entering the recovered equation, whose agreement with observed increments guides representation selection and expansion alongside propagation accuracy and complexity, and then integral and trajectory fitting refine retained equations. SEEK achieves lower median vector-field errors than baselines on canonical systems and the diverse MDBench, where it also leads in complete-system recoveries. Experimental recordings support accurate prediction and physical-quantity estimation. Coupled power systems and a 50-dimensional hematopoietic surrogate extend to higher-dimensional dynamics. These results establish equation-informed representation search as a practical route to interpretable continuous-time modeling from sparse measurements.",
+  "authors": [
+   "Zhexuan Zeng",
+   "Dongming Xie",
+   "Ruoying Yan",
+   "Kaiqi Fang",
+   "Yiming Meng",
+   "Ruijuan Chen",
+   "Pengyuan Ran",
+   "Jiahao Shi",
+   "Xiaoxiao Lu",
+   "Jun Liu",
+   "Han Ding",
+   "Ye Yuan"
+  ],
+  "published": "2026-12-17",
+  "updated": "2026-12-17",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG",
+   "eess.SY"
+  ],
+  "comment": "32 pages, 6 figures. Supplementary Information is included as an ancillary file. Code is available at https://github.com/kaixinzeng/SEEK",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.27847",
+  "title": "Difficulty-Aware Inference-Time Steering for Large Language Models",
+  "abstract": "Inference-time activation steering provides a lightweight way to control LLM behavior without updating model parameters. Existing methods, however, do not explicitly account for model-relative task difficulty when constructing steering directions. We propose Difficulty-Aware Inference Time Steering (DA-ITS), which uses in-context pointwise v-usable information (PVI) to identify difficult examples and construct steering vectors from selected difficult example subsets. Across seven general-domain, biomedical, and clinical tasks and a range of LLMs (7B-70B parameters), DA-ITS outperforms few-shot prompting and achieves stronger average Macro-F1 scores than existing advanced steering approaches. The method remains effective across a range of difficulty-selection fractions and shows particularly strong gains on domain-specific tasks. These results suggest model-relative difficulty is a useful signal for targeted inference-time steering.",
+  "authors": [
+   "Yingya Li",
+   "Guergana Savova"
+  ],
+  "published": "2026-12-17",
+  "updated": "2026-12-17",
+  "primary_category": "cs.CL",
+  "categories": [
+   "cs.CL"
+  ],
+  "comment": "",
+  "topics": [
+   "steering"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.27330",
+  "title": "SAEarth: Interpreting Earth Embeddings with Sparse Representations and LLM Agents",
+  "abstract": "Earth embeddings encode rich geospatial information, but their dimensions are not interpretable, hampering downstream applications. Here, we translate Earth embeddings into interpretable, sparse representations by (1) training a sparse autoencoder on the embeddings and (2) developing an agentic approach to describe each sparse dimension from satellite imagery (e.g., fields crossed by \"dark, winding hedgerows\"). We show, on two widely used Earth embeddings (AlphaEarth and TESSERA), that our sparse representations are both interpretable and information-preserving: our natural-language descriptions accurately describe the sparse dimensions, and the representations largely preserve the information in the original embeddings with only slight decreases in downstream performance. Both steps of our pipeline improve on natural alternatives: sparse representations are more interpretable than the original embeddings or dense representations, and our agentic approach produces more accurate descriptions than alternative approaches. Finally, our sparse representations yield interpretable insights in real-world applications, including wealth prediction and conflict monitoring. We release our representations, interpretations and code at https://github.com/ruaruaxu/saearth, with an interactive concept explorer at https://saearth.wenruixu.com.",
+  "authors": [
+   "Wenrui Xu",
+   "Gabriel Agostini",
+   "Joshua Blumenstock",
+   "Lu Liang",
+   "Emma Pierson"
+  ],
+  "published": "2026-12-16",
+  "updated": "2026-12-16",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "27 pages. Code: https://github.com/ruaruaxu/saearth. Website: https://saearth.wenruixu.com",
+  "topics": [
+   "sae"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2612.27282",
+  "title": "Reliable Activation Steering under Sampling",
+  "abstract": "Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature of language models, prior work typically derives steering interventions from static data and evaluates them on a single response per prompt. Such evaluations can conceal tail risks, as even rare failures can affect many users at deployment scale. In this work, we evaluate six steering methods and find that they are unreliable under repeated sampling, and that increasing steering strength degrades free-form answer quality without eliminating these failures. To address this, we use reinforcement learning on sampled responses to jointly optimize a steering direction and a small MLP that adjusts steering strength at each token, while preserving model behavior on benign inputs. Compared with the most reliable prior methods, our method increases the probability that eight independently sampled responses to the same prompt all succeed from 30.1% to 85.6% for refusal removal and from 64.8% to 81.0% for honesty on MASK. Our findings highlight the importance of evaluating steering under repeated sampling to uncover tail risks and learning interventions from the distributions of responses they induce to improve reliability.",
+  "authors": [
+   "Kristiyan Sakalyan",
+   "Niklas Herbster",
+   "Tommaso Tosato",
+   "Gauthier Gidel",
+   "Leo Schwinn"
+  ],
+  "published": "2026-12-16",
+  "updated": "2026-12-16",
+  "primary_category": "cs.AI",
+  "categories": [
+   "cs.AI",
+   "cs.LG"
+  ],
+  "comment": "",
+  "topics": [
+   "steering"
+  ],
+  "score": 2.0
+ },
+ {
   "id": "2612.27167",
   "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
   "abstract": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representations: a model's internal social impressions of other entities. We introduce object-side representation engineering (ORepE), which extracts linear directions in activation space that encode how models perceive a given object. Using ORepE, we recover social representations of 170 traits such as helpfulness and competence in three open models up to 70B parameters. These representations match human impressions of specific characters and share a human-like structure led by valence and dominance. They are also entity-bound: intervening on one entity changes how the model perceives that entity while leaving co-present others largely untouched. Our key finding is that these representations causally shape behavior. Steering them changes whom a model turns to for help, biases an LLM auditor's code reviews, and can sustain or break tacit collusion in strategic games. LLMs thus maintain structured, manipulable social representations, with direct implications for multi-agent safety. We illustrate the potential of ORepE as a general new lever for AI transparency.",

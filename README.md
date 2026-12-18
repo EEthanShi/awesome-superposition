@@ -262,19 +262,27 @@ applications). Each entry has one sentence on what the work shows.
 ## New papers, updated daily
 
 <!-- DAILY:START -->
-**763 papers** since 1 July 2026 · updated 2026-12-17 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
+**771 papers** since 1 July 2026 · updated 2026-12-18 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
 
 | | Topics and papers |
 |:--|:--|
-| **Theory** | Superposition `27` · Polysemanticity `29` · Computation in superposition `4` · Feature geometry `24` |
-| **Recovery methods** | Sparse autoencoders `244` · Dictionary learning `18` · Transcoders and circuits `50` · Parameter decomposition `4` · Absorption and splitting `8` |
-| **Interpretability** | Steering `241` · Mechanistic interpretability `291` |
+| **Theory** | Superposition `28` · Polysemanticity `29` · Computation in superposition `4` · Feature geometry `24` |
+| **Recovery methods** | Sparse autoencoders `248` · Dictionary learning `18` · Transcoders and circuits `50` · Parameter decomposition `4` · Absorption and splitting `8` |
+| **Interpretability** | Steering `243` · Mechanistic interpretability `293` |
 
 ### Latest papers
 
 | Date | Paper | Topics |
 |:--|:--|:--|
+| Dec&nbsp;17 | [Executable annotations of SAE features](https://arxiv.org/abs/2612.29416) | <sub>Superposition, Sparse autoencoders</sub> |
+| Dec&nbsp;17 | [Interpretable backdoor detection using sparse concept representations](https://arxiv.org/abs/2612.28526) | <sub>Sparse autoencoders</sub> |
+| Dec&nbsp;17 | [Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share](https://arxiv.org/abs/2612.28320) | <sub>Sparse autoencoders</sub> |
+| Dec&nbsp;17 | [Difficulty-Aware Inference-Time Steering for Large Language Models](https://arxiv.org/abs/2612.27847) | <sub>Steering</sub> |
+| Dec&nbsp;17 | [Specific or Generic? Localising Order Effects in LLM Judgements Across Two Cognitive Paradigms](https://arxiv.org/abs/2612.29082) | <sub>Mechanistic interpretability</sub> |
+| Dec&nbsp;17 | [Learning symbolic Koopman representations to discover governing equations from sparse observations](https://arxiv.org/abs/2612.27891) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;16 | [Object-side Representation Engineering: Social Representations and their Function in Large Language Models](https://arxiv.org/abs/2612.27167) | <sub>Steering</sub> |
+| Dec&nbsp;16 | [SAEarth: Interpreting Earth Embeddings with Sparse Representations and LLM Agents](https://arxiv.org/abs/2612.27330) | <sub>Sparse autoencoders</sub> |
+| Dec&nbsp;16 | [Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282) | <sub>Steering</sub> |
 | Dec&nbsp;16 | [Generative Artificial Intelligence](https://arxiv.org/abs/2612.26960) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;16 | [Grounding One Object at a Time: History Heads Read Generated Boxes to Avoid Repeating Objects in Vision-Language Models](https://arxiv.org/abs/2612.25911) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;14 | [Matryoshka Transcoders and Hierarchy Misalignment: When SAE Absorption Protection Does Not Transfer](https://arxiv.org/abs/2612.21282) | <sub>Sparse autoencoders, Transcoders and circuits, Absorption and splitting, Mechanistic interpretability</sub> |
@@ -286,16 +294,8 @@ applications). Each entry has one sentence on what the work shows.
 | Dec&nbsp;14 | [Interpretability (Propositional and Mechanistic) Needs Behavior](https://arxiv.org/abs/2612.22864) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;14 | [White-Box Model Serving at Scale](https://arxiv.org/abs/2612.21589) | <sub>Steering</sub> |
 | Dec&nbsp;13 | [One Concept, Three Vectors: How the Contrast Format Shapes Activation Steering](https://arxiv.org/abs/2612.20485) | <sub>Steering</sub> |
-| Dec&nbsp;13 | [Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs](https://arxiv.org/abs/2612.21216) | <sub>Steering</sub> |
-| Dec&nbsp;13 | [Diagnosing and Mitigating Context-Induced Failures in Personal Object Recognition with Vision-Language Models](https://arxiv.org/abs/2612.21065) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;13 | [CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set](https://arxiv.org/abs/2612.20402) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;12 | [Predictive Sparse Autoencoders: A JEPA Objective for Mechanistic Interpretability of Time-Series Foundation Models](https://arxiv.org/abs/2612.19921) | <sub>Sparse autoencoders, Mechanistic interpretability</sub> |
-| Dec&nbsp;12 | [Towards Traceable Reasoning for MLLM-based Segmentation via Sparse Circuit Attribution](https://arxiv.org/abs/2612.19760) | <sub>Sparse autoencoders</sub> |
-| Dec&nbsp;12 | [More Than Meets the Eye: When Text Overrides Correct Visual Answers in Multimodal LLMs](https://arxiv.org/abs/2612.20239) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;12 | [Turning AI success on human benchmarks into cognitive discovery](https://arxiv.org/abs/2612.19611) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;11 | [MechAudit: Mechanistic Auditing of Gender Bias in AI-assisted Asylum Adjudication using Sparse Autoencoders](https://arxiv.org/abs/2612.18756) | <sub>Sparse autoencoders, Steering, Mechanistic interpretability</sub> |
 
-<sub>The other 743 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
+<sub>The other 751 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
 <!-- DAILY:END -->
 
 ## How the daily feed works

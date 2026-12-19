@@ -262,7 +262,7 @@ applications). Each entry has one sentence on what the work shows.
 ## New papers, updated daily
 
 <!-- DAILY:START -->
-**771 papers** since 1 July 2026 · updated 2026-12-18 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
+**771 papers** since 1 July 2026 · updated 2026-12-19 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
 
 | | Topics and papers |
 |:--|:--|
@@ -277,12 +277,12 @@ applications). Each entry has one sentence on what the work shows.
 | Dec&nbsp;17 | [Executable annotations of SAE features](https://arxiv.org/abs/2612.29416) | <sub>Superposition, Sparse autoencoders</sub> |
 | Dec&nbsp;17 | [Interpretable backdoor detection using sparse concept representations](https://arxiv.org/abs/2612.28526) | <sub>Sparse autoencoders</sub> |
 | Dec&nbsp;17 | [Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share](https://arxiv.org/abs/2612.28320) | <sub>Sparse autoencoders</sub> |
-| Dec&nbsp;17 | [Difficulty-Aware Inference-Time Steering for Large Language Models](https://arxiv.org/abs/2612.27847) | <sub>Steering</sub> |
 | Dec&nbsp;17 | [Specific or Generic? Localising Order Effects in LLM Judgements Across Two Cognitive Paradigms](https://arxiv.org/abs/2612.29082) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;17 | [Learning symbolic Koopman representations to discover governing equations from sparse observations](https://arxiv.org/abs/2612.27891) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;16 | [Object-side Representation Engineering: Social Representations and their Function in Large Language Models](https://arxiv.org/abs/2612.27167) | <sub>Steering</sub> |
+| Dec&nbsp;17 | [Difficulty-Aware Inference-Time Steering for Large Language Models](https://arxiv.org/abs/2612.27847) | <sub>Steering</sub> |
 | Dec&nbsp;16 | [SAEarth: Interpreting Earth Embeddings with Sparse Representations and LLM Agents](https://arxiv.org/abs/2612.27330) | <sub>Sparse autoencoders</sub> |
 | Dec&nbsp;16 | [Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282) | <sub>Steering</sub> |
+| Dec&nbsp;16 | [Object-side Representation Engineering: Social Representations and their Function in Large Language Models](https://arxiv.org/abs/2612.27167) | <sub>Steering</sub> |
 | Dec&nbsp;16 | [Generative Artificial Intelligence](https://arxiv.org/abs/2612.26960) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;16 | [Grounding One Object at a Time: History Heads Read Generated Boxes to Avoid Repeating Objects in Vision-Language Models](https://arxiv.org/abs/2612.25911) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;14 | [Matryoshka Transcoders and Hierarchy Misalignment: When SAE Absorption Protection Does Not Transfer](https://arxiv.org/abs/2612.21282) | <sub>Sparse autoencoders, Transcoders and circuits, Absorption and splitting, Mechanistic interpretability</sub> |

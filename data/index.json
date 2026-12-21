@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-20T06:57:03+00:00",
+ "generated_at": "2026-12-21T07:44:05+00:00",
  "site": {
   "title": "Awesome Superposition",
   "tagline": "A curated reading list and a daily feed of new papers on feature superposition and mechanistic interpretability.",
   "repo": "EEthanShi/awesome-superposition",
   "site_url": "https://eethanshi.github.io/awesome-superposition/"
  },
- "total": 771,
+ "total": 773,
  "with_ai": 0,
- "latest_date": "2026-12-17",
+ "latest_date": "2026-12-18",
  "months": [
   {
    "month": "2026-12",
-   "count": 74,
+   "count": 76,
    "file": "papers/2026-12.json"
   },
   {
@@ -42,6 +42,7 @@
   }
  ],
  "days": {
+  "2026-12-18": 2,
   "2026-12-17": 6,
   "2026-12-16": 5,
   "2026-12-14": 8,
@@ -208,14 +209,14 @@
    "name": "Superposition",
    "description": "More features than dimensions: geometry, capacity, interference, toy models.",
    "family": "theory",
-   "count": 28
+   "count": 29
   },
   {
    "slug": "polysemanticity",
    "name": "Polysemanticity",
    "description": "Neurons and units that respond to several features.",
    "family": "theory",
-   "count": 29
+   "count": 30
   },
   {
    "slug": "computation",
@@ -229,7 +230,7 @@
    "name": "Sparse autoencoders",
    "description": "Sparse autoencoders and their variants for recovering features.",
    "family": "recovery",
-   "count": 248
+   "count": 249
   },
   {
    "slug": "dictionary",
@@ -243,7 +244,7 @@
    "name": "Transcoders and circuits",
    "description": "Transcoders, crosscoders, attribution graphs, and circuit discovery.",
    "family": "recovery",
-   "count": 50
+   "count": 51
   },
   {
    "slug": "parameter-decomposition",

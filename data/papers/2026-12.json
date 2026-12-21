@@ -1,5 +1,51 @@
 [
  {
+  "id": "2612.31026",
+  "title": "A Neuron Is Not a Feature, and a Feature Has No Edge: Building Elements in One Block of FLUX.2",
+  "abstract": "Whether the hidden neurons of a large network can be read one by one is disputed: one account, superposition, holds that features are directions shared among polysemantic neurons, another that most neurons have one job. We put both to the native MLP neurons of an image generator, FLUX.2 [dev], in one early block, with a building element that can be marked in the image from outside the model: the chimney. Read from its strongest images, a neuron looks like a chimney neuron; counted from 503 marked chimneys, no neuron exceeds its threshold at half of them. What the block holds at a chimney is a shift of its activation with a shape and no edge: half of it lies on 65 of 18,432 neurons (223 for a random direction with the neurons' spreads), the rest thins out over the whole block, and the number of chimney neurons is whatever the bar makes it. About half of the shift (51%) is written by neurons that fall. One direction, a hundred neurons fitted together and one feature of a sparse dictionary read the chimney equally well, twice as well as the best neuron. The reading is not needed: with the neurons or the direction held at the image's mean through all of denoising, blind readers mark 128 and 121 of 132 chimneys again, against 118 to 127 under controls of equal size. In this block a building element is neither a neuron nor a set of neurons: it is a graded profile that every method reads and none exhausts. This is superposition in the sense of features that are not neurons; whether the block holds more features than neurons is not shown. For the reading of neurons it follows that an element is better counted at marks made outside the model, against a range of bars and a random basis, than at a neuron's strongest images. For design with such models it follows that a building element exists as a part in the drawing, not as a unit of the block that a tool could switch.",
+  "authors": [
+   "Daniel Koehler"
+  ],
+  "published": "2026-12-18",
+  "updated": "2026-12-18",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG",
+   "cs.CV"
+  ],
+  "comment": "31 pages, 15 figures, 5 tables",
+  "topics": [
+   "superposition",
+   "polysemanticity",
+   "sae"
+  ],
+  "score": 9.0
+ },
+ {
+  "id": "2612.30664",
+  "title": "A Needle in a Haystack: Defending Federated Learning Backdoor Attacks via Orthogonal Subnetwork Pruning",
+  "abstract": "Federated Learning (FL) enables collaborative model training without exposing private data, but remains vulnerable to backdoor attacks, where malicious clients inject backdoor updates into the global model. Detecting such attacks is challenging due to the noisy and heterogeneous nature of benign updates obscuring backdoor patterns. To this end, we propose Peeler, a lightweight backdoor defense framework that accurately identifies backdoor by dynamically isolating normal model weights orthogonal to malicious ones within client-submitted updates. Peeler employs circuit discovery to prune subnetworks associated with the main task, and utilizes gradient-based layer selection to eliminate layers that are non-critical for backdoor objective adaptation. The remaining parameters are then flattened into feature vectors, enabling distance-based anomaly detection across client-submitted model updates. To validate Peeler, we perform a Neural Tangent Kernel (NTK)-based analysis, showing that Peeler effectively retains backdoor-relevant weights while filtering out benign ones. Experiments across diverse scenarios and recent defense benchmarks demonstrate the superiority of Peeler. Peeler reduces the Attack Success Rate (ASR) to 2.79\\% on average, significantly outperforming the prior state-of-the-art defense (11.48\\% for FLAME). Even under highly heterogeneous data distributions (with Dirichlet parameter $α= 0.3$), Peeler achieves an ASR of 10.4\\%, compared to the prior state-of-the-art defense (27.3\\% for FLTracer).",
+  "authors": [
+   "Zihan Ma",
+   "Guangchi Liu",
+   "Xiangyu Xu",
+   "Shaofeng Li",
+   "Zhen Ling",
+   "Junzhou Luo"
+  ],
+  "published": "2026-12-18",
+  "updated": "2026-12-18",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "Published in IEEE INFOCOM 2026",
+  "topics": [
+   "circuits"
+  ],
+  "score": 2.0
+ },
+ {
   "id": "2612.29416",
   "title": "Executable annotations of SAE features",
   "abstract": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the feature. In this work, we show that annotating a feature is equivalent to learning a Boolean function over the one-hot encoding of a token and its context. We annotate every feature of three GemmaScope dictionaries by learning this function using a monotone linear threshold function (LTF) over (offset, token) literals, and evaluate it directly as a per-token detector on held-out text. These annotations outscore LLM descriptions on the field's own benchmarks, and score $\\sim$5-24$\\times$ higher at natural prevalence. Scored at this scale, the dictionary resolves into strata that balanced evaluation cannot distinguish, and the LTF weights expose multilingual concepts, boilerplate templates, and superposition directly. Applied without modification to a protein language model, the same method recovers established structural motifs such as zinc-finger spacing, Kelch repeats, and P-loop motifs from sequence-only representations. 147k features across the three Gemma dictionaries are annotated and evaluated in 7 hours on one quad-GH200 node, with no LLM in the pipeline. Code and annotations available at: https://github.com/ansingh1214/feature-dissection.",

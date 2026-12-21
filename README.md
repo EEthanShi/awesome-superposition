@@ -262,18 +262,20 @@ applications). Each entry has one sentence on what the work shows.
 ## New papers, updated daily
 
 <!-- DAILY:START -->
-**771 papers** since 1 July 2026 · updated 2026-12-20 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
+**773 papers** since 1 July 2026 · updated 2026-12-21 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
 
 | | Topics and papers |
 |:--|:--|
-| **Theory** | Superposition `28` · Polysemanticity `29` · Computation in superposition `4` · Feature geometry `24` |
-| **Recovery methods** | Sparse autoencoders `248` · Dictionary learning `18` · Transcoders and circuits `50` · Parameter decomposition `4` · Absorption and splitting `8` |
+| **Theory** | Superposition `29` · Polysemanticity `30` · Computation in superposition `4` · Feature geometry `24` |
+| **Recovery methods** | Sparse autoencoders `249` · Dictionary learning `18` · Transcoders and circuits `51` · Parameter decomposition `4` · Absorption and splitting `8` |
 | **Interpretability** | Steering `243` · Mechanistic interpretability `293` |
 
 ### Latest papers
 
 | Date | Paper | Topics |
 |:--|:--|:--|
+| Dec&nbsp;18 | [A Neuron Is Not a Feature, and a Feature Has No Edge: Building Elements in One Block of FLUX.2](https://arxiv.org/abs/2612.31026) | <sub>Superposition, Polysemanticity, Sparse autoencoders</sub> |
+| Dec&nbsp;18 | [A Needle in a Haystack: Defending Federated Learning Backdoor Attacks via Orthogonal Subnetwork Pruning](https://arxiv.org/abs/2612.30664) | <sub>Transcoders and circuits</sub> |
 | Dec&nbsp;17 | [Executable annotations of SAE features](https://arxiv.org/abs/2612.29416) | <sub>Superposition, Sparse autoencoders</sub> |
 | Dec&nbsp;17 | [Interpretable backdoor detection using sparse concept representations](https://arxiv.org/abs/2612.28526) | <sub>Sparse autoencoders</sub> |
 | Dec&nbsp;17 | [Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share](https://arxiv.org/abs/2612.28320) | <sub>Sparse autoencoders</sub> |
@@ -292,10 +294,8 @@ applications). Each entry has one sentence on what the work shows.
 | Dec&nbsp;14 | [Scalable Binary Attribution via Dual-Shell Optimization and Trajectory Readout](https://arxiv.org/abs/2612.21602) | <sub>Transcoders and circuits</sub> |
 | Dec&nbsp;14 | [Looped Transformers Share One Feature Space and Repair Removed Features](https://arxiv.org/abs/2612.21288) | <sub>Sparse autoencoders</sub> |
 | Dec&nbsp;14 | [Interpretability (Propositional and Mechanistic) Needs Behavior](https://arxiv.org/abs/2612.22864) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;14 | [White-Box Model Serving at Scale](https://arxiv.org/abs/2612.21589) | <sub>Steering</sub> |
-| Dec&nbsp;13 | [One Concept, Three Vectors: How the Contrast Format Shapes Activation Steering](https://arxiv.org/abs/2612.20485) | <sub>Steering</sub> |
 
-<sub>The other 751 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
+<sub>The other 753 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
 <!-- DAILY:END -->
 
 ## How the daily feed works

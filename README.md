@@ -262,18 +262,28 @@ applications). Each entry has one sentence on what the work shows.
 ## New papers, updated daily
 
 <!-- DAILY:START -->
-**773 papers** since 1 July 2026 · updated 2026-12-21 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
+**783 papers** since 1 July 2026 · updated 2026-12-22 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
 
 | | Topics and papers |
 |:--|:--|
-| **Theory** | Superposition `29` · Polysemanticity `30` · Computation in superposition `4` · Feature geometry `24` |
-| **Recovery methods** | Sparse autoencoders `249` · Dictionary learning `18` · Transcoders and circuits `51` · Parameter decomposition `4` · Absorption and splitting `8` |
-| **Interpretability** | Steering `243` · Mechanistic interpretability `293` |
+| **Theory** | Superposition `29` · Polysemanticity `30` · Computation in superposition `4` · Feature geometry `25` |
+| **Recovery methods** | Sparse autoencoders `252` · Dictionary learning `18` · Transcoders and circuits `51` · Parameter decomposition `5` · Absorption and splitting `8` |
+| **Interpretability** | Steering `247` · Mechanistic interpretability `295` |
 
 ### Latest papers
 
 | Date | Paper | Topics |
 |:--|:--|:--|
+| Dec&nbsp;21 | [CoSAE: Teaching Sparse Autoencoders a Trick for Semantic Consistency](https://arxiv.org/abs/2612.34516) | <sub>Sparse autoencoders</sub> |
+| Dec&nbsp;21 | [Language Models as Observers of Their Own Bias](https://arxiv.org/abs/2612.34280) | <sub>Steering</sub> |
+| Dec&nbsp;21 | [Shared Maps, Thin Veneers, and Pinpoint Switches: The Internal Geometry of Meaning, Alignment, and Surgical Control in Language Models](https://arxiv.org/abs/2612.33897) | <sub>Steering</sub> |
+| Dec&nbsp;21 | [Where Safety Lives in Joint Attention: Localizing and Suppressing Unsafe Content in Multimodal Diffusion Transformers](https://arxiv.org/abs/2612.34704) | <sub>Mechanistic interpretability</sub> |
+| Dec&nbsp;21 | [Beyond Visual Recognition: Image-Defined Traversal in Vision-Language Models](https://arxiv.org/abs/2612.33940) | <sub>Mechanistic interpretability</sub> |
+| Dec&nbsp;20 | [Affine Concept Fields: A Unified Framework for Activation Steering](https://arxiv.org/abs/2612.33654) | <sub>Feature geometry, Steering</sub> |
+| Dec&nbsp;20 | [FisherAcc: Minute-Scale Full-Parameter Empirical Fisher Eigenspaces for 550B LLMs](https://arxiv.org/abs/2612.33050) | <sub>Parameter decomposition</sub> |
+| Dec&nbsp;19 | [Fine-Grained Evaluation of AI Scribe Deployment Using Clinician Feedback and Edit Data](https://arxiv.org/abs/2612.32645) | <sub>Sparse autoencoders</sub> |
+| Dec&nbsp;19 | [Towards Scalable Discovery and Explanation of Sparse Neurons That Shape Model Behavior](https://arxiv.org/abs/2612.31979) | <sub>Sparse autoencoders</sub> |
+| Dec&nbsp;19 | [Beyond the Residual Stream: Concept Steering through Recurrent States](https://arxiv.org/abs/2612.32584) | <sub>Steering</sub> |
 | Dec&nbsp;18 | [A Neuron Is Not a Feature, and a Feature Has No Edge: Building Elements in One Block of FLUX.2](https://arxiv.org/abs/2612.31026) | <sub>Superposition, Polysemanticity, Sparse autoencoders</sub> |
 | Dec&nbsp;18 | [A Needle in a Haystack: Defending Federated Learning Backdoor Attacks via Orthogonal Subnetwork Pruning](https://arxiv.org/abs/2612.30664) | <sub>Transcoders and circuits</sub> |
 | Dec&nbsp;17 | [Executable annotations of SAE features](https://arxiv.org/abs/2612.29416) | <sub>Superposition, Sparse autoencoders</sub> |
@@ -284,18 +294,8 @@ applications). Each entry has one sentence on what the work shows.
 | Dec&nbsp;17 | [Difficulty-Aware Inference-Time Steering for Large Language Models](https://arxiv.org/abs/2612.27847) | <sub>Steering</sub> |
 | Dec&nbsp;16 | [SAEarth: Interpreting Earth Embeddings with Sparse Representations and LLM Agents](https://arxiv.org/abs/2612.27330) | <sub>Sparse autoencoders</sub> |
 | Dec&nbsp;16 | [Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282) | <sub>Steering</sub> |
-| Dec&nbsp;16 | [Object-side Representation Engineering: Social Representations and their Function in Large Language Models](https://arxiv.org/abs/2612.27167) | <sub>Steering</sub> |
-| Dec&nbsp;16 | [Generative Artificial Intelligence](https://arxiv.org/abs/2612.26960) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;16 | [Grounding One Object at a Time: History Heads Read Generated Boxes to Avoid Repeating Objects in Vision-Language Models](https://arxiv.org/abs/2612.25911) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;14 | [Matryoshka Transcoders and Hierarchy Misalignment: When SAE Absorption Protection Does Not Transfer](https://arxiv.org/abs/2612.21282) | <sub>Sparse autoencoders, Transcoders and circuits, Absorption and splitting, Mechanistic interpretability</sub> |
-| Dec&nbsp;14 | [Sparse-Probe Activation Steering for Capability-Preserving Sycophancy Mitigation in LLMs](https://arxiv.org/abs/2612.21710) | <sub>Superposition, Polysemanticity, Steering</sub> |
-| Dec&nbsp;14 | [LoCUS: Causally Localizing Concepts in the Weights of Vision Encoders](https://arxiv.org/abs/2612.22145) | <sub>Superposition</sub> |
-| Dec&nbsp;14 | [SAEVoting: Auditable Feature-Level Cross-Lingual Safety Alignment via Sparse Autoencoders](https://arxiv.org/abs/2612.21562) | <sub>Sparse autoencoders</sub> |
-| Dec&nbsp;14 | [Scalable Binary Attribution via Dual-Shell Optimization and Trajectory Readout](https://arxiv.org/abs/2612.21602) | <sub>Transcoders and circuits</sub> |
-| Dec&nbsp;14 | [Looped Transformers Share One Feature Space and Repair Removed Features](https://arxiv.org/abs/2612.21288) | <sub>Sparse autoencoders</sub> |
-| Dec&nbsp;14 | [Interpretability (Propositional and Mechanistic) Needs Behavior](https://arxiv.org/abs/2612.22864) | <sub>Mechanistic interpretability</sub> |
 
-<sub>The other 753 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
+<sub>The other 763 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
 <!-- DAILY:END -->
 
 ## How the daily feed works

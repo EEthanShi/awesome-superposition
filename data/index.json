@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-21T07:44:05+00:00",
+ "generated_at": "2026-12-22T07:51:21+00:00",
  "site": {
   "title": "Awesome Superposition",
   "tagline": "A curated reading list and a daily feed of new papers on feature superposition and mechanistic interpretability.",
   "repo": "EEthanShi/awesome-superposition",
   "site_url": "https://eethanshi.github.io/awesome-superposition/"
  },
- "total": 773,
+ "total": 783,
  "with_ai": 0,
- "latest_date": "2026-12-18",
+ "latest_date": "2026-12-21",
  "months": [
   {
    "month": "2026-12",
-   "count": 76,
+   "count": 86,
    "file": "papers/2026-12.json"
   },
   {
@@ -42,6 +42,9 @@
   }
  ],
  "days": {
+  "2026-12-21": 5,
+  "2026-12-20": 2,
+  "2026-12-19": 3,
   "2026-12-18": 2,
   "2026-12-17": 6,
   "2026-12-16": 5,
@@ -230,7 +233,7 @@
    "name": "Sparse autoencoders",
    "description": "Sparse autoencoders and their variants for recovering features.",
    "family": "recovery",
-   "count": 249
+   "count": 252
   },
   {
    "slug": "dictionary",
@@ -251,14 +254,14 @@
    "name": "Parameter decomposition",
    "description": "Decomposing trained weights into mechanisms.",
    "family": "recovery",
-   "count": 4
+   "count": 5
   },
   {
    "slug": "geometry",
    "name": "Feature geometry",
    "description": "The linear representation hypothesis, feature geometry, and feature manifolds.",
    "family": "theory",
-   "count": 24
+   "count": 25
   },
   {
    "slug": "sae-failures",
@@ -272,14 +275,14 @@
    "name": "Steering",
    "description": "Activation steering, steering vectors, and representation engineering.",
    "family": "broader",
-   "count": 243
+   "count": 247
   },
   {
    "slug": "mech-interp",
    "name": "Mechanistic interpretability",
    "description": "Reverse-engineering the computations of trained networks.",
    "family": "broader",
-   "count": 293
+   "count": 295
   }
  ]
 }

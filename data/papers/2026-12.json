@@ -1,5 +1,234 @@
 [
  {
+  "id": "2612.34516",
+  "title": "CoSAE: Teaching Sparse Autoencoders a Trick for Semantic Consistency",
+  "abstract": "Sparse autoencoders (SAEs) learn sparse decompositions of neural network activations through reconstruction and sparsity objectives, supporting concept discovery, model interpretation, and steering through feature interventions. A common limitation of SAEs is that they can learn different codes for semantically related regions. To account for this problem, we introduce Consistent SAE (CoSAE), which augments patch-level SAE training with a semantic contrastive objective. Using patch affinities from a frozen DINO teacher as a proxy for semantic relatedness, CoSAE encourages similar sparse codes for related patches and dissimilar sparse codes for unrelated patches within each image. Within a Matryoshka SAE, we apply this objective to selected nested prefixes, leaving the final group of concepts without direct semantic supervision to retain capacity for patch-specific variation. We extensively evaluate CoSAE across several datasets and tasks using complementary measures of concept quality, spatial localization, and representation consistency. CoSAE improves both Locality and Locality consistency over the baselines, and substantially increases representation consistency within and across images. The learned concepts enable more successful steering of downstream vision-language models while requiring interventions on fewer concepts than the baselines. More broadly, this work suggests that external semantic signals can be a practical lever for shaping what SAEs learn, beyond reconstruction and sparsity alone.",
+  "authors": [
+   "Eyad Alshami",
+   "Ada Görgün",
+   "Robin Hesse",
+   "Jonas Fischer",
+   "Wolfgang Stammer",
+   "Bernt Schiele"
+  ],
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "Project website: https://eyad-al-shami.github.io/CoSAE",
+  "topics": [
+   "sae"
+  ],
+  "score": 4.0
+ },
+ {
+  "id": "2612.34704",
+  "title": "Where Safety Lives in Joint Attention: Localizing and Suppressing Unsafe Content in Multimodal Diffusion Transformers",
+  "abstract": "Multimodal Diffusion Transformers (MM-DiTs) have become a strong foundation for text-to-image generation, yet they can still produce unsafe content. Existing safety methods are primarily designed for U-Net diffusion models, where explicit cross-attention offers a natural interface for locating and editing unsafe concepts. In contrast, MM-DiTs instead mix text and image tokens through joint attention, leaving it unclear where unsafe semantics are represented and which components should be edited. To address this gap, we study safety in MM-DiTs from a localize-then-align perspective: we first use activation patching to identify the joint-attention components that control unsafe generation, and then restrict safety fine-tuning to them. Our analysis reveals that control over unsafe generation is highly localized. Across joint-attention components, the key-value (content-transport) projections are the most effective intervention targets, and patching them in only a few critical transformer blocks steers generation toward safe content nearly as effectively as patching all blocks. We then use this localization to guide safety fine-tuning. The text-side key-value projections prove to be the most reliable alignment target across multiple MM-DiT backbones and harm categories, so we restrict fine-tuning to them within their critical blocks. On SD3-M, this localized alignment matches or surpasses global fine-tuning on three of five safety benchmarks while better preserving benign quality with only a fraction of the trainable parameters, and it remains competitive with prior safety methods. These results provide mechanistic insight into where unsafe generation is controlled in MM-DiTs, together with a targeted, parameter-efficient strategy for safety alignment.",
+  "authors": [
+   "Wenchao Zhang",
+   "Dongjie Zhang",
+   "Wangjia Yu",
+   "Yimeng Zhou",
+   "Jizhong Han",
+   "Wei Mi",
+   "Xiaodan Zhang",
+   "Yangfan Zhou",
+   "Longtao Huang"
+  ],
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "Accepted by AAAI 2027",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.34280",
+  "title": "Language Models as Observers of Their Own Bias",
+  "abstract": "Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies. We test whether models have privileged access to their stereotype bias before answering, or merely infer prompt risk like an outside observer. Across Qwen3.6-27B, Gemma-4-31B, and Mistral Small 3.2 (ten builds, seven quantized), 160 CEB stereotype-continuation prompts, and 400 judge-free BBQ items, we find no detectable first-person advantage. First, adding self-reports to label-free cross-family observers yields near-zero held-out gains on endorsement (upper bounds at or below +0.08 in eight of nine cells, versus +0.15 to +0.45 for an oracle) and at most +0.03 on refusal. Second, causal activation steering (+42.3 percentage points on Qwen) and 54-adapter LoRA planting across all three families shift behavior and linearly encode the planted axis in hidden states (83-85% accuracy), yet move SELF, OTHER, and Llama 3 together, whereas the same rule in context separates them sharply. Third, on BBQ, Qwen's SELF lead (+0.064) transfers equally to Mistral (+0.057) and more strongly to Gemma (+0.107). Bias self-reports thus reflect self-simulation and egocentric projection of a shared assistant persona rather than introspection, meaning safety audits must benchmark self-reports against outside observers and keep behavioral testing as the reference.",
+  "authors": [
+   "Emilio Ferrara"
+  ],
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "primary_category": "cs.CL",
+  "categories": [
+   "cs.CL",
+   "cs.AI",
+   "cs.CY"
+  ],
+  "comment": "Dataset and code available at https://huggingface.co/datasets/emilioferrara/bias-introspection",
+  "topics": [
+   "steering"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.33940",
+  "title": "Beyond Visual Recognition: Image-Defined Traversal in Vision-Language Models",
+  "abstract": "We investigate image-defined traversal through tasks that vary in how readily their visual instructions can be verbalized and how far their processing orders depart from conventional spatial traversal. Our behavioral tasks range from glyph-conditioned branching to visual-key retrieval, symbolic traversal, and non-raster processing of natural-image grids. In behavioral evaluations, Gemini 3.1 Pro exhibits traversal failures despite strong recognition of individual visual elements. Mechanistic experiments with the open-weight Qwen3.6-27B reveal that increasing visual density substantially impairs ordinal judgments despite preserved object localization. Activation patching further reveals that visual information encoded in prompt coordinates exerts greater influence during high-jump than raster traversal. Blocking direct visual access during generation reduces this difference. Our findings suggest that VLM failures arise not only from limitations in visual perception, but also from difficulties adapting how visual information is accessed and used.",
+  "authors": [
+   "Clara Petrova",
+   "Marin Soljačić"
+  ],
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.33897",
+  "title": "Shared Maps, Thin Veneers, and Pinpoint Switches: The Internal Geometry of Meaning, Alignment, and Surgical Control in Language Models",
+  "abstract": "Why do independently trained language models converge on shared internal maps of human concepts while refusing to share neurons, steering vectors, or key--value (KV) caches---and why can safety alignment be peeled away through barely one percent of coordinates while single parameters at boundaries act as sharp switches? We show that three geometric regimes coexist inside one transformer residual stream. In the bulk interior, capacity optimization packs unrelated concepts orthogonally, preserving pairwise angles up to $O(H)$ across laboratories while keeping coordinate axes private and diluting single-neuron edits across parallel channels. Within each checkpoint's private basis, safety and censorship act as a thin low-rank routing veneer rather than a structural rewrite. At decision boundaries---Mixture-of-Experts (MoE) routers, nonlinear gates, and multi-constraint entity intersections---weight columns align with hyperplane normals to form localized pinpoint switches.",
+  "authors": [
+   "Jioh Jung"
+  ],
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "primary_category": "cs.AI",
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "",
+  "topics": [
+   "steering"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.33654",
+  "title": "Affine Concept Fields: A Unified Framework for Activation Steering",
+  "abstract": "Activation steering has been considered a promising way to control language models at inference time, typically by adding a constant vector. However, constant translation can even have the opposite effect, pushing activations away from the target. Representation studies offer one explanation, showing that many concepts lie on nonlinear manifolds such as circles, helices, and cones. This spurs nonlinear steering methods, yet they typically assume a specific geometry or fit local curves, and lack a general model of concept change that would broaden their applicability. We propose a unified theoretical framework based on the composition and linear readability of concepts: concept change follows an affine vector field organized around a pole or polar axis. As a result, observed manifolds emerge as trajectories of its flow under different spectra and drifts. In this framework, the linear representation hypothesis is the limit where the pole recedes to infinity, and existing steering methods appear as restricted fields with quantifiable bias. Identifying the full field from paired activation states yields an affine steering method that guides each input along its own trajectory. Across 15 steering tasks on Llama 3.1 8B and Qwen2.5 7B, it leads baselines on nearly every task metric within the same MMLU budget and has the lowest paired counterfactual error.",
+  "authors": [
+   "Luqing Wang",
+   "Xinyue Xu",
+   "Lijie Hu"
+  ],
+  "published": "2026-12-20",
+  "updated": "2026-12-20",
+  "primary_category": "cs.CL",
+  "categories": [
+   "cs.CL"
+  ],
+  "comment": "40 pages, including references and appendices",
+  "topics": [
+   "geometry",
+   "steering"
+  ],
+  "score": 4.0
+ },
+ {
+  "id": "2612.33050",
+  "title": "FisherAcc: Minute-Scale Full-Parameter Empirical Fisher Eigenspaces for 550B LLMs",
+  "abstract": "Recent work shows that the leading eigenspace of the full-parameter empirical Fisher matrix captures the steepest cross-layer update directions in large language models, enabling mechanistic curvature diagnosis and reinforcement-learning-free (RL-free) static weight editing. On half-trillion-parameter (550B) sparse Mixture-of-Experts (MoE) models, however, conventional iterative eigensolvers that preserve cross-layer coupling must repeatedly sweep all parameters and maintain tens of terabytes of Krylov basis vectors, resulting in out-of-memory (OOM) failures or multi-day runtimes. Because the empirical Fisher matrix exhibits an extremely tall-and-thin low-rank dual structure and concentrates its dominant spectral energy in a small subset of shared parameters, we propose FisherAcc, an algorithm--system co-design framework. Algorithmically, FisherAcc uses single-pass dual lifting to compress repeated full-parameter weight-gradient backpropagation down to a single pass, and introduces MoE split-rank lifting to cut routed-expert outer-product compute and temporary shard volume by 40%. At the system level, built around this sole multi-direction streaming backward pass, FisherAcc coordinates static reuse with four-tier storage, on-chip fused kernels, a five-track asynchronous pipeline with on-demand persistence, and swapless multi-NUMA host page-table governance. On Ascend 910B clusters, FisherAcc completes full-parameter decomposition across five architectures from 0.6B to 550B in 1.48--18.1 minutes. On 0.6B--35B models it delivers 36.6x--145x speedups over naive exact baselines; previously OOM 284B and 550B models finish in 7.85 and 18.1 minutes on 32 NPUs (full-parameter FP64 minimum principal-angle cosine 0.9994 against the synchronous reference), bringing half-trillion-scale second-order geometry into same-day multi-round iteration.",
+  "authors": [
+   "Qihong Lin",
+   "Jiang Liu",
+   "Zhi Zhou",
+   "Huabing Yan"
+  ],
+  "published": "2026-12-20",
+  "updated": "2026-12-20",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "26 pages, 8 figures, 9 tables (18 pages main text + 8 pages appendix). Preprint",
+  "topics": [
+   "parameter-decomposition"
+  ],
+  "score": 3.0
+ },
+ {
+  "id": "2612.32645",
+  "title": "Fine-Grained Evaluation of AI Scribe Deployment Using Clinician Feedback and Edit Data",
+  "abstract": "AI scribes are widely deployed in health systems, but how their drafted notes differ from what clinicians intended, which we call discrepancies, remains understudied. Clinician feedback provided at the point of care is a direct but sparse and voluntary source of information for evaluation, while the edits clinicians make to AI-drafted notes are available at scale. We analyzed clinician feedback (483 texts) and edits (50,425 encounters, 37,592 edited) to AI-drafted notes at the University of California, San Francisco, from June 2024 to October 2025. For each source separately, we identified text features with a sparse autoencoder trained on text embeddings, followed by LLM interpretation of learned features; this embedding-based feature discovery scales to all encounters. We annotated text features by content area, compared feedback with edits, and examined variation in edits within specialties. Several types of discrepancy appeared in both sources, though not always at similar rates: edits concerned exams, tests, and results far more often than feedback did (49.3% vs 10.0% of encounters), whereas history and symptoms appeared at similar rates (47.1% vs 48.0%). Some discrepancies appeared mainly in one source; laterality corrections appeared in 5.9% of edit explanations but formed no feedback text feature. Within specialties, edit text features identified clinicians beyond specialty and time in 26 of 48 specialty groups. Clinician feedback and edit data are complementary sources for evaluating deployed AI scribes, each with distinct limitations, and edit-derived rates reflect individual clinicians as well as the AI scribe.",
+  "authors": [
+   "Anwen Huang",
+   "Jessica Dai",
+   "Augusto Garcia-Agundez",
+   "Catherine Nasrallah",
+   "Sarah J. Pollet",
+   "Sara G. Murray",
+   "Jinoos Yazdany",
+   "Irene Y. Chen"
+  ],
+  "published": "2026-12-19",
+  "updated": "2026-12-19",
+  "primary_category": "cs.CY",
+  "categories": [
+   "cs.CY",
+   "cs.CL",
+   "cs.LG"
+  ],
+  "comment": "42 pages, 4 figures, 1 table; includes supplementary appendix",
+  "topics": [
+   "sae"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2612.31979",
+  "title": "Towards Scalable Discovery and Explanation of Sparse Neurons That Shape Model Behavior",
+  "abstract": "Fine-tuning is widely used to adapt large language models to specific domains and downstream tasks. Yet even fine-tuning on seemingly benign data can induce unexpected behaviors in settings unrelated to the training task. Existing mechanistic approaches typically characterize these behavioral shifts using coarse layer-wise residual vectors or rely on costly sparse autoencoders trained separately for each checkpoint. An open question is whether these unintended side effects can be localized, controlled, and explained directly in the model's native neuron basis. We introduce DACE (Differential Attribution, Control, and Explanation) to address this question. By combining fine-tuning-induced activation shifts with estimates of how those shifts affect the target behavior, DACE identifies a small set of neurons that consistently contribute to the behavior across prompts. We evaluate DACE on 12 behaviors from DSSE-1.1 and EMERGE across four models with up to 70B parameters. In most model-behavior pairs, the target behavior can be induced in the base model and suppressed in the fine-tuned model by editing at most 0.03% of the model's MLP neurons. Reversing the activation shifts preserves most fine-tuning gains. This suppressive effect can also generalize to behaviors not used to select the neurons. Further analysis reveals three overlapping neuronal roles---discourse stance, general persona, and topic-specific vocabulary---and distinguishes neurons that influence the meaning of a response from those that shape its wording.",
+  "authors": [
+   "Yuejia Li",
+   "Chenhao Yang",
+   "Xiyuan Yang"
+  ],
+  "published": "2026-12-19",
+  "updated": "2026-12-19",
+  "primary_category": "cs.AI",
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "",
+  "topics": [
+   "sae"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2612.32584",
+  "title": "Beyond the Residual Stream: Concept Steering through Recurrent States",
+  "abstract": "Activation steering typically adds a vector to the residual stream. Hybrid language models carry a matrix-valued recurrent state, which persists across tokens and is read out by the current query. We study this state as a steering site, an approach we call Hybrid Steering (HyS), and compare it with Contrastive Activation Addition (CAA) in the residual stream. Steering matrices, obtained as mean state differences between contrasting texts, are low-rank. A single additive write fades as the model reads further context, so we introduce a clamp: a delta-rule write that holds the state's projection on the leading key directions fixed at every token. HyS combines up to five concepts without subset-specific retuning and better preserves their individual effects than CAA. It is more selective than CAA as well: when the answer language is changed, it rewrites the prose but leaves generated code intact. Recurrent states are therefore a natural site for controlling hybrid models, with more adaptive and composable behaviour than residual steering.",
+  "authors": [
+   "Stepan Epifantsev",
+   "Viacheslav Chaunin",
+   "Vladimir Luzin",
+   "Petr Tsyganov",
+   "Elena Tutubalina",
+   "Oleg Rogov",
+   "Kirill Afendulev"
+  ],
+  "published": "2026-12-19",
+  "updated": "2026-12-19",
+  "primary_category": "cs.CL",
+  "categories": [
+   "cs.CL"
+  ],
+  "comment": "",
+  "topics": [
+   "steering"
+  ],
+  "score": 1.0
+ },
+ {
   "id": "2612.31026",
   "title": "A Neuron Is Not a Feature, and a Feature Has No Edge: Building Elements in One Block of FLUX.2",
   "abstract": "Whether the hidden neurons of a large network can be read one by one is disputed: one account, superposition, holds that features are directions shared among polysemantic neurons, another that most neurons have one job. We put both to the native MLP neurons of an image generator, FLUX.2 [dev], in one early block, with a building element that can be marked in the image from outside the model: the chimney. Read from its strongest images, a neuron looks like a chimney neuron; counted from 503 marked chimneys, no neuron exceeds its threshold at half of them. What the block holds at a chimney is a shift of its activation with a shape and no edge: half of it lies on 65 of 18,432 neurons (223 for a random direction with the neurons' spreads), the rest thins out over the whole block, and the number of chimney neurons is whatever the bar makes it. About half of the shift (51%) is written by neurons that fall. One direction, a hundred neurons fitted together and one feature of a sparse dictionary read the chimney equally well, twice as well as the best neuron. The reading is not needed: with the neurons or the direction held at the image's mean through all of denoising, blind readers mark 128 and 121 of 132 chimneys again, against 118 to 127 under controls of equal size. In this block a building element is neither a neuron nor a set of neurons: it is a graded profile that every method reads and none exhausts. This is superposition in the sense of features that are not neurons; whether the block holds more features than neurons is not shown. For the reading of neurons it follows that an element is better counted at marks made outside the model, against a range of bars and a random basis, than at a neuron's strongest images. For design with such models it follows that a building element exists as a part in the drawing, not as a unit of the block that a tool could switch.",

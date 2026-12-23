@@ -1,5 +1,243 @@
 [
  {
+  "id": "2612.36745",
+  "title": "Measuring and Improving Sparse Autoencoder Monosemanticity",
+  "abstract": "Sparse autoencoders (SAEs) have recently attracted substantial attention in the field of mechanistic interpretability as a promising tool for interpreting the internal representations of large language models (LLMs), due to their ability to decompose dense LLM activations into more monosemantic and interpretable features. However, the training objectives of most existing SAEs primarily focus on reconstruction fidelity and sparsity, without explicitly encouraging semantic disentanglement. As a result, many SAE features are not monosemantic in a strict sense: a single feature often responds to multiple unrelated patterns, which limits both interpretability of SAE features and the effectiveness of feature-level model interventions. In this paper, we investigate the monosemanticity of features learned by SAEs. Specifically, we first introduce a simple monosemanticity metric that measures the monosemanticity of a feature by computing the similarity among context-aware embeddings of all tokens that strongly activate a given feature. We then propose the Contrastive Latents Sparse Autoencoder (CLSAE), which imposes contrastive learning constraints on SAE latent representations and jointly optimizes reconstruction and contrastive objectives. This training paradigm encourages polysemous latent units to decompose into a larger set of semantically purer latent units, thereby improving the monosemanticity of the learned features. Extensive experiments conducted on Llama-3.2-1B-Instruct demonstrate that CLSAE extracts more interpretable features and achieves higher monosemanticity scores. Moreover, CLSAE enables more effective control of model behavior in downstream model steering tasks. The code is available at https://anonymous.4open.science/r/CLSAE-C621",
+  "authors": [
+   "Yunhang Yao",
+   "Shijie Ren",
+   "Haoyang Zhou",
+   "Xiting Wang",
+   "Zongwei Wang",
+   "Jialing Tao",
+   "Jiaqi Weng"
+  ],
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "comment": "",
+  "topics": [
+   "polysemanticity",
+   "sae",
+   "mech-interp"
+  ],
+  "score": 11.0
+ },
+ {
+  "id": "2612.36379",
+  "title": "The Multilingual Alignment Paradox: Preference Conflict Hurts Alignment but Prevents Language Collapse",
+  "abstract": "Preserving language-specific preferences is challenging under language-imbalanced training, especially when preferences conflict across languages. We study this interaction using a controlled preference dataset derived from global opinion data, varying language imbalance and cross-language preference conflict. Across four multilingual LLMs, we compare supervised fine-tuning (SFT) and direct preference optimization (DPO). As imbalance increases, SFT largely preserves the input language but loses preference accuracy, whereas DPO increasingly produces English responses to minority-language inputs, especially under shared preferences. This reveals a multilingual alignment paradox: preference conflict reduces preference accuracy but can protect language fidelity. At an English-to-each-minority ratio of 100:1, conflict reduces English fallback across all four models and raises mean joint language-and-preference accuracy after DPO from 43.2\\% to 62.1\\%. Objective analysis shows that, unlike SFT, within-language DPO comparisons leave output-language probabilities unconstrained, allowing implicit rewards to shift toward English under shared preferences. Under conflict, opposing minority updates sustain stronger residual preference signals that weaken the English preference margin and strengthen the target-language reward advantage for the locally preferred answer. Sparse autoencoder analysis further identifies stronger target-language and weaker English-associated activity under conflict. Intervening on these features reduces English fallback with limited impact on preference accuracy. Our findings suggest that language-selection features are retained with language-specific preferences even under severe imbalance in the alignment process.",
+  "authors": [
+   "Binwei Yao",
+   "Zhengguang Zhou",
+   "Rheeya Uppaal",
+   "Junjie Hu"
+  ],
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "primary_category": "cs.CL",
+  "categories": [
+   "cs.CL"
+  ],
+  "comment": "",
+  "topics": [
+   "sae"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2612.36348",
+  "title": "SPARK: From foundation-model representations to controllable feedback for creative ideation",
+  "abstract": "Language models can evaluate open-ended human ideas, but interpreting the internal features behind those evaluations and turning them into controllable feedback remains an open challenge. We introduce SPARK (Sparse-autoencoder Probing for Actionable Representation Keys), a framework that converts a frozen foundation-model readout into a cue selector adapted to a user's prior ideas without fine-tuning. SPARK scores ongoing ideas from dense representations and projects readout weights onto frozen sparse autoencoder (SAE) features. A reference coactivation graph then links active history features to inactive targets to retrieve concrete example cues. In the Alternative Uses Task (AUT), SPARK predicts human originality, separates cues targeting higher versus lower originality (positive versus negative cues), and delivers requested target features. These effects replicate across two model families and extend to word association tasks and short-story writing. Across three human experiments, real-time scoring raised originality, and directional SPARK cues improved the experience of exploration. Varying connection strength to prior ideas controlled which features appeared in cues, and participants immediately shifted their next ideas toward the shown cues. Together, these findings show how a frozen foundation-model evaluator can serve as a controllable feedback selector across evaluative criteria and open-ended tasks.",
+  "authors": [
+   "Jung Han Shin",
+   "Sang Ah Lee",
+   "Soyeon Jun"
+  ],
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "primary_category": "cs.CL",
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ],
+  "comment": "22 pages, 9 figures",
+  "topics": [
+   "sae"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2612.36331",
+  "title": "RidgeSteer: Ridge-Regularized Activation Steering for Large Language Models",
+  "abstract": "Activation steering modifies LLM behavior at inference time by adding direction vectors to intermediate representations. However, unconstrained methods require manual strength search to balance behavioral gain against unintended distortion, whereas hard null-space projections require many domain-specific benign examples yet concentrate worst-case distortion on directions outside the resulting reference subspace. We propose RidgeSteer, a ridge regularized activation steering method that casts this tradeoff as a regularized objective whose unique global maximizer is a closed-form steering matrix. We further prove that, under rank-k truncation, AlphaSteer's estimator is exactly a degenerate RidgeSteer limit whose hard constraint concentrates worst-case distortion on directions absent from the benign reference subspace. Across 7 jailbreak benchmarks on 3 models, with every metric measured at one validation selected operating point, RidgeSteer is the only evaluated steering method whose mean defense rate exceeds 94% on every model, while its full over-refusal stays at or below the base model's and its GSM8K and MATH-500 accuracy within 1.8 points of it.",
+  "authors": [
+   "Mingxu Zhang",
+   "Ying Sun",
+   "Dazhong Shen",
+   "Yuhan Li",
+   "Lujundong Li",
+   "Shan Huang",
+   "Hui Xiong"
+  ],
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "primary_category": "cs.AI",
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "",
+  "topics": [
+   "steering"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2612.36839",
+  "title": "When Geographic Priors Become Bias: Causal Steering in Remote-Sensing VLMs",
+  "abstract": "Geographic context can be a useful prior in remote sensing, but it becomes problematic when it overrides fixed visual evidence. We study this transition from geographic prior to geographic bias in remote-sensing vision-language models (VLMs) using pixel-identical geographic counterfactuals, where only the stated location is changed while the visual input remains unchanged. This isolates geographic influence from genuine differences in landscape, infrastructure, or physical damage. Across socioeconomic assessment and disaster-damage estimation, we find that geographic cues can substantially shift predictions even when the underlying imagery is identical, with external RWI and damage annotations revealing when such shifts are unsupported. We then use activation patching to identify transformer representations that causally mediate these effects and construct bias-weighted steering directions for inference-time intervention. Steering consistently reduces geographic counterfactual gaps on unseen images while preserving task-relevant utility. To the best of our knowledge, this is the first framework to jointly audit, causally localize, and selectively steer geographic bias in remote-sensing VLMs under controlled pixel-identical counterfactuals. Our results show that geographic priors can become causal shortcuts, but that these effects can be systematically identified and mitigated without retraining.",
+  "authors": [
+   "Roie Kazoom",
+   "George Leifman",
+   "Genady Beryozkin"
+  ],
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "primary_category": "cs.AI",
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.36559",
+  "title": "Who Modulates Verbatim Memorization? Identifying One Single Neuron to Reduce It yet Preserve LLM Capability",
+  "abstract": "Large language models (LLMs) have demonstrated remarkable progress in various domains, but their increasing capabilities have also introduced various safety concerns. One such concern is verbatim memorization, which can lead to serious risks of privacy and copyright problems. Although previous studies have investigated the mechanisms underlying verbatim memorization and proposed corresponding mitigation strategies, methodological limitations have led prior studies to focus primarily on attention-related components, which in turn has motivated mitigation strategies that can induce excessive repetitive text generation. In this work, we revisit verbatim memorization from the perspective of FFN neurons using a mechanistic interpretability approach. We propose \"V-NERVE\", a novel framework that systematically identifies a single neuron called V-Neuron. Intervening on this single neuron is sufficient to substantially reduce the degree of verbatim memorization in model outputs across semantically distinct datasets, while also controlling repetitive text generation and preserving LLM capability. While reducing verbatim memorization by over 70% across five models, our method increases LAMBADA perplexity by only 9.6% on average, 4 times lower than 37.9% given by existing SOTA attention-based intervention, and generates 2-5 times fewer repetitive tokens across datasets.",
+  "authors": [
+   "Zeyu Zhang",
+   "Yutong Ke",
+   "Yansu Wang",
+   "Weiwei Liu",
+   "Kaizhu Huang"
+  ],
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "primary_category": "cs.CL",
+  "categories": [
+   "cs.CL"
+  ],
+  "comment": "38 pages, 27 figures. Corresponding author: Kaizhu Huang",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.36266",
+  "title": "Three Domains, One Direction: Reasoning-Calibration Steering Transfers Across Domains",
+  "abstract": "Activation steering modifies model behavior at inference time using directions extracted from internal representations. For reasoning calibration, vectors extracted from one domain can transfer to others, but the geometric basis of this transfer, its dependence on the model, and the benefits of pooling extraction data across domains remain insufficiently characterized. We study these questions using Steerable Reasoning Calibration (SEAL). We compare vectors extracted independently from mathematics, code, and logic with a vector extracted from pooled activations and a combined vector formed by averaging normalized domain directions. We evaluate all five vectors on MATH-500, APPS, and LogiQA2 using DeepSeek-R1-Distill-Qwen-1.5B and 7B. A single pooled vector supports calibration across all three domains. Relative to the unsteered baseline, pooled steering improves MATH-500 accuracy by 14.2 and 4.8 percentage points while reducing mean generated tokens by 34.2% and 20.0% on the two models, respectively. On the 1.5B model, we detect no accuracy difference between the pooled vector and the domain-specific vectors on any benchmark. Geometric analysis supports a shared component across domains: on the 1.5B model, the leading singular component accounts for 87.0% of the domain vectors' squared singular-value mass, and the pooled and combined vectors have a cosine similarity of 0.981. Similar alignment recurs at 7B. We treat the vectors as data, and the geometry of the set is consistent with how the vectors behave. A norm-matched random direction does not reproduce the effect. These findings support pooled extraction as an effective alternative to separate domain-specific calibration vectors across the evaluated reasoning domains in the two Qwen distillations. Code, vectors, and per-problem outcomes are available at https://github.com/esther119/cross-domain-reasoning-steering-neurips.",
+  "authors": [
+   "Yung-Hsuan Yang",
+   "Wenyu Wang",
+   "Justin Tandon",
+   "Akhilesh Bitla",
+   "Kevin Zhu",
+   "Madhur Panwar",
+   "Anusha Mujumdar"
+  ],
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "primary_category": "cs.CL",
+  "categories": [
+   "cs.CL",
+   "cs.LG"
+  ],
+  "comment": "Accepted at the NeurIPS 2026 Workshop on Neural Network Artifacts as a New Data Modality (NeuralArtifacts). Also presented at the AI4GOOD, NewInML, and PTA workshops at NeurIPS 2026",
+  "topics": [
+   "steering"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.35258",
+  "title": "Reconstruct What Matters: Representation Cleaning for Sparse Autoencoders",
+  "abstract": "Mechanistic interpretability aims to uncover how deep neural networks (DNNs) represent and process information, for example, by mapping neural representations to semantically meaningful concepts. In this context, sparse autoencoders (SAEs) have emerged as popular tools for learning more monosemantic features by reconstructing neural activations as sparse combinations of features. While the resulting features can be more interpretable, the reconstruction objective does not consider how the downstream model uses the activations to produce its output. The SAE can therefore learn interpretable features that have little relevance for the model's output, limiting their utility for several mechanistic interpretability applications such as identifying concepts that drive decisions or steering model behavior. In this work, we address this mismatch at two levels: (i) the representational level and (ii) the semantic level of the SAE dictionary. Specifically, we first propose CLEAR, a representation cleaning approach that removes components with little influence on downstream computation from the reconstruction target. This allows the SAE to devote its limited capacity to components with greater downstream influence, improving the sparsity-output-reconstruction trade-off. Second, we propose CUT, a semantic reweighting approach that uses each sample's retained magnitude after CLEAR cleaning as a relevance signal, indicating the task relevance of that sample. By emphasizing the reconstruction of samples with greater retained magnitude, we encourage the SAE to learn more task-relevant concepts. Our experiments demonstrate that the combined CLEARCUT improves existing SAEs in both downstream fidelity and the task relevance of the learned concepts.",
+  "authors": [
+   "Robin Hesse",
+   "Amin Parchami-Araghi",
+   "Umut Kaan Kavaklı",
+   "Bernt Schiele"
+  ],
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG",
+   "cs.CV"
+  ],
+  "comment": "Preprint",
+  "topics": [
+   "polysemanticity",
+   "sae",
+   "mech-interp"
+  ],
+  "score": 8.0
+ },
+ {
+  "id": "2612.35140",
+  "title": "Are Feature Discovery Algorithms Geometrically Biased?",
+  "abstract": "When feature discovery algorithms in mechanistic interpretability decompose neural activations, does the recovered geometry reflect the structure learned by the network or the geometric preferences of the algorithm? We study this question in synthetic configurations with known features, explore known feature discovery failures, and connect our findings to the condition number of join decompositions by Breiding-Vannieuwenhoven. Our experiments are guided by the geometry of that condition number. Even when the decomposition with respect to the ground-truth features is unique, poorly conditioned feature arrangements can lead to feature splitting and merging, often resulting in smaller reported condition numbers. For a simplified linear encoder, we show that under certain assumptions, the reconstruction loss contains a condition-dependent term. This provides a possible mechanism for favoring well-conditioned arrangements. Our results show that a well-conditioned recovered feature arrangement does not necessarily imply a well-conditioned underlying one. This calls into question whether learned dictionaries can be used as evidence for the geometry of neural representations. We further show that when features are considered as nonlinear manifolds, decompositions on these feature manifolds can be substantially better conditioned than those in their linear spans.",
+  "authors": [
+   "Se Eun Choi",
+   "Paul Breiding"
+  ],
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "math.NA"
+  ],
+  "comment": "",
+  "topics": [
+   "geometry",
+   "sae-failures",
+   "mech-interp"
+  ],
+  "score": 6.0
+ },
+ {
+  "id": "2612.34948",
+  "title": "Mechanistic interpretability of a Gray--Scott emulator with sparse autoencoders",
+  "abstract": "Neural networks can reproduce complex physical dynamics, but how they represent these dynamics internally is usually unknown. Sparse autoencoders (SAEs) address this by rewriting the activations of a network as a sum of a few features, each of which can be interpreted and tested on its own. We apply this approach to a convolutional emulator of the Gray--Scott reaction--diffusion model, which predicts the state of the system 100 simulation steps ahead. An SAE trained on the last layer of the emulator, without access to the equations or to any physical quantity, yields features that follow the local concentrations, their spatial derivatives and the shape of the spots, and some of them mark spots that are about to split. We decompose each prediction exactly into the contributions of these features, and we test them by changing them while the emulator runs. Amplifying or reversing one feature moves the spots to the right or to the left, as its location on the spots predicts. Removing the clearest marker of splitting has almost no effect, while removing a group of seven features prevents a third of the splits. In a second emulator trained on two regimes, a feature that separates elongated from compact spots in one regime does not do so in the other, but switching it on there still creates elongated spots, faster than a comparable change of the field itself. Our results show that the features of an SAE can be linked to physical quantities and tested directly inside the emulator. They also show that a feature can accompany an event without causing it, and that the meaning of a feature can depend on the regime in which it was found.",
+  "authors": [
+   "Simone Ciarella",
+   "Federica Riti"
+  ],
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "primary_category": "physics.comp-ph",
+  "categories": [
+   "physics.comp-ph",
+   "cs.AI"
+  ],
+  "comment": "",
+  "topics": [
+   "sae",
+   "mech-interp"
+  ],
+  "score": 6.0
+ },
+ {
   "id": "2612.34516",
   "title": "CoSAE: Teaching Sparse Autoencoders a Trick for Semantic Consistency",
   "abstract": "Sparse autoencoders (SAEs) learn sparse decompositions of neural network activations through reconstruction and sparsity objectives, supporting concept discovery, model interpretation, and steering through feature interventions. A common limitation of SAEs is that they can learn different codes for semantically related regions. To account for this problem, we introduce Consistent SAE (CoSAE), which augments patch-level SAE training with a semantic contrastive objective. Using patch affinities from a frozen DINO teacher as a proxy for semantic relatedness, CoSAE encourages similar sparse codes for related patches and dissimilar sparse codes for unrelated patches within each image. Within a Matryoshka SAE, we apply this objective to selected nested prefixes, leaving the final group of concepts without direct semantic supervision to retain capacity for patch-specific variation. We extensively evaluate CoSAE across several datasets and tasks using complementary measures of concept quality, spatial localization, and representation consistency. CoSAE improves both Locality and Locality consistency over the baselines, and substantially increases representation consistency within and across images. The learned concepts enable more successful steering of downstream vision-language models while requiring interventions on fewer concepts than the baselines. More broadly, this work suggests that external semantic signals can be a practical lever for shaping what SAEs learn, beyond reconstruction and sparsity alone.",
@@ -22,6 +260,72 @@
    "sae"
   ],
   "score": 4.0
+ },
+ {
+  "id": "2612.35760",
+  "title": "Evolutionary Search for Epistatic Circuits in LLMs",
+  "abstract": "We show that simple evolutionary search is an effective tool for discovering sparse, faithful circuits in language models. Attribution-based circuit discovery scores each edge while the model is largely intact, then assembles a circuit from the highest-scoring edges. However, an edge's importance can change substantially once other edges are removed. Such interactions call for evaluating each circuit as a whole, yet the space of candidate subgraphs is too vast to search exhaustively. We find that exhaustive search is unnecessary: the circuit fitness landscape is structured enough for local search to succeed. Our method, attribution-guided evolutionary search (AES), refines attribution-derived circuits under a fixed edge budget through simple edge swaps, or mutations. Across all nine model-task pairs we test from the Mechanistic Interpretability Benchmark (MIB), AES achieves the lowest circuit-model distance (CMD) of the compared methods, tied with EAP-IG in three, while remaining robust to unseen prompt templates and name orderings. On indirect object identification (IOI) in Qwen-2.5, AES raises held-out faithfulness from 0.33 to 0.83 while retaining only 0.1% of the model's edges, and independent runs uncover distinct, comparably faithful circuits. Using this circuit as a case study, we find two things. First, mutations are epistatic: a swap that improves a circuit late in search can worsen it at the start, so scoring edges in isolation can mislead. Second, independent attribution-derived circuits lie on a slope leading to a common basin of high faithfulness, where diverse solutions are linked by near-neutral paths. These results provide an evolutionary framework for understanding how faithful circuits are organized within a model.",
+  "authors": [
+   "Aviral Chawla",
+   "Giorgio Boccarella",
+   "Juniper Lovato"
+  ],
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG",
+   "cs.CL",
+   "cs.NE"
+  ],
+  "comment": "25 pages, 7 figures, 7 tables",
+  "topics": [
+   "circuits",
+   "mech-interp"
+  ],
+  "score": 3.0
+ },
+ {
+  "id": "2612.35319",
+  "title": "Revisiting and Expanding Circuit Overlap Metrics via a Compositional Penguins Task",
+  "abstract": "Understanding whether large language models (LLMs) reuse circuit components/mechanisms across tasks is a central question in mechanistic interpretability. However, circuit overlap does not always predict the ability for one task to perform another, known as cross-task faithfulness (CTF), and comparisons across disparate tasks obscure whether this discrepancy reflects differences between task families, between tasks within a family, or variants of the same task. We introduce a novel penguin tracking benchmark spanning two task families, four tasks, and 144 minimum-difference variants to study circuit reuse under controlled task variation. We extend overlap metrics to include importance-weighted and unweighted intersection-over-union (IoU), recall, and Graph Edit Distance (GED). Directed and weighted metrics correlate more with CTF when comparing task variants, while IoU and GED are indistinguishable. Localized comparisons reveal components responsible for cross-task performance that whole-circuit overlap and CTF hide. Task-level differences, such as output format and entity tracking direction, alter early and late-layer overlap, with cross-circuit stitching identifying which layer-specific components causally impact cross-task performance. Together, these findings highlight the value of controlled task variation and localized, importance-aware circuit comparisons for understanding cross-task mechanism reuse.",
+  "authors": [
+   "Daniel Palamarchuk",
+   "Zhongzheng Xu",
+   "Sarah Wiegreffe"
+  ],
+  "published": "2026-12-21",
+  "updated": "2026-12-22",
+  "primary_category": "cs.CL",
+  "categories": [
+   "cs.CL",
+   "cs.LG"
+  ],
+  "comment": "24 pages, 11 figures, 12 tables. v2: Fixed Figures 1 and 2 rendering on some mobile PDF viewers. No changes to content",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.35187",
+  "title": "Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding",
+  "abstract": "Hybrid reasoning models, which may either answer directly or reason first, have become widely adopted, allowing a single model to trade inference cost for accuracy on demand. For such models, reasoning often significantly improves accuracy, yet may cost thousands of additional generated tokens per query. Recently, weight-space programming (WSP) has been shown to correct reasoning failures of hybrid models by directly editing their weights, without any training. However, whether WSP may transfer the accuracy of reasoning to a model's non-thinking mode remains unexplored. To fill this gap, we evaluate 42 WSP configurations, spanning steering vectors and weight edits, and show that none closes the gap between the two modes; for Qwen3-1.7B on GSM8K, the best raises non-thinking accuracy by just 2 points, compared to 8 points for reasoning. Thus, rather than replace reasoning, we introduce Steerable Activation Nudge Decoding (SAND), a training-free algorithm which decodes two non-thinking drafts, one steered by a thinking nudge, and invokes reasoning only when the drafts disagree. Across three hybrid reasoning models and two benchmarks (GSM8K and MATH-500), we show that SAND closes 87-104% of the accuracy gap between the two modes, while generating up to 41% fewer tokens than reasoning. As these token savings shrink for models with larger thinking gaps, we further introduce QuickSAND, a hardware-aware implementation of SAND for Apple silicon, which runs 1.4 to 2.9 times faster than reasoning across all three models and both benchmarks. Code is available at https://github.com/johnhalloran321/sand-steer.",
+  "authors": [
+   "John T. Halloran"
+  ],
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "primary_category": "cs.AI",
+  "categories": [
+   "cs.AI",
+   "cs.LG"
+  ],
+  "comment": "24 pages, 11 tables, and 2 figures",
+  "topics": [
+   "steering"
+  ],
+  "score": 1.0
  },
  {
   "id": "2612.34704",

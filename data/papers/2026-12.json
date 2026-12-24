@@ -1,5 +1,53 @@
 [
  {
+  "id": "2612.39630",
+  "title": "Finding the Zeitgeist in Time Series Foundation Models",
+  "abstract": "Time series foundation models (TSFMs) achieve strong zero-shot and transfer performance across diverse tasks, yet their internal representations remain poorly understood. Although sparse autoencoders (SAEs) have emerged as a powerful tool for mechanistic interpretability in language and vision models, this has not yet been established with TSFMs. We conduct the first large-scale exploration of their internal representations using SAEs, uncovering sparse features that align with interpretable temporal patterns. Moving beyond only probing for hypothesized concepts, SAEs cast opaque model internals into disentangled, often monosemantic features. To structure their large latent space, we establish Zeitgeist, an unsupervised method for fully automated characterization of individual latent features. Zeitgeist enables creating a characterizing atlas of activating geometries, captions, frequency, locality, and positional affinity, describing the inner workings of TSFMs. We demonstrate Zeitgeist's generality across 9 TSFMs, spanning 3 architectural families, and provide new insights into their systematic differences in representation structure. Moreover, we show that Zeitgeist's internal representations are not only a tool for interpretability but can also be leveraged for targeted interventions on a TSFM's activations, providing a strong foundation for steering downstream applications.",
+  "authors": [
+   "Felix Divo",
+   "Paul Rabich",
+   "Maurice Kraus",
+   "Ruben Härle",
+   "Simon Kohaut",
+   "Patrick Ahrend",
+   "Devendra S. Dhami",
+   "Kristian Kersting"
+  ],
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "primary_category": "cs.LG",
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "Accepted at ICLR 2027",
+  "topics": [
+   "polysemanticity",
+   "sae",
+   "mech-interp"
+  ],
+  "score": 6.0
+ },
+ {
+  "id": "2612.38452",
+  "title": "What the logit lens shows about continuous thoughts, and what it misses",
+  "abstract": "Latent reasoning models reason in continuous hidden states instead of text. Their reasoning cannot be read, so overseeing it depends on tools that decode those states, most often the logit lens. On arithmetic problems the lens reads many of these thoughts as the intermediate results of a worked solution. We test whether such a readout shows what the model uses. We copy the thought in which the lens reads an intermediate result from one problem into another, and check whether the answer computes with the copied number. In checkpoints from GPT-2 to Llama 3.1 8B, the lens finds the thought that carries the number, also on new unseen problems. Where the lens and the annotated solution name different numbers, a transplant passes on the lens-read number more often than the annotated one. The lens does not show how that value is held: in CODI GPT-2 checkpoints, removing the directions the lens reads costs the answer little, and exchanging them alone makes the lens read the other problem's number far more often than it brings the answer to that number. In one checkpoint, a thought whose top lens token is a separator carries the next operation. For oversight, a lens readout confirmed by such a transplant can locate the value a model computes with, but a separator as the top token does not mean an empty thought, and an edit along the lens's directions can change what the lens reads without moving the answer to match.",
+  "authors": [
+   "Mohamed Amine Merzouk",
+   "Adam Oberman"
+  ],
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "primary_category": "cs.AI",
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "",
+  "topics": [
+   "mech-interp"
+  ],
+  "score": 2.0
+ },
+ {
   "id": "2612.36745",
   "title": "Measuring and Improving Sparse Autoencoder Monosemanticity",
   "abstract": "Sparse autoencoders (SAEs) have recently attracted substantial attention in the field of mechanistic interpretability as a promising tool for interpreting the internal representations of large language models (LLMs), due to their ability to decompose dense LLM activations into more monosemantic and interpretable features. However, the training objectives of most existing SAEs primarily focus on reconstruction fidelity and sparsity, without explicitly encouraging semantic disentanglement. As a result, many SAE features are not monosemantic in a strict sense: a single feature often responds to multiple unrelated patterns, which limits both interpretability of SAE features and the effectiveness of feature-level model interventions. In this paper, we investigate the monosemanticity of features learned by SAEs. Specifically, we first introduce a simple monosemanticity metric that measures the monosemanticity of a feature by computing the similarity among context-aware embeddings of all tokens that strongly activate a given feature. We then propose the Contrastive Latents Sparse Autoencoder (CLSAE), which imposes contrastive learning constraints on SAE latent representations and jointly optimizes reconstruction and contrastive objectives. This training paradigm encourages polysemous latent units to decompose into a larger set of semantically purer latent units, thereby improving the monosemanticity of the learned features. Extensive experiments conducted on Llama-3.2-1B-Instruct demonstrate that CLSAE extracts more interpretable features and achieves higher monosemanticity scores. Moreover, CLSAE enables more effective control of model behavior in downstream model steering tasks. The code is available at https://anonymous.4open.science/r/CLSAE-C621",

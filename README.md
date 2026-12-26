@@ -262,7 +262,7 @@ applications). Each entry has one sentence on what the work shows.
 ## New papers, updated daily
 
 <!-- DAILY:START -->
-**804 papers** since 1 July 2026 · updated 2026-12-25 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
+**804 papers** since 1 July 2026 · updated 2026-12-26 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
 
 | | Topics and papers |
 |:--|:--|
@@ -280,8 +280,8 @@ applications). Each entry has one sentence on what the work shows.
 | Dec&nbsp;24 | [Attribution Vergence: A Mechanistic Indicator across Grokking and Adversarial Transfer](https://arxiv.org/abs/2612.40643) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;24 | [The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI](https://arxiv.org/abs/2612.40457) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;23 | [Finding the Zeitgeist in Time Series Foundation Models](https://arxiv.org/abs/2612.39630) | <sub>Polysemanticity, Sparse autoencoders, Mechanistic interpretability</sub> |
-| Dec&nbsp;23 | [What the logit lens shows about continuous thoughts, and what it misses](https://arxiv.org/abs/2612.38452) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;23 | [Close Enough to Be Dangerous: Structural Shortcuts Behind Large Language Models' Knowledge of ICD Codes](https://arxiv.org/abs/2612.40022) | <sub>Steering, Mechanistic interpretability</sub> |
+| Dec&nbsp;23 | [What the logit lens shows about continuous thoughts, and what it misses](https://arxiv.org/abs/2612.38452) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;22 | [Measuring and Improving Sparse Autoencoder Monosemanticity](https://arxiv.org/abs/2612.36745) | <sub>Polysemanticity, Sparse autoencoders, Mechanistic interpretability</sub> |
 | Dec&nbsp;22 | [The Multilingual Alignment Paradox: Preference Conflict Hurts Alignment but Prevents Language Collapse](https://arxiv.org/abs/2612.36379) | <sub>Sparse autoencoders</sub> |
 | Dec&nbsp;22 | [SPARK: From foundation-model representations to controllable feedback for creative ideation](https://arxiv.org/abs/2612.36348) | <sub>Sparse autoencoders</sub> |

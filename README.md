@@ -262,18 +262,23 @@ applications). Each entry has one sentence on what the work shows.
 ## New papers, updated daily
 
 <!-- DAILY:START -->
-**804 papers** since 1 July 2026 · updated 2026-12-28 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
+**809 papers** since 1 July 2026 · updated 2026-12-29 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
 
 | | Topics and papers |
 |:--|:--|
 | **Theory** | Superposition `29` · Polysemanticity `33` · Computation in superposition `4` · Feature geometry `26` |
-| **Recovery methods** | Sparse autoencoders `260` · Dictionary learning `18` · Transcoders and circuits `52` · Parameter decomposition `5` · Absorption and splitting `9` |
-| **Interpretability** | Steering `251` · Mechanistic interpretability `309` |
+| **Recovery methods** | Sparse autoencoders `261` · Dictionary learning `18` · Transcoders and circuits `52` · Parameter decomposition `5` · Absorption and splitting `9` |
+| **Interpretability** | Steering `252` · Mechanistic interpretability `312` |
 
 ### Latest papers
 
 | Date | Paper | Topics |
 |:--|:--|:--|
+| Dec&nbsp;28 | [How Conversations About Values Influence Choices in Language Models](https://arxiv.org/abs/2612.44708) | <sub>Steering</sub> |
+| Dec&nbsp;28 | [Diagnosing and Mitigating Cross-Entity Binding Errors through Attention Head Interventions](https://arxiv.org/abs/2612.44462) | <sub>Mechanistic interpretability</sub> |
+| Dec&nbsp;28 | [Knowing Without Expecting: V-JEPA 2 Encodes What Agents Believe but Does Not Predict With It](https://arxiv.org/abs/2612.44217) | <sub>Mechanistic interpretability</sub> |
+| Dec&nbsp;27 | [Bits Are Cheap, Dimensions Are Not: Compression Hurts Language Models by Erasing Their Own Signal](https://arxiv.org/abs/2612.43177) | <sub>Sparse autoencoders</sub> |
+| Dec&nbsp;26 | [Do RWKV Models Pivot Through English? A Calibrated and Causal Study](https://arxiv.org/abs/2612.43057) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;24 | [Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation](https://arxiv.org/abs/2612.41246) | <sub>Sparse autoencoders</sub> |
 | Dec&nbsp;24 | [How Visual Encoder Features Shape Interpretations of Ambiguous Figures](https://arxiv.org/abs/2612.40730) | <sub>Sparse autoencoders</sub> |
 | Dec&nbsp;24 | [Ideomimicry: Language Models Adopt the Political Stance of What They Read and Whom They Talk To](https://arxiv.org/abs/2612.40735) | <sub>Mechanistic interpretability</sub> |
@@ -289,13 +294,8 @@ applications). Each entry has one sentence on what the work shows.
 | Dec&nbsp;22 | [When Geographic Priors Become Bias: Causal Steering in Remote-Sensing VLMs](https://arxiv.org/abs/2612.36839) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;22 | [Who Modulates Verbatim Memorization? Identifying One Single Neuron to Reduce It yet Preserve LLM Capability](https://arxiv.org/abs/2612.36559) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;22 | [Three Domains, One Direction: Reasoning-Calibration Steering Transfers Across Domains](https://arxiv.org/abs/2612.36266) | <sub>Steering</sub> |
-| Dec&nbsp;21 | [Reconstruct What Matters: Representation Cleaning for Sparse Autoencoders](https://arxiv.org/abs/2612.35258) | <sub>Polysemanticity, Sparse autoencoders, Mechanistic interpretability</sub> |
-| Dec&nbsp;21 | [Are Feature Discovery Algorithms Geometrically Biased?](https://arxiv.org/abs/2612.35140) | <sub>Feature geometry, Absorption and splitting, Mechanistic interpretability</sub> |
-| Dec&nbsp;21 | [Mechanistic interpretability of a Gray--Scott emulator with sparse autoencoders](https://arxiv.org/abs/2612.34948) | <sub>Sparse autoencoders, Mechanistic interpretability</sub> |
-| Dec&nbsp;21 | [CoSAE: Teaching Sparse Autoencoders a Trick for Semantic Consistency](https://arxiv.org/abs/2612.34516) | <sub>Sparse autoencoders</sub> |
-| Dec&nbsp;21 | [Evolutionary Search for Epistatic Circuits in LLMs](https://arxiv.org/abs/2612.35760) | <sub>Transcoders and circuits, Mechanistic interpretability</sub> |
 
-<sub>The other 784 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
+<sub>The other 789 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
 <!-- DAILY:END -->
 
 ## How the daily feed works

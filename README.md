@@ -262,18 +262,20 @@ applications). Each entry has one sentence on what the work shows.
 ## New papers, updated daily
 
 <!-- DAILY:START -->
-**809 papers** since 1 July 2026 · updated 2026-12-29 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
+**811 papers** since 1 July 2026 · updated 2026-12-30 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
 
 | | Topics and papers |
 |:--|:--|
 | **Theory** | Superposition `29` · Polysemanticity `33` · Computation in superposition `4` · Feature geometry `26` |
 | **Recovery methods** | Sparse autoencoders `261` · Dictionary learning `18` · Transcoders and circuits `52` · Parameter decomposition `5` · Absorption and splitting `9` |
-| **Interpretability** | Steering `252` · Mechanistic interpretability `312` |
+| **Interpretability** | Steering `252` · Mechanistic interpretability `314` |
 
 ### Latest papers
 
 | Date | Paper | Topics |
 |:--|:--|:--|
+| Dec&nbsp;29 | [False Witnesses: When Irrelevant Facts Change Transformer Answers](https://arxiv.org/abs/2612.47085) | <sub>Mechanistic interpretability</sub> |
+| Dec&nbsp;29 | [Read Where the Model Reads: Causal Anatomy of ViT Classification and Its Instruments](https://arxiv.org/abs/2612.46727) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;28 | [How Conversations About Values Influence Choices in Language Models](https://arxiv.org/abs/2612.44708) | <sub>Steering</sub> |
 | Dec&nbsp;28 | [Diagnosing and Mitigating Cross-Entity Binding Errors through Attention Head Interventions](https://arxiv.org/abs/2612.44462) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;28 | [Knowing Without Expecting: V-JEPA 2 Encodes What Agents Believe but Does Not Predict With It](https://arxiv.org/abs/2612.44217) | <sub>Mechanistic interpretability</sub> |
@@ -292,10 +294,8 @@ applications). Each entry has one sentence on what the work shows.
 | Dec&nbsp;22 | [SPARK: From foundation-model representations to controllable feedback for creative ideation](https://arxiv.org/abs/2612.36348) | <sub>Sparse autoencoders</sub> |
 | Dec&nbsp;22 | [RidgeSteer: Ridge-Regularized Activation Steering for Large Language Models](https://arxiv.org/abs/2612.36331) | <sub>Steering</sub> |
 | Dec&nbsp;22 | [When Geographic Priors Become Bias: Causal Steering in Remote-Sensing VLMs](https://arxiv.org/abs/2612.36839) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;22 | [Who Modulates Verbatim Memorization? Identifying One Single Neuron to Reduce It yet Preserve LLM Capability](https://arxiv.org/abs/2612.36559) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;22 | [Three Domains, One Direction: Reasoning-Calibration Steering Transfers Across Domains](https://arxiv.org/abs/2612.36266) | <sub>Steering</sub> |
 
-<sub>The other 789 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
+<sub>The other 791 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
 <!-- DAILY:END -->
 
 ## How the daily feed works

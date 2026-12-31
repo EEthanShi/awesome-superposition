@@ -262,18 +262,26 @@ applications). Each entry has one sentence on what the work shows.
 ## New papers, updated daily
 
 <!-- DAILY:START -->
-**811 papers** since 1 July 2026 · updated 2026-12-30 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
+**819 papers** since 1 July 2026 · updated 2026-12-31 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
 
 | | Topics and papers |
 |:--|:--|
 | **Theory** | Superposition `29` · Polysemanticity `33` · Computation in superposition `4` · Feature geometry `26` |
-| **Recovery methods** | Sparse autoencoders `261` · Dictionary learning `18` · Transcoders and circuits `52` · Parameter decomposition `5` · Absorption and splitting `9` |
-| **Interpretability** | Steering `252` · Mechanistic interpretability `314` |
+| **Recovery methods** | Sparse autoencoders `263` · Dictionary learning `18` · Transcoders and circuits `53` · Parameter decomposition `5` · Absorption and splitting `9` |
+| **Interpretability** | Steering `257` · Mechanistic interpretability `314` |
 
 ### Latest papers
 
 | Date | Paper | Topics |
 |:--|:--|:--|
+| Dec&nbsp;30 | [PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders](https://arxiv.org/abs/2612.48374) | <sub>Sparse autoencoders</sub> |
+| Dec&nbsp;30 | [Why does $π_0$ forget to speak? Model stitching locates different captioning failures in $π_0$ and $π_{0.5}$](https://arxiv.org/abs/2612.47722) | <sub>Transcoders and circuits</sub> |
+| Dec&nbsp;30 | [ShotAlign: Improving Prompt Format Robustness with Activation Steering](https://arxiv.org/abs/2612.48282) | <sub>Steering</sub> |
+| Dec&nbsp;30 | [Query Expansion with Knowledge Graphs via Activation Steering in Dense Retrievers](https://arxiv.org/abs/2612.47634) | <sub>Steering</sub> |
+| Dec&nbsp;30 | [Beyond Prompt Activations: Steering Language Models with Completion Trajectories](https://arxiv.org/abs/2612.48826) | <sub>Steering</sub> |
+| Dec&nbsp;30 | [The Visibility Trap: Visual Decoys Amplify Sycophancy in Vision-Language Models](https://arxiv.org/abs/2612.48087) | <sub>Steering</sub> |
+| Dec&nbsp;30 | [DS-Edit: Attribute Disentanglement and Semantic Steering for Image Editing](https://arxiv.org/abs/2612.47819) | <sub>Steering</sub> |
+| Dec&nbsp;29 | [GC-CLIP: Deriving the Contrastive Score from a Learned Gaussian Coupling for Medical Vision-Language Models](https://arxiv.org/abs/2612.47241) | <sub>Sparse autoencoders</sub> |
 | Dec&nbsp;29 | [False Witnesses: When Irrelevant Facts Change Transformer Answers](https://arxiv.org/abs/2612.47085) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;29 | [Read Where the Model Reads: Causal Anatomy of ViT Classification and Its Instruments](https://arxiv.org/abs/2612.46727) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;28 | [How Conversations About Values Influence Choices in Language Models](https://arxiv.org/abs/2612.44708) | <sub>Steering</sub> |
@@ -286,16 +294,8 @@ applications). Each entry has one sentence on what the work shows.
 | Dec&nbsp;24 | [Ideomimicry: Language Models Adopt the Political Stance of What They Read and Whom They Talk To](https://arxiv.org/abs/2612.40735) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;24 | [Attribution Vergence: A Mechanistic Indicator across Grokking and Adversarial Transfer](https://arxiv.org/abs/2612.40643) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;24 | [The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI](https://arxiv.org/abs/2612.40457) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;23 | [Finding the Zeitgeist in Time Series Foundation Models](https://arxiv.org/abs/2612.39630) | <sub>Polysemanticity, Sparse autoencoders, Mechanistic interpretability</sub> |
-| Dec&nbsp;23 | [Close Enough to Be Dangerous: Structural Shortcuts Behind Large Language Models' Knowledge of ICD Codes](https://arxiv.org/abs/2612.40022) | <sub>Steering, Mechanistic interpretability</sub> |
-| Dec&nbsp;23 | [What the logit lens shows about continuous thoughts, and what it misses](https://arxiv.org/abs/2612.38452) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;22 | [Measuring and Improving Sparse Autoencoder Monosemanticity](https://arxiv.org/abs/2612.36745) | <sub>Polysemanticity, Sparse autoencoders, Mechanistic interpretability</sub> |
-| Dec&nbsp;22 | [The Multilingual Alignment Paradox: Preference Conflict Hurts Alignment but Prevents Language Collapse](https://arxiv.org/abs/2612.36379) | <sub>Sparse autoencoders</sub> |
-| Dec&nbsp;22 | [SPARK: From foundation-model representations to controllable feedback for creative ideation](https://arxiv.org/abs/2612.36348) | <sub>Sparse autoencoders</sub> |
-| Dec&nbsp;22 | [RidgeSteer: Ridge-Regularized Activation Steering for Large Language Models](https://arxiv.org/abs/2612.36331) | <sub>Steering</sub> |
-| Dec&nbsp;22 | [When Geographic Priors Become Bias: Causal Steering in Remote-Sensing VLMs](https://arxiv.org/abs/2612.36839) | <sub>Mechanistic interpretability</sub> |
 
-<sub>The other 791 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
+<sub>The other 799 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
 <!-- DAILY:END -->
 
 ## How the daily feed works

@@ -1,5 +1,190 @@
 [
  {
+  "id": "2612.48374",
+  "title": "PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders",
+  "abstract": "As large language models (LLMs) advance in contextual reasoning, publicly released unstructured texts containing sensitive information, such as clinical notes, industrial logs, and social media posts, face growing inference-time privacy risks, demanding reliable measurement of text obfuscation efficacy and residual leakage. However, existing auditing methods, including surface matching, black-box LLM judges, and dense representation probes, generalize poorly to unseen obfuscators or open-vocabulary secrets and fail to provide interpretable localization of the semantic concepts or text spans driving exposure. We present PrivSpec, an interpretable privacy auditing framework built on pretrained sparse autoencoders (SAEs) that combines format-aligned counterfactual controls with privacy-specificity weighting to isolate secret-related sparse concepts while suppressing background context and positional sink noise without manual rules. Reusing the same frozen features and weights in a single forward pass, PrivSpec applies unsupervised log-compressed aggregation to jointly output risk scores and annotation-free token-level attribution for compliance review and targeted remediation. Across two independent auditing backbones and multilingual benchmarks, PrivSpec improves open-vocabulary risk ranking by up to 6.5 percentage points in ROC-AUC over regularized dense linear probes and achieves up to 0.947 ROC-AUC under zero-retraining transfer to unseen obfuscators while avoiding the score collapse of supervised probes. Its token-level attribution also improves implicit quasi-identifier localization by 12.8 percentage points over dense projection and guides iterative redaction to reduce attack success rate on compromised texts from 100% to 35%-55%, while its risk scoring attains 80%-90% high-risk triage precision under a 10% review budget.",
+  "authors": [
+   "Zixuan Zhang",
+   "Jinxin Zuo",
+   "Jinxiang Pang",
+   "Yueming Lu",
+   "Fenghua Li"
+  ],
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "primary_category": "cs.CR",
+  "categories": [
+   "cs.CR",
+   "cs.CL",
+   "cs.LG"
+  ],
+  "comment": "22 pages (13-page main paper, 9-page appendix), 9 figures, 17 tables",
+  "topics": [
+   "sae"
+  ],
+  "score": 4.0
+ },
+ {
+  "id": "2612.48282",
+  "title": "ShotAlign: Improving Prompt Format Robustness with Activation Steering",
+  "abstract": "Changing only the format of a prompt, such as its casing, separators or option layout, can change the accuracy of a large language model (LLM) by tens of points, even when the instruction itself stays the same. Few-shot demonstrations remove most of this spread, but at a cost of multiple demonstrations in every prompt and inference call. We propose ShotAlign, a training-free method that adds one steering vector per format to the model's hidden states at inference time, moving the hidden state of a zero-shot prompt to the few-shot state of its template. It needs only a few demonstrations and labelled questions per format, and answers each query with a single zero-shot forward pass. Across 8 open models and 10 datasets, ShotAlign cuts the median spread between the best and worst formats from 17.4 to 3.9 points on multiple-choice question answering (MCQA) and from 16.0 to 7.2 on classification, and beats calibration and steering baselines in most model-dataset combinations, at less than twice the zero-shot cost. Although the few-shot prompt still adds more accuracy, ShotAlign gives most of few-shot robustness without paying for the demonstrations in every prompt.",
+  "authors": [
+   "Branislav Pecher",
+   "Jan Cegin",
+   "Robert Belanec",
+   "Simon Ostermann"
+  ],
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "primary_category": "cs.CL",
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ],
+  "comment": "",
+  "topics": [
+   "steering"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2612.47722",
+  "title": "Why does $π_0$ forget to speak? Model stitching locates different captioning failures in $π_0$ and $π_{0.5}$",
+  "abstract": "Fine-tuning a vision-language model (VLM) into a vision-language-action model (VLA) for robot control often costs the model its language output. Three descendants of PaliGemma show this: $π_0$ and $π_0$-FAST write no COCO captions, and yet $π_{0.5}$ captions when asked a plain question - which naturally begs the question: where in the network is the loss? We use functional diffing with the parent as a fixed reader to swap each descendant's output layers into PaliGemma, feed its intermediate hidden states into PaliGemma's upper layers through linear maps, and probe those states for image content, with the key tests pre-registered on COCO sets. We find that the losses sit in different places. Whilst $π_0$'s output layers still caption from PaliGemma's hidden states, its image tokens carry less linearly decodable object content, so its loss lies upstream of the readout. In contrast, PaliGemma captions from $π_{0.5}$'s mid-network state after a single rescaling, but $π_{0.5}$'s output head no longer reads PaliGemma's states, so its loss lies at the head and the prompt. We also find that sparse crosscoder feature counts could not make this distinction our loss attribution strategy is independent of training choice.",
+  "authors": [
+   "Raahim Arbaz",
+   "Muhammad Ibrahim Khalid",
+   "Walid Khalid",
+   "Eury Raza",
+   "Daneyal Rafique",
+   "Irtaza Khalid"
+  ],
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "Accepted at The Fourth Workshop on Unifying Representations in Neural Models (UniReps 2026)",
+  "topics": [
+   "circuits"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2612.47634",
+  "title": "Query Expansion with Knowledge Graphs via Activation Steering in Dense Retrievers",
+  "abstract": "Query expansion helps retrieval by adding external knowledge to the query. Knowledge graphs (KGs) offer such knowledge as individual facts. However, expansion knowledge is often appended to the query. The appended text can dilute the original query and cause query drift, a shift away from the original intent. Gains are therefore unstable, and performance degrades on many queries. Existing KG-based query expansion methods share this problem: they condense the retrieved facts into a single passage that is appended to the query or interpolated with its embedding, and they either disturb the query or bring only small gains. We propose KG-Steer, a novel training-free method that uses activation steering to add KG knowledge to the query inside the retriever instead of in its input. For each query, KG-Steer groups retrieved triples into knowledge units and asks a large language model to score how useful each unit is for retrieval. KG-Steer then builds one steering vector per unit and adds the score-weighted sum of the vectors to the retriever's hidden representation of the query. On four benchmarks with four dense retrievers, KG-Steer achieves the best retrieval score in 12 of 16 settings and the best robustness index, which compares the numbers of improved and degraded queries, in 12. Appending the same knowledge as text is less effective in most settings, which shows that how the knowledge is added matters, not only what is added.",
+  "authors": [
+   "Seungwon Ha",
+   "Mujeen Sung",
+   "Donghee Choi"
+  ],
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "primary_category": "cs.IR",
+  "categories": [
+   "cs.IR",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "comment": "To be submitted to SIGIR 2027",
+  "topics": [
+   "steering"
+  ],
+  "score": 2.0
+ },
+ {
+  "id": "2612.48826",
+  "title": "Beyond Prompt Activations: Steering Language Models with Completion Trajectories",
+  "abstract": "Supervised activation steering controls a language model post hoc by adding to its hidden states a concept direction learned from labeled training data. While standard methods learn from input prompts labeled by whether they invoke the concept, we study learning directions from matched concept-expressing and neutral model completions, which expose how the target behavior is expressed during generation. We find that learning concept directions from completions consistently outperforms prompt supervision across both linear difference-in-means and nonlinear Recursive Feature Machines (RFMs). Building on this, we introduce Completion RFM, which applies RFMs to completion trajectories, and two variants for context-dependent control that learn a steering controller either on top of a frozen Completion RFM direction or jointly with it. We present our methods and the baselines in a unified way and evaluate them on Llama-3.1-8B-Instruct, Llama-3.3-70B-Instruct (4-bit), and Qwen2.5-7B-Instruct across 90 persona, fear, and expert concepts, confirming higher judge scores for completion supervision in most settings.",
+  "authors": [
+   "Zimeng Wang",
+   "Christos Thrampoulidis"
+  ],
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "primary_category": "cs.CL",
+  "categories": [
+   "cs.CL",
+   "cs.LG"
+  ],
+  "comment": "12 pages, 3 figures",
+  "topics": [
+   "steering"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.48087",
+  "title": "The Visibility Trap: Visual Decoys Amplify Sycophancy in Vision-Language Models",
+  "abstract": "When faced with a user's incorrect correction, a vision-language model may abandon its initially correct answer, which is known as sycophancy. However, we still know little about how the link between incorrect suggestions and image content affects sycophancy. To study this systematically, we develop VDS-Bench, a benchmark of 450 pairs that share the image, question, answer options, and feedback template and differ only in which incorrect answer is suggested. We refer to content that is visible in the image but does not answer the question as a visual decoy. Across four leading and four open-weight models, a suggested answer referring to such content is accepted 12.8 to 38.5 percentage points more often than one that does not. We further conduct a controlled comparison on a subset of VDS-Bench. On this subset, removing the decoy while keeping the question, options, and feedback unchanged shrinks the gap from 11.7--43.9 to -1.0--7.1 percentage points. We then ask whether this behavioral gap is also reflected in the model's hidden states. To answer this question, we extract a steering vector from the differences between paired hidden states and apply it during inference without updating model parameters. Experiments show that our method reduces sycophancy while having little impact on other evaluated tasks for most models. Our method also performs well on another dataset, demonstrating its ability to generalize beyond VDS-Bench.",
+  "authors": [
+   "Yuantong Chen",
+   "Yuxuan Liang",
+   "Bohan Zhang",
+   "Zhe Liu",
+   "Wenjuan Meng",
+   "Xiangyang Xue",
+   "Bin Li",
+   "YanFeng Shang",
+   "Zhengyan Ding"
+  ],
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "",
+  "topics": [
+   "steering"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.47819",
+  "title": "DS-Edit: Attribute Disentanglement and Semantic Steering for Image Editing",
+  "abstract": "Text-guided image editing often requires changing one attribute of an object while preserving others at the same location. A diffusion model can respond strongly to a prompt change in its intermediate features even when the requested edit is absent from the output. We present DS-Edit, a training-free method that converts these responses into local steering vectors. At a shared inversion state, we use the magnitude of the feature difference between prompts to locate the edit and its direction to guide generation. To disentangle overlapping attribute changes, we reinforce the intended shift with a target anchor estimated across contexts and project the combined update onto the orthogonal complement of an image-specific protection subspace. Spatially adaptive norm recovery then adjusts steering strength while preserving orthogonality. On PIE-Bench, DS-Edit achieves the best structural distance, background LPIPS, MSE, and SSIM among the methods compared. Paired experiments show that steering improves alignment with the target prompt under the same spatial mask. Project repository: https://github.com/B-D-Q-X/DS-Edit",
+  "authors": [
+   "Shuokang Sun",
+   "Pengfei Wei"
+  ],
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "14 pages, including supplementary material",
+  "topics": [
+   "steering"
+  ],
+  "score": 1.0
+ },
+ {
+  "id": "2612.47241",
+  "title": "GC-CLIP: Deriving the Contrastive Score from a Learned Gaussian Coupling for Medical Vision-Language Models",
+  "abstract": "Medical images and their reports share clinical information, but each also contains information absent from the other. This shared information is central to image--report matching and identifying which visual features language can describe. Cosine similarity, commonly used for both tasks, leaves cross-modal dependence implicit, providing no explicit measure of dimension-wise sharing or feature predictability from text. This limitation is particularly relevant to sparse autoencoders (SAEs), where nearest-concept naming assigns semantic labels without establishing whether features are supported by language. To address this limitation, we introduce Gaussian-Coupled CLIP (GC-CLIP), which explicitly models the joint distribution of image and text embeddings and derives their pointwise mutual information (PMI) as the matching score, motivated by its relationship to optimal contrastive scoring. Modality-specific normalizing flows transform embeddings toward standard Gaussian marginals, while a learned diagonal Gaussian coupling captures cross-modal dependence through one correlation per latent dimension. Under this model, PMI admits an exact, temperature-free, closed-form expression incorporating dimension-specific dependence. The learned coupling further yields an analytical nameability criterion quantifying cross-modal predictability along SAE decoder directions and a PMI-derived score for assigning semantic names. With identical encoders and training budgets, GC-CLIP improves retrieval R-sum over CLIP from 264.7 to 282.7 on MIMIC-CXR, zero-shot Open-I R-sum from 61.9 to 67.9, and CheXpert AUROC from 0.834 to 0.849 across three seeds. Medical language model verification against reports shows improvements in report-supported naming of 2.1--6.1 percentage points across MIMIC-CXR, Open-I, and ReXGradient.",
+  "authors": [
+   "Md Rakibul Haque",
+   "KM Arefeen Sultan",
+   "Tushar Kataria",
+   "Shireen Elhabian"
+  ],
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "primary_category": "cs.CV",
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "Under Review",
+  "topics": [
+   "sae"
+  ],
+  "score": 2.0
+ },
+ {
   "id": "2612.47085",
   "title": "False Witnesses: When Irrelevant Facts Change Transformer Answers",
   "abstract": "A true fact about the wrong entity can steer a transformer toward a wrong answer. We study this failure in a controlled two-step reasoning task that composes two independent random functions. The first maps the queried entity to an intermediate value, and the second maps this value to the final answer. An optional suggestion in the prompt proposes the intermediate value. We call a true first-step relation about another entity that matches an incorrect suggestion a false witness. Our equal-function test changes whether this relation is present while preserving every entity's correct final answer. Across 16 two-layer transformers trained from different seeds and tested halfway through training, adding a false witness raises the mean rate of following the incorrect suggestion, from 20.1% to 41.3%. Activation patching identifies the attention mechanism behind this effect. Query-key matching favors the irrelevant entity, and its value vector supplies the answer. Replacing the query alone can recover the correct answer. Models become accurate on inputs without suggestions before they learn to resist incorrect suggestions. In matched training experiments, giving each entity access to its own final answer in the first attention layer raises accuracy under incorrect suggestions from 38.3% to 98.9%. The false-witness effect also appears in 12 pretrained language models. In Qwen3-14B, one irrelevant record raises the rate of following an incorrect suggestion from 57.1% to 91.3% despite 99.5% accuracy without suggestions. Interventions in two language models show the same roles for queries and keys.",

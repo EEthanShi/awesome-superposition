@@ -262,21 +262,28 @@ applications). Each entry has one sentence on what the work shows.
 ## New papers, updated daily
 
 <!-- DAILY:START -->
-**819 papers** since 1 July 2026 · updated 2026-12-31 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
+**826 papers** since 1 July 2026 · updated 2027-01-01 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
 
 | | Topics and papers |
 |:--|:--|
 | **Theory** | Superposition `29` · Polysemanticity `33` · Computation in superposition `4` · Feature geometry `26` |
-| **Recovery methods** | Sparse autoencoders `263` · Dictionary learning `18` · Transcoders and circuits `53` · Parameter decomposition `5` · Absorption and splitting `9` |
-| **Interpretability** | Steering `257` · Mechanistic interpretability `314` |
+| **Recovery methods** | Sparse autoencoders `264` · Dictionary learning `18` · Transcoders and circuits `54` · Parameter decomposition `5` · Absorption and splitting `9` |
+| **Interpretability** | Steering `259` · Mechanistic interpretability `318` |
 
 ### Latest papers
 
 | Date | Paper | Topics |
 |:--|:--|:--|
+| Dec&nbsp;31 | [SLIDE: Semantic Layout Information Decodability and Evolution in Vision-Language Models for Document Understanding](https://arxiv.org/abs/2612.51009) | <sub>Sparse autoencoders</sub> |
+| Dec&nbsp;31 | [Success-Guided Activation Steering: Prompt-Level Prediction and Gating at Matched Safety](https://arxiv.org/abs/2612.49823) | <sub>Steering</sub> |
+| Dec&nbsp;31 | [Backstop First: Empirical Failure Modes of Reasoning-DoS Defenses and the Role of Deterministic Caps](https://arxiv.org/abs/2612.50211) | <sub>Steering</sub> |
+| Dec&nbsp;31 | [Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior](https://arxiv.org/abs/2612.51184) | <sub>Mechanistic interpretability</sub> |
+| Dec&nbsp;31 | [Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning](https://arxiv.org/abs/2612.51117) | <sub>Mechanistic interpretability</sub> |
+| Dec&nbsp;31 | [What Breaks When Capabilities Compose? Conditioned Counting in Vision-Language Models](https://arxiv.org/abs/2612.50117) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;30 | [PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders](https://arxiv.org/abs/2612.48374) | <sub>Sparse autoencoders</sub> |
-| Dec&nbsp;30 | [Why does $π_0$ forget to speak? Model stitching locates different captioning failures in $π_0$ and $π_{0.5}$](https://arxiv.org/abs/2612.47722) | <sub>Transcoders and circuits</sub> |
+| Dec&nbsp;30 | [CIMA: Toolkit for Circuit Investigation and Model Analysis](https://arxiv.org/abs/2612.49266) | <sub>Transcoders and circuits, Mechanistic interpretability</sub> |
 | Dec&nbsp;30 | [ShotAlign: Improving Prompt Format Robustness with Activation Steering](https://arxiv.org/abs/2612.48282) | <sub>Steering</sub> |
+| Dec&nbsp;30 | [Why does $π_0$ forget to speak? Model stitching locates different captioning failures in $π_0$ and $π_{0.5}$](https://arxiv.org/abs/2612.47722) | <sub>Transcoders and circuits</sub> |
 | Dec&nbsp;30 | [Query Expansion with Knowledge Graphs via Activation Steering in Dense Retrievers](https://arxiv.org/abs/2612.47634) | <sub>Steering</sub> |
 | Dec&nbsp;30 | [Beyond Prompt Activations: Steering Language Models with Completion Trajectories](https://arxiv.org/abs/2612.48826) | <sub>Steering</sub> |
 | Dec&nbsp;30 | [The Visibility Trap: Visual Decoys Amplify Sycophancy in Vision-Language Models](https://arxiv.org/abs/2612.48087) | <sub>Steering</sub> |
@@ -287,15 +294,8 @@ applications). Each entry has one sentence on what the work shows.
 | Dec&nbsp;28 | [How Conversations About Values Influence Choices in Language Models](https://arxiv.org/abs/2612.44708) | <sub>Steering</sub> |
 | Dec&nbsp;28 | [Diagnosing and Mitigating Cross-Entity Binding Errors through Attention Head Interventions](https://arxiv.org/abs/2612.44462) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;28 | [Knowing Without Expecting: V-JEPA 2 Encodes What Agents Believe but Does Not Predict With It](https://arxiv.org/abs/2612.44217) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;27 | [Bits Are Cheap, Dimensions Are Not: Compression Hurts Language Models by Erasing Their Own Signal](https://arxiv.org/abs/2612.43177) | <sub>Sparse autoencoders</sub> |
-| Dec&nbsp;26 | [Do RWKV Models Pivot Through English? A Calibrated and Causal Study](https://arxiv.org/abs/2612.43057) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;24 | [Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation](https://arxiv.org/abs/2612.41246) | <sub>Sparse autoencoders</sub> |
-| Dec&nbsp;24 | [How Visual Encoder Features Shape Interpretations of Ambiguous Figures](https://arxiv.org/abs/2612.40730) | <sub>Sparse autoencoders</sub> |
-| Dec&nbsp;24 | [Ideomimicry: Language Models Adopt the Political Stance of What They Read and Whom They Talk To](https://arxiv.org/abs/2612.40735) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;24 | [Attribution Vergence: A Mechanistic Indicator across Grokking and Adversarial Transfer](https://arxiv.org/abs/2612.40643) | <sub>Mechanistic interpretability</sub> |
-| Dec&nbsp;24 | [The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI](https://arxiv.org/abs/2612.40457) | <sub>Mechanistic interpretability</sub> |
 
-<sub>The other 799 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
+<sub>The other 806 papers are on [the website](https://eethanshi.github.io/awesome-superposition/), with search and topic filters.</sub>
 <!-- DAILY:END -->
 
 ## How the daily feed works

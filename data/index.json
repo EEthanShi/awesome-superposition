@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-31T08:27:51+00:00",
+ "generated_at": "2027-01-01T08:49:45+00:00",
  "site": {
   "title": "Awesome Superposition",
   "tagline": "A curated reading list and a daily feed of new papers on feature superposition and mechanistic interpretability.",
   "repo": "EEthanShi/awesome-superposition",
   "site_url": "https://eethanshi.github.io/awesome-superposition/"
  },
- "total": 819,
+ "total": 826,
  "with_ai": 0,
- "latest_date": "2026-12-30",
+ "latest_date": "2026-12-31",
  "months": [
   {
    "month": "2026-12",
-   "count": 122,
+   "count": 129,
    "file": "papers/2026-12.json"
   },
   {
@@ -42,7 +42,8 @@
   }
  ],
  "days": {
-  "2026-12-30": 7,
+  "2026-12-31": 6,
+  "2026-12-30": 8,
   "2026-12-29": 3,
   "2026-12-28": 3,
   "2026-12-27": 1,
@@ -241,7 +242,7 @@
    "name": "Sparse autoencoders",
    "description": "Sparse autoencoders and their variants for recovering features.",
    "family": "recovery",
-   "count": 263
+   "count": 264
   },
   {
    "slug": "dictionary",
@@ -255,7 +256,7 @@
    "name": "Transcoders and circuits",
    "description": "Transcoders, crosscoders, attribution graphs, and circuit discovery.",
    "family": "recovery",
-   "count": 53
+   "count": 54
   },
   {
    "slug": "parameter-decomposition",
@@ -283,14 +284,14 @@
    "name": "Steering",
    "description": "Activation steering, steering vectors, and representation engineering.",
    "family": "broader",
-   "count": 257
+   "count": 259
   },
   {
    "slug": "mech-interp",
    "name": "Mechanistic interpretability",
    "description": "Reverse-engineering the computations of trained networks.",
    "family": "broader",
-   "count": 314
+   "count": 318
   }
  ]
 }

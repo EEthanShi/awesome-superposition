@@ -262,7 +262,7 @@ applications). Each entry has one sentence on what the work shows.
 ## New papers, updated daily
 
 <!-- DAILY:START -->
-**826 papers** since 1 July 2026 · updated 2027-01-01 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
+**826 papers** since 1 July 2026 · updated 2027-01-02 · [search and filter them on the website](https://eethanshi.github.io/awesome-superposition/) · [RSS](https://eethanshi.github.io/awesome-superposition/feed.xml)
 
 | | Topics and papers |
 |:--|:--|
@@ -276,9 +276,9 @@ applications). Each entry has one sentence on what the work shows.
 |:--|:--|:--|
 | Dec&nbsp;31 | [SLIDE: Semantic Layout Information Decodability and Evolution in Vision-Language Models for Document Understanding](https://arxiv.org/abs/2612.51009) | <sub>Sparse autoencoders</sub> |
 | Dec&nbsp;31 | [Success-Guided Activation Steering: Prompt-Level Prediction and Gating at Matched Safety](https://arxiv.org/abs/2612.49823) | <sub>Steering</sub> |
-| Dec&nbsp;31 | [Backstop First: Empirical Failure Modes of Reasoning-DoS Defenses and the Role of Deterministic Caps](https://arxiv.org/abs/2612.50211) | <sub>Steering</sub> |
 | Dec&nbsp;31 | [Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior](https://arxiv.org/abs/2612.51184) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;31 | [Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning](https://arxiv.org/abs/2612.51117) | <sub>Mechanistic interpretability</sub> |
+| Dec&nbsp;31 | [Backstop First: Empirical Failure Modes of Reasoning-DoS Defenses and the Role of Deterministic Caps](https://arxiv.org/abs/2612.50211) | <sub>Steering</sub> |
 | Dec&nbsp;31 | [What Breaks When Capabilities Compose? Conditioned Counting in Vision-Language Models](https://arxiv.org/abs/2612.50117) | <sub>Mechanistic interpretability</sub> |
 | Dec&nbsp;30 | [PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders](https://arxiv.org/abs/2612.48374) | <sub>Sparse autoencoders</sub> |
 | Dec&nbsp;30 | [CIMA: Toolkit for Circuit Investigation and Model Analysis](https://arxiv.org/abs/2612.49266) | <sub>Transcoders and circuits, Mechanistic interpretability</sub> |
